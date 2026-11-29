@@ -29,12 +29,11 @@
     "outputs/slide-14.png",
     "outputs/slide-15.png",
     "outputs/slide-16.png",
-    "outputs/slide-17.png"
+    "outputs/slide-17.png",
+    "outputs/slide-18.png"
   ],
-  "blocked_slides": [
-    18
-  ],
-  "next_slide_to_generate": 18,
+  "blocked_slides": [],
+  "next_slide_to_generate": null,
   "slides": [
     {
       "slide": 1,
@@ -596,9 +595,26 @@
         "log your workouts and check your muscle balance."
       ],
       "file": "outputs/slide-18.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f0589e83-421b-433e-be1c-54ed618545cd.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71",
+            "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png composited unchanged at x=0,y=800"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and the exact left-aligned text. Large lowercase heavy dark #2A2A2A headline \"harda tracks every set you lift, so you know when you’ve earned the rest.\", coral #F26445 marker bars under \"every set you lift\" and \"earned the rest\"; regular dark body \"log your workouts and check your muscle balance.\" on two lines. Leave top 110px clear for the official logo. Ensure body ends by y=750. Never draw a phone, hand or app UI; the official phone strip will be pasted unchanged across the full width at y=800.",
