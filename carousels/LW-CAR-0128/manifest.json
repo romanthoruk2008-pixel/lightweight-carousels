@@ -1,0 +1,363 @@
+{
+  "carousel_id": "LW-CAR-0128",
+  "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "branch": "claude/charming-einstein-xgejky",
+  "reference_id": null,
+  "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
+  "status": "in_progress",
+  "carousel_complete": false,
+  "scope": {
+    "total_slides": 20
+  },
+  "background": "CLEAN #F0F1EB",
+  "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
+  "generated_images": [],
+  "blocked_slides": [],
+  "next_slide_to_generate": 1,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "lats",
+        "tier list",
+        "(ranked worst to best)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second line only, italic regular grey #6B6B6B subtitle. Lower area: realistic white/light-grey bald faceless anatomical mannequin, rear view from waist up in a rear lat spread, lats filled #F26445 with all other muscles grey, fine anatomical shading, dark shorts. Leave top 110px clear for official logo compositing. Exact text only: \"lats\" / \"tier list\" / \"(ranked worst to best)\".",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "skip these"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"skip these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"skip these\".",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #12",
+      "exact_text": [
+        "#12",
+        "behind-the-neck pulldown",
+        "awkward on the shoulders. the front works just as well."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#12\" first; heavy lowercase item title \"behind-the-neck pulldown\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars, one half-filled coral star and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"awkward on the shoulders. the front works just as well.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated lat pulldown, bar pulled behind the head, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#12\" / \"behind-the-neck pulldown\" / \"awkward on the shoulders. the front works just as well.\".",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #11",
+      "exact_text": [
+        "#11",
+        "db pullover",
+        "more chest and triceps than lats for most people."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#11\" first; heavy lowercase item title \"db pullover\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars, one half-filled coral star and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"more chest and triceps than lats for most people.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; lying across a bench, one dumbbell held overhead with both hands, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#11\" / \"db pullover\" / \"more chest and triceps than lats for most people.\".",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "you can do better"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #3FCF5E tile with soft shadow and large bold white \"C\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"you can do better\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"C\" / \"tier\" / \"you can do better\".",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "straight-arm pulldown",
+        "a nice feel, but a finisher, not a builder."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#10\" first; heavy lowercase item title \"straight-arm pulldown\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a nice feel, but a finisher, not a builder.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing at a high cable, straight arms pushing a bar down to the thighs, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#10\" / \"straight-arm pulldown\" / \"a nice feel, but a finisher, not a builder.\".",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "inverted rows",
+        "more mid back than lats."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#9\" first; heavy lowercase item title \"inverted rows\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"more mid back than lats.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; under a low bar, body straight, chest pulled up to the bar, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#9\" / \"inverted rows\" / \"more mid back than lats.\".",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 8 are next",
+        "want a wider back?",
+        "your log knows."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copy the ready CTA image from carousels/LW-CAR-0128/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "solid picks"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FFD95A tile with soft shadow and large bold white \"B\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"solid picks\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"B\" / \"tier\" / \"solid picks\".",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "wide-grip pull-ups",
+        "a too-wide grip shortens the range."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"wide-grip pull-ups\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a too-wide grip shortens the range.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; wide-grip pull-up at the top, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"wide-grip pull-ups\" / \"a too-wide grip shortens the range.\".",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "barbell row",
+        "more thickness than width."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#7\" first; heavy lowercase item title \"barbell row\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"more thickness than width.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; bent-over barbell row, bar pulled to the lower chest, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#7\" / \"barbell row\" / \"more thickness than width.\".",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "single-arm db row",
+        "easy to load and great for a weaker side."
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#6\" first; heavy lowercase item title \"single-arm db row\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"easy to load and great for a weaker side.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; one knee on a bench, rowing a dumbbell, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#6\" / \"single-arm db row\" / \"easy to load and great for a weaker side.\".",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "worth your time"
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FF9A52 tile with soft shadow and large bold white \"A\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"worth your time\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"A\" / \"tier\" / \"worth your time\".",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "chin-ups",
+        "a big stretch, and easy to add weight."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#5\" first; heavy lowercase item title \"chin-ups\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a big stretch, and easy to add weight.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; chin-up with an underhand grip, chin over the bar, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#5\" / \"chin-ups\" / \"a big stretch, and easy to add weight.\".",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "close-grip pulldown",
+        "elbows to your sides, all lats."
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#4\" first; heavy lowercase item title \"close-grip pulldown\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"elbows to your sides, all lats.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated pulldown with a close V-handle, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#4\" / \"close-grip pulldown\" / \"elbows to your sides, all lats.\".",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "machine pulldown",
+        "stable, heavy and easy to feel."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"machine pulldown\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"stable, heavy and easy to feel.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated plate-loaded pulldown machine, handles pulled down, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"machine pulldown\" / \"stable, heavy and easy to feel.\".",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "build your lats on these"
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"build your lats on these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"build your lats on these\".",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "lat pulldown",
+        "easy to load, easy to feel, great for width."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#2\" first; heavy lowercase item title \"lat pulldown\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"easy to load, easy to feel, great for width.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated lat pulldown, wide bar pulled to the upper chest, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#2\" / \"lat pulldown\" / \"easy to load, easy to feel, great for width.\".",
+      "prompt_file": "prompts/slide-18.txt"
+    },
+    {
+      "slide": 19,
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "single-arm cable pulldown",
+        "a huge stretch and your lat does all the work."
+      ],
+      "file": "outputs/slide-19.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#1\" first; heavy lowercase item title \"single-arm cable pulldown\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a huge stretch and your lat does all the work.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; kneeling below a high cable, pulling a single handle down to the side, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#1\" / \"single-arm cable pulldown\" / \"a huge stretch and your lat does all the work.\".",
+      "prompt_file": "prompts/slide-19.txt"
+    },
+    {
+      "slide": 20,
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set and shows if your back keeps up.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-20.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and exact left-aligned text. Large lowercase heavy dark headline \"harda tracks every set and shows if your back keeps up.\"; follow its specified style: large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set' and 'your back keeps up'. Regular dark body \"log your workouts and check your muscle balance.\". Keep body above y=750, leaving room for the phone strip. Leave top 110px clear for official logo. Never draw a phone, hand, app or UI; paste the official phone strip unchanged across the width at y=800.",
+      "prompt_file": "prompts/slide-20.txt"
+    }
+  ],
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0128-phone.zip",
+  "source_commit": "782953a5ba2898b80877a10f1ef09790fdf7912f"
+}
