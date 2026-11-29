@@ -26,13 +26,13 @@
     "outputs/slide-12.png",
     "outputs/slide-13.png",
     "outputs/slide-14.png",
-    "outputs/slide-15.png"
+    "outputs/slide-15.png",
+    "outputs/slide-16.png",
+    "outputs/slide-17.png",
+    "outputs/slide-18.png"
   ],
   "blocked_slides": [
     7,
-    16,
-    17,
-    18,
     19,
     20
   ],
@@ -532,9 +532,25 @@
         "heavy, simple and great for grip."
       ],
       "file": "outputs/slide-16.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-0511e5be-ee09-4ce7-ab4c-818359a3a3fa.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"farmer’s carry\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"heavy, simple and great for grip.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; walking with a heavy dumbbell in each hand, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"farmer’s carry\" / \"heavy, simple and great for grip.\".",
@@ -549,9 +565,25 @@
         "build your forearms on these"
       ],
       "file": "outputs/slide-17.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ce576bf4-106d-4515-b357-6e149db6efd2.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"build your forearms on these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"build your forearms on these\".",
@@ -566,9 +598,25 @@
         "builds the top of your forearm, the part people see."
       ],
       "file": "outputs/slide-18.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d0514d96-1b83-45a5-b03f-b6599e23647b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#2\" first; heavy lowercase item title \"reverse ez-bar curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"builds the top of your forearm, the part people see.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing EZ-bar curl with an overhand grip, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#2\" / \"reverse ez-bar curl\" / \"builds the top of your forearm, the part people see.\".",
