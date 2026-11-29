@@ -12,9 +12,29 @@
   },
   "background": "CLEAN #F0F1EB",
   "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
-  "generated_images": [],
-  "blocked_slides": [],
-  "next_slide_to_generate": 1,
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png"
+  ],
+  "blocked_slides": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "next_slide_to_generate": 4,
   "slides": [
     {
       "slide": 1,
@@ -25,9 +45,25 @@
         "(worst to best)"
       ],
       "file": "outputs/slide-01.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-14923a73-dca8-41f2-a435-00386b0ecce8.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second line only, italic regular grey #6B6B6B subtitle. Lower area: realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, featureless smooth pelvis and dark shorts, full body front view standing tall, quads and glutes filled #F26445 and all other muscles grey. Leave top 110px clear for official logo compositing. Exact text only: \"ranking every\" / \"squat variation\" / \"(worst to best)\".",
@@ -42,9 +78,25 @@
         "skip these"
       ],
       "file": "outputs/slide-02.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-e7f86149-727e-4bbb-8dcf-96a7772fc6d2.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"skip these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"skip these\".",
@@ -59,9 +111,25 @@
         "you’re training balance, not legs."
       ],
       "file": "outputs/slide-03.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-a4cde2f1-5e92-4bb6-943b-03159d6c8a0c.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#10\" first; heavy lowercase item title \"bosu ball squat\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"you’re training balance, not legs.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; squatting on a bosu ball, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#10\" / \"bosu ball squat\" / \"you’re training balance, not legs.\".",
