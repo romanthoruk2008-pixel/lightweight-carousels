@@ -23,10 +23,10 @@
     "outputs/slide-08.png",
     "outputs/slide-09.png",
     "outputs/slide-10.png",
-    "outputs/slide-11.png"
+    "outputs/slide-11.png",
+    "outputs/slide-12.png"
   ],
   "blocked_slides": [
-    12,
     13,
     14,
     15,
@@ -34,7 +34,7 @@
     17,
     18
   ],
-  "next_slide_to_generate": 12,
+  "next_slide_to_generate": 13,
   "slides": [
     {
       "slide": 1,
@@ -399,9 +399,25 @@
         "legend"
       ],
       "file": "outputs/slide-12.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-eb232b86-5113-4309-969c-99993e1877fd.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FF9A52 tile with soft shadow and large bold white \"A\" beside very heavy lowercase dark \"tier\"; italic regular grey subtitle \"legend\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"A\" / \"tier\" / \"legend\".",
