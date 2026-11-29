@@ -1,0 +1,363 @@
+{
+  "carousel_id": "LW-CAR-0126",
+  "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "branch": "claude/charming-einstein-xgejky",
+  "reference_id": null,
+  "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
+  "status": "in_progress",
+  "carousel_complete": false,
+  "scope": {
+    "total_slides": 20
+  },
+  "background": "CLEAN #F0F1EB",
+  "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
+  "generated_images": [],
+  "blocked_slides": [],
+  "next_slide_to_generate": 1,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "forearms",
+        "tier list",
+        "(ranked worst to best)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second line only, italic regular grey #6B6B6B subtitle. Lower area: realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis and dark shorts, front view from waist up with one fist clenched in front of the body, forearms filled #F26445 and all other muscles grey. Leave top 110px clear for official logo compositing. Exact text only: \"forearms\" / \"tier list\" / \"(ranked worst to best)\".",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "skip these"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"skip these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"skip these\".",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #12",
+      "exact_text": [
+        "#12",
+        "grip trainer",
+        "good for grip, not for forearm size."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#12\" first; heavy lowercase item title \"grip trainer\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"good for grip, not for forearm size.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; squeezing a hand grip trainer, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#12\" / \"grip trainer\" / \"good for grip, not for forearm size.\".",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #11",
+      "exact_text": [
+        "#11",
+        "wrist roller",
+        "burns fast, but too light to grow much."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#11\" first; heavy lowercase item title \"wrist roller\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars, one half-filled coral star and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"burns fast, but too light to grow much.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; rolling a wrist roller with a small weight, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#11\" / \"wrist roller\" / \"burns fast, but too light to grow much.\".",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "you can do better"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #3FCF5E tile with soft shadow and large bold white \"C\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"you can do better\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"C\" / \"tier\" / \"you can do better\".",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "plate pinch",
+        "great grip work, little growth."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#10\" first; heavy lowercase item title \"plate pinch\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"great grip work, little growth.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; pinching two weight plates together at the sides, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#10\" / \"plate pinch\" / \"great grip work, little growth.\".",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "behind-the-back wrist curl",
+        "short range and easy to cheat."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#9\" first; heavy lowercase item title \"behind-the-back wrist curl\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"short range and easy to cheat.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; holding a barbell behind the back, curling with the wrists, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#9\" / \"behind-the-back wrist curl\" / \"short range and easy to cheat.\".",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 8 are next",
+        "small muscle,",
+        "still needs a log."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copy the ready CTA image from carousels/LW-CAR-0126/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "solid picks"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FFD95A tile with soft shadow and large bold white \"B\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"solid picks\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"B\" / \"tier\" / \"solid picks\".",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "dead hang",
+        "grip strength and happy shoulders in one."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"dead hang\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"grip strength and happy shoulders in one.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; hanging from a pull-up bar, arms straight, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"dead hang\" / \"grip strength and happy shoulders in one.\".",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "reverse wrist curl",
+        "trains the top of the forearm."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#7\" first; heavy lowercase item title \"reverse wrist curl\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"trains the top of the forearm.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated, forearms on the thighs, lifting a dumbbell with palms down, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#7\" / \"reverse wrist curl\" / \"trains the top of the forearm.\".",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "towel pull-ups",
+        "brutal grip work. few can do many."
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#6\" first; heavy lowercase item title \"towel pull-ups\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"brutal grip work. few can do many.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; pull-up holding two towels hung over the bar, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#6\" / \"towel pull-ups\" / \"brutal grip work. few can do many.\".",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "worth your time"
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FF9A52 tile with soft shadow and large bold white \"A\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"worth your time\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"A\" / \"tier\" / \"worth your time\".",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "hammer curl",
+        "thicker forearms and a thicker arm."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#5\" first; heavy lowercase item title \"hammer curl\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"thicker forearms and a thicker arm.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing hammer curl with dumbbells, palms facing in, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#5\" / \"hammer curl\" / \"thicker forearms and a thicker arm.\".",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "cable wrist curl",
+        "constant tension and easy to progress."
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#4\" first; heavy lowercase item title \"cable wrist curl\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"constant tension and easy to progress.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; kneeling at a low cable, curling a bar with the wrists, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#4\" / \"cable wrist curl\" / \"constant tension and easy to progress.\".",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "farmer’s carry",
+        "heavy, simple and great for grip."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"farmer’s carry\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"heavy, simple and great for grip.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; walking with a heavy dumbbell in each hand, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"farmer’s carry\" / \"heavy, simple and great for grip.\".",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "build your forearms on these"
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"build your forearms on these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"build your forearms on these\".",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "reverse ez-bar curl",
+        "builds the top of your forearm, the part people see."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#2\" first; heavy lowercase item title \"reverse ez-bar curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"builds the top of your forearm, the part people see.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing EZ-bar curl with an overhand grip, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#2\" / \"reverse ez-bar curl\" / \"builds the top of your forearm, the part people see.\".",
+      "prompt_file": "prompts/slide-18.txt"
+    },
+    {
+      "slide": 19,
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "db wrist curl",
+        "full range and a big stretch. the best for the inside."
+      ],
+      "file": "outputs/slide-19.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#1\" first; heavy lowercase item title \"db wrist curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"full range and a big stretch. the best for the inside.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated, forearms on the thighs, curling a dumbbell with the wrist, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#1\" / \"db wrist curl\" / \"full range and a big stretch. the best for the inside.\".",
+      "prompt_file": "prompts/slide-19.txt"
+    },
+    {
+      "slide": 20,
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set and shows if your arms keep up.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-20.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and exact left-aligned text. Large lowercase heavy dark headline \"harda tracks every set and shows if your arms keep up.\"; follow its specified style: large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set' and 'your arms keep up'. Regular dark body \"log your workouts and check your muscle balance.\". Keep body above y=750, leaving room for the phone strip. Leave top 110px clear for official logo. Never draw a phone, hand, app or UI; paste the official phone strip unchanged across the width at y=800.",
+      "prompt_file": "prompts/slide-20.txt"
+    }
+  ],
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0126-phone.zip",
+  "source_commit": "ce5247fbf8860951eb8b68fb1d4e7255cfc4b30b"
+}
