@@ -13,10 +13,10 @@
   "background": "CLEAN #F0F1EB",
   "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
   "generated_images": [
-    "outputs/slide-01.png"
+    "outputs/slide-01.png",
+    "outputs/slide-02.png"
   ],
   "blocked_slides": [
-    2,
     3,
     4,
     5,
@@ -34,7 +34,7 @@
     17,
     18
   ],
-  "next_slide_to_generate": 2,
+  "next_slide_to_generate": 3,
   "slides": [
     {
       "slide": 1,
@@ -78,9 +78,25 @@
         "please no"
       ],
       "file": "outputs/slide-02.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-52500cf5-e0a2-4ca4-b759-ce63f9a84f14.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey subtitle \"please no\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"please no\".",
