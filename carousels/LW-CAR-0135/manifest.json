@@ -18,12 +18,12 @@
     "outputs/slide-03.png",
     "outputs/slide-04.png",
     "outputs/slide-05.png",
-    "outputs/slide-06.png"
+    "outputs/slide-06.png",
+    "outputs/slide-07.png",
+    "outputs/slide-08.png",
+    "outputs/slide-09.png"
   ],
   "blocked_slides": [
-    7,
-    8,
-    9,
     10,
     11,
     12,
@@ -34,7 +34,7 @@
     17,
     18
   ],
-  "next_slide_to_generate": 7,
+  "next_slide_to_generate": 10,
   "slides": [
     {
       "slide": 1,
@@ -243,9 +243,25 @@
         "great to learn, only half the rep."
       ],
       "file": "outputs/slide-07.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-2e8e5f85-110d-4e85-b7a3-5faf8fe48b12.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#7\" first; heavy lowercase item title \"negative pull-up\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"great to learn, only half the rep.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; lowering slowly from the top of a pull-up, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#7\" / \"negative pull-up\" / \"great to learn, only half the rep.\".",
@@ -260,9 +276,16 @@
         "same reps?"
       ],
       "file": "outputs/slide-08.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "GitHub blob copy",
+          "status": "succeeded",
+          "source_file": "assets/cta.png"
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "Copy the ready CTA image from carousels/LW-CAR-0135/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
@@ -277,9 +300,25 @@
         "solid picks"
       ],
       "file": "outputs/slide-09.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d0f827c5-539a-4009-8721-ba00e64ab7d0.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FFD95A tile with soft shadow and large bold white \"B\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"solid picks\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"B\" / \"tier\" / \"solid picks\".",
