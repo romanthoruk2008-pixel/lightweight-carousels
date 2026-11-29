@@ -5,8 +5,8 @@
   "branch": "claude/charming-einstein-xgejky",
   "reference_id": null,
   "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
-  "status": "in_progress",
-  "carousel_complete": false,
+  "status": "complete",
+  "carousel_complete": true,
   "scope": {
     "total_slides": 18
   },
