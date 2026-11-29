@@ -15,12 +15,12 @@
   "generated_images": [
     "outputs/slide-01.png",
     "outputs/slide-02.png",
-    "outputs/slide-03.png"
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png"
   ],
   "blocked_slides": [
-    4,
-    5,
-    6,
     7,
     8,
     9,
@@ -34,7 +34,7 @@
     17,
     18
   ],
-  "next_slide_to_generate": 4,
+  "next_slide_to_generate": 7,
   "slides": [
     {
       "slide": 1,
@@ -144,9 +144,25 @@
         "twisting with load, little to show for it."
       ],
       "file": "outputs/slide-04.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-32a16200-6c53-47a9-980a-e463df1fbd7b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#9\" first; heavy lowercase item title \"ab twist machine\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars, one half-filled coral star and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"twisting with load, little to show for it.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated on a torso rotation machine, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#9\" / \"ab twist machine\" / \"twisting with load, little to show for it.\".",
@@ -161,9 +177,25 @@
         "you can do better"
       ],
       "file": "outputs/slide-05.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-7e8a7f5e-0781-4c82-ab14-a8cf4491995a.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #3FCF5E tile with soft shadow and large bold white \"C\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"you can do better\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"C\" / \"tier\" / \"you can do better\".",
@@ -178,9 +210,25 @@
         "great to learn. get off it eventually."
       ],
       "file": "outputs/slide-06.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-2cb409e3-0a0e-4352-b13f-09ed1173322b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"assisted pull-up machine\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"great to learn. get off it eventually.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; kneeling on an assisted pull-up machine, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"assisted pull-up machine\" / \"great to learn. get off it eventually.\".",
