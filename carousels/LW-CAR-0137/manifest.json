@@ -1,13 +1,619 @@
 {
   "carousel_id": "LW-CAR-0137",
   "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "source_commit": "9dbd1a035c0243ab5be62243e3b44a4e3651e6c0",
   "branch": "claude/charming-einstein-xgejky",
-  "status": "in_progress",
-  "carousel_complete": false,
-  "next_slide_to_generate": 1,
-  "generated_images": [],
+  "reference_id": null,
+  "reference_use": "Approved S2 layout/style reference from LW-CAR-0022 and LW-CAR-0023; reference items viewed from LW-CAR-0023 outputs.",
+  "instructions": "Generate one complete 18-slide S2 tier list using the frozen copy.",
+  "status": "complete",
+  "carousel_complete": true,
+  "scope": {
+    "total_slides": 18
+  },
+  "background": "CLEAN #F0F1EB",
+  "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png",
+    "outputs/slide-07.png",
+    "outputs/slide-08.png",
+    "outputs/slide-09.png",
+    "outputs/slide-10.png",
+    "outputs/slide-11.png",
+    "outputs/slide-12.png",
+    "outputs/slide-13.png",
+    "outputs/slide-14.png",
+    "outputs/slide-15.png",
+    "outputs/slide-16.png",
+    "outputs/slide-17.png",
+    "outputs/slide-18.png"
+  ],
   "blocked_slides": [],
-  "slides": [],
+  "next_slide_to_generate": null,
+  "slides": [
+    {
+      "slide": 1,
+      "content_version": "1.0",
+      "role": "hook",
+      "exact_text": [
+        "pre-workout rituals",
+        "tier list",
+        "(what you do before the gym)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-9b6bf90c-dea4-4bf8-8f5a-0c0e1ca9dc83.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic\nAsset type: slide 01 of Harda's pre-workout rituals S2 tier-list carousel, final 1080 × 1350 portrait image.\nInput image: the most recent image is the approved LW-CAR-0023 S2 carousel cover; match its typography hierarchy, spacing, illustration finish and layout closely.\nPrimary request: Recreate the same S2 cover layout and style, changing only its exact text and figure pose as specified here.\nScene/backdrop: flat opaque #F0F1EB, no texture, arch, panels or additional decoration. Keep top 110 px clear except for the official brand wordmark placed later.\nSubject and composition: centered headline group in the upper half, with a realistic white/light-grey bald faceless anatomical mannequin in the lower half, cropped around thighs, holding a plain unbranded coffee cup and wearing a gym bag over one shoulder. Fine grey anatomical shading, smooth featureless pelvis, no highlighted muscles. Clean editorial gym infographic.\nStyle: match the approved reference's heavy tight lowercase grotesk headline, dark #2A2A2A; smaller centered regular italic grey subtitle #6B6B6B; coral #F26445 marker bar behind the second title line; exact style of reference. Leave top-left logo area blank for later placement.\nText verbatim and only these words:\n\"pre-workout rituals\"\n\"tier list\"\n\"(what you do before the gym)\"\nThe title occupies two centered lines; coral marker behind \"tier list\". Do not add any other text, icons, phone UI, watermarks or signature.",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "content_version": "1.0",
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "please stop"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-152fb4f7-0a21-4aba-9321-c6927c532d3d.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic\nAsset type: S2 tier-divider slide, 1080 × 1350 portrait, in the same carousel as the most recent approved-style S2 cover.\nInput image: the most recent image is the S2 cover; match its flat off-white background, logo placement area, heavy grotesk typography, spacing and graphic finish. This slide is a tier divider, not another cover.\nComposition: clean opaque #F0F1EB background. Center a group around the vertical middle: rounded square tile in #5BDCE3 with a soft shadow, a very large bold white capital F inside; to its right, very large heavy tight lowercase \"tier\" in #2A2A2A. Center the italic regular grey subtitle \"please stop\" below the group. Leave the top-left logo area blank for the real Harda logo to be inserted later. Generous negative space.\nExact text only: \"F\", \"tier\", \"please stop\". No figure, no other wording, no extra icons, phone, watermark, signature, arch, texture or panel.",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "content_version": "1.0",
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "20 minutes in the car",
+        "scrolling before you walk in. we see you."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-7ac0695c-2e6a-4f18-aecc-069d819825a1.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 carousel item slide, 1080 × 1350 portrait. The supplied recent image is the approved S2 item-slide reference; match its exact hierarchy, spacing and visual style. Clean opaque #F0F1EB. Leave top-left for actual Harda logo insertion and keep top 110 px clear. Place a large very heavy dark #2A2A2A number at upper left, then the exact lowercase item title on a flat coral #F26445 marker bar; put exactly one filled coral star and four empty pale-grey stars beneath. Body copy in regular dark sans, left-aligned, at most two lines. Lower part: realistic white/light-grey bald faceless mannequin, fine grey shading, featureless smooth pelvis, opaque #2A2A2A shorts, seated in a car seat looking at a phone with the screen turned away, side view. No colored muscles, no readable phone screen, no car-brand marks. Exact text only: \"#10\" / \"20 minutes in the car\" / \"scrolling before you walk in. we see you.\" No additional words, watermark, signature, panels or texture.",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "content_version": "1.0",
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "skipping the warm-up",
+        "straight to the heavy set. bold."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [
+        {
+          "attempt": 2,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-3b719ced-18fd-4cf9-bfe8-cc5bab0c501d.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 1 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, walking straight to a loaded barbell, front view. No colored muscles or branded props. Exact text only: \"#9\", \"skipping the warm-up\", \"straight to the heavy set. bold.\". No extra wording, phone, watermark, texture or panel.\n\nRetry correction: retain exact text and layout, use a simpler neutral pose and plain unbranded props; ensure clean opaque background.",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "content_version": "1.0",
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "it’s fine, i guess"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-bc571786-6d1c-4539-bd30-ab893627e408.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-divider carousel slide, 1080 × 1350 portrait. Match the supplied S2 reference style and layout. Background solid opaque #F0F1EB. Center a rounded square tile with soft shadow in #3FCF5E, large bold white \"C\" inside, and oversized heavy tight lowercase dark #2A2A2A \"tier\" to its right. Center exact italic regular grey #6B6B6B subtitle \"it’s fine, i guess\" beneath. Keep top 110 px free except leave the logo area blank for exact official-logo insertion. Exact text only: \"C\", \"tier\", \"it’s fine, i guess\". No mannequin, other wording, texture, arch, panels, watermark, signature or icons.",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "content_version": "1.0",
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "the gym selfie",
+        "one is fine. ten is a photoshoot."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-75792bc9-5324-458f-ae4e-00b0d9da6135.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 2 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, taking a mirror selfie with a phone, side view. No colored muscles or branded props. Exact text only: \"#8\", \"the gym selfie\", \"one is fine. ten is a photoshoot.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "content_version": "1.0",
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "energy drink",
+        "it works, but not every day."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-6a3a8f5a-e26a-488c-a489-68dd81c851b8.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 2 filled coral stars and one half-filled coral star with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, holding a plain unbranded can, front view. No colored muscles or branded props. Exact text only: \"#7\", \"energy drink\", \"it works, but not every day.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "content_version": "1.0",
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 6 are next",
+        "#1 is the one",
+        "most people skip."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "GitHub blob copy",
+          "status": "succeeded",
+          "source_file": "assets/cta.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copied unchanged from carousels/LW-CAR-0137/assets/cta.png as instructed.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "content_version": "1.0",
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "solid"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-a47cac8e-426e-4d9b-b6c7-ec77454ba8c8.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-divider carousel slide, 1080 × 1350 portrait. Match the supplied S2 reference style and layout. Background solid opaque #F0F1EB. Center a rounded square tile with soft shadow in #FFD95A, large bold white \"B\" inside, and oversized heavy tight lowercase dark #2A2A2A \"tier\" to its right. Center exact italic regular grey #6B6B6B subtitle \"solid\" beneath. Keep top 110 px free except leave the logo area blank for exact official-logo insertion. Exact text only: \"B\", \"tier\", \"solid\". No mannequin, other wording, texture, arch, panels, watermark, signature or icons.",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "content_version": "1.0",
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "picking the playlist",
+        "takes longer than the warm-up."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-cf026fa7-5382-4930-b3b6-5d3b828c5f51.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 3 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, sitting on a bench with headphones, looking at a phone, front view. No colored muscles or branded props. Exact text only: \"#6\", \"picking the playlist\", \"takes longer than the warm-up.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "content_version": "1.0",
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "pre-workout powder",
+        "tingly face, no guarantees."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-9879314a-6bde-42ae-aab9-c5c3e9dd8980.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 3 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, holding a plain shaker, front view. No colored muscles or branded props. Exact text only: \"#5\", \"pre-workout powder\", \"tingly face, no guarantees.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "content_version": "1.0",
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "great"
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-3f14f4dc-4879-4970-af9b-75e29a225ac4.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-divider carousel slide, 1080 × 1350 portrait. Match the supplied S2 reference style and layout. Background solid opaque #F0F1EB. Center a rounded square tile with soft shadow in #FF9A52, large bold white \"A\" inside, and oversized heavy tight lowercase dark #2A2A2A \"tier\" to its right. Center exact italic regular grey #6B6B6B subtitle \"great\" beneath. Keep top 110 px free except leave the logo area blank for exact official-logo insertion. Exact text only: \"A\", \"tier\", \"great\". No mannequin, other wording, texture, arch, panels, watermark, signature or icons.",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "content_version": "1.0",
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "coffee",
+        "cheap, simple and it works for most people."
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-eaa9e603-9f2c-4189-96b8-7415416b6503.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 4 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, holding a plain coffee cup, smiling posture, front view. No colored muscles or branded props. Exact text only: \"#4\", \"coffee\", \"cheap, simple and it works for most people.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "content_version": "1.0",
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "a light warm-up set",
+        "your body says thank you."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f28e31d4-0f6e-4208-9645-de369ddad2de.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 4 filled coral stars and one half-filled coral star with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, squatting with an empty bar, side view. No colored muscles or branded props. Exact text only: \"#3\", \"a light warm-up set\", \"your body says thank you.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "content_version": "1.0",
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "elite"
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ec833841-df3d-45ff-9f69-1b75d30fca08.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-divider carousel slide, 1080 × 1350 portrait. Match the supplied S2 reference style and layout. Background solid opaque #F0F1EB. Center a rounded square tile with soft shadow in #F26445, large bold white \"S\" inside, and oversized heavy tight lowercase dark #2A2A2A \"tier\" to its right. Center exact italic regular grey #6B6B6B subtitle \"elite\" beneath. Keep top 110 px free except leave the logo area blank for exact official-logo insertion. Exact text only: \"S\", \"tier\", \"elite\". No mannequin, other wording, texture, arch, panels, watermark, signature or icons.",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "content_version": "1.0",
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "a real meal earlier",
+        "energy you can actually use."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-53a58458-6c4b-4abd-b98b-ee2376f635c8.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 5 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, sitting at a table with a plate of food, side view. No colored muscles or branded props. Exact text only: \"#2\", \"a real meal earlier\", \"energy you can actually use.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "content_version": "1.0",
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "planning today’s workout",
+        "you walk in knowing exactly what to beat."
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ffe36ed8-e25d-4191-88d3-090736a6771c.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: S2 tier-list item slide, 1080 × 1350 portrait. Match the approved S2 item reference: solid opaque #F0F1EB background, clean layout with top-left logo area blank (leave top 110 px clear). Set the exact dark #2A2A2A number first, then the exact heavy lowercase title on a coral #F26445 marker bar, then 5 filled coral stars with remaining stars pale grey #D6D6D2. Put exact body text in regular dark sans left-aligned, up to two lines. In the lower half show a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth featureless pelvis and opaque #2A2A2A shorts, standing by a squat rack looking at a phone (screen not visible), focused, front view. No colored muscles or branded props. Exact text only: \"#1\", \"planning today’s workout\", \"you walk in knowing exactly what to beat.\". No extra wording, phone, watermark, texture or panel.",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "content_version": "1.0",
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set you lift, so you know what to beat today.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-b6309d24-1798-49a9-878c-a0df94ea1c3f.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Use case: infographic. Asset type: final S2 carousel ending slide, 1080 × 1350 portrait. Match the supplied approved S2 ending layout. Solid opaque #F0F1EB, no texture or arch. Leave top-left logo area blank. Generate text only; do not draw any phone, hand, app, UI, device or illustration. Place the bold lowercase dark #2A2A2A headline in the upper portion and the exact regular dark body below; accent marker bars in #F26445 under the exact phrases specified. Keep all text well above y=730 with enough room for a phone strip to be pasted starting at y=800, leaving at least 40 px clearance. Exact text only: \"harda tracks every set you lift, so you know what to beat today.\", \"log your workouts and check your muscle balance.\". No additional wording or marks.",
+      "prompt_file": "prompts/slide-18.txt"
+    }
+  ],
   "agent_visual_review": "not_performed",
-  "user_review": "pending"
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0137-phone.zip"
 }
