@@ -12,9 +12,31 @@
   },
   "background": "CLEAN #F0F1EB",
   "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
-  "generated_images": [],
-  "blocked_slides": [],
-  "next_slide_to_generate": 1,
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png"
+  ],
+  "blocked_slides": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "next_slide_to_generate": 4,
   "slides": [
     {
       "slide": 1,
@@ -25,9 +47,25 @@
         "(ranked worst to best)"
       ],
       "file": "outputs/slide-01.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-6d6ae31a-b9e1-463a-82f7-3e00f866fbfb.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second line only, italic regular grey #6B6B6B subtitle. Lower area: realistic white/light-grey bald faceless anatomical mannequin, front view full body standing with one leg forward and flexed, quads filled #F26445 and all other muscles grey, fine anatomical shading, opaque dark shorts. Leave top 110px clear for official logo compositing. Exact text only: \"quads\" / \"tier list\" / \"(ranked worst to best)\".",
@@ -42,9 +80,25 @@
         "skip these"
       ],
       "file": "outputs/slide-02.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-83c1053b-f9ab-433f-b340-27ece2452635.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"skip these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"skip these\".",
@@ -59,9 +113,25 @@
         "it burns, but builds very little muscle."
       ],
       "file": "outputs/slide-03.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-47acf967-dc53-44e4-a3b6-7bf6605e70cc.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#12\" first; heavy lowercase item title \"wall sit\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"it burns, but builds very little muscle.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; back against a wall, knees at 90 degrees, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#12\" / \"wall sit\" / \"it burns, but builds very little muscle.\".",
