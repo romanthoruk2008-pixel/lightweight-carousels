@@ -27,14 +27,13 @@
     "outputs/slide-12.png",
     "outputs/slide-13.png",
     "outputs/slide-14.png",
-    "outputs/slide-15.png"
+    "outputs/slide-15.png",
+    "outputs/slide-16.png",
+    "outputs/slide-17.png",
+    "outputs/slide-18.png"
   ],
-  "blocked_slides": [
-    16,
-    17,
-    18
-  ],
-  "next_slide_to_generate": 16,
+  "blocked_slides": [],
+  "next_slide_to_generate": null,
   "slides": [
     {
       "slide": 1,
@@ -531,9 +530,25 @@
         "the deepest stretch dumbbells give."
       ],
       "file": "outputs/slide-16.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-1fbf0db5-3a19-4db4-a89f-d1ba3df53d06.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#2\" first; heavy lowercase item title \"incline db curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"the deepest stretch dumbbells give.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated on an incline bench, arms hanging back, curling dumbbells, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#2\" / \"incline db curl\" / \"the deepest stretch dumbbells give.\".",
@@ -548,9 +563,25 @@
         "a stretch and tension the whole rep."
       ],
       "file": "outputs/slide-17.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-8f395016-6645-4ff9-8104-5cc1677dbda1.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#1\" first; heavy lowercase item title \"bayesian cable curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a stretch and tension the whole rep.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; facing away from a low cable, one arm behind the body, curling, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#1\" / \"bayesian cable curl\" / \"a stretch and tension the whole rep.\".",
@@ -564,9 +595,26 @@
         "log your workouts and check your muscle balance."
       ],
       "file": "outputs/slide-18.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-dfa962d2-c54c-4fa1-8636-a81f6a3c9376.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71",
+            "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png composited unchanged at x=0,y=800"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and exact left-aligned text. Large lowercase heavy dark headline \"harda tracks every set and shows if your arms keep up.\"; follow its specified style: large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set' and 'your arms keep up'. Regular dark body \"log your workouts and check your muscle balance.\". Keep body above y=750, leaving room for the phone strip. Leave top 110px clear for official logo. Never draw a phone, hand, app or UI; paste the official phone strip unchanged across the width at y=800.",
