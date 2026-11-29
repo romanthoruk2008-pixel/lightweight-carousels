@@ -17,10 +17,10 @@
     "outputs/slide-02.png",
     "outputs/slide-03.png",
     "outputs/slide-04.png",
-    "outputs/slide-05.png"
+    "outputs/slide-05.png",
+    "outputs/slide-06.png"
   ],
   "blocked_slides": [
-    6,
     7,
     8,
     9,
@@ -34,7 +34,7 @@
     17,
     18
   ],
-  "next_slide_to_generate": 6,
+  "next_slide_to_generate": 7,
   "slides": [
     {
       "slide": 1,
@@ -210,9 +210,25 @@
         "every set, a flex check."
       ],
       "file": "outputs/slide-06.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-1d036204-984f-4c76-87d0-c77cd32d854e.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"the mirror guy\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"every set, a flex check.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; flexing in a plain mirror, side view. Friendly, unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"the mirror guy\" / \"every set, a flex check.\".",
