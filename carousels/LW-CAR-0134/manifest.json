@@ -24,17 +24,17 @@
     "outputs/slide-09.png",
     "outputs/slide-10.png",
     "outputs/slide-11.png",
-    "outputs/slide-12.png"
+    "outputs/slide-12.png",
+    "outputs/slide-13.png",
+    "outputs/slide-14.png",
+    "outputs/slide-15.png"
   ],
   "blocked_slides": [
-    13,
-    14,
-    15,
     16,
     17,
     18
   ],
-  "next_slide_to_generate": 13,
+  "next_slide_to_generate": 16,
   "slides": [
     {
       "slide": 1,
@@ -432,9 +432,25 @@
         "an upright torso and all quads."
       ],
       "file": "outputs/slide-13.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f9207d2e-e925-42fd-a066-9ce701713477.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#4\" first; heavy lowercase item title \"front squat\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"an upright torso and all quads.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; front squat, bar on the front of the shoulders, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#4\" / \"front squat\" / \"an upright torso and all quads.\".",
@@ -449,9 +465,25 @@
         "one leg, a deep stretch, brutal."
       ],
       "file": "outputs/slide-14.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-99eb7508-a107-4504-b430-9159182a3807.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"bulgarian split squat\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"one leg, a deep stretch, brutal.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; rear foot on a bench, front knee bent deep, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"bulgarian split squat\" / \"one leg, a deep stretch, brutal.\".",
@@ -466,9 +498,25 @@
         "the best of the best"
       ],
       "file": "outputs/slide-15.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-1973e9d5-c7ce-40ab-bfa6-760d4968f7fb.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"the best of the best\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"the best of the best\".",
