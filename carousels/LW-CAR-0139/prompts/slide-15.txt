@@ -1,0 +1,1 @@
+S2 tier divider, opaque #F0F1EB, centered rounded square #F26445 tile with white S, very heavy lowercase dark "tier", italic grey subtitle. Leave top-left logo area. Exact text "S", "tier", "elite" only. No figure or extra text.

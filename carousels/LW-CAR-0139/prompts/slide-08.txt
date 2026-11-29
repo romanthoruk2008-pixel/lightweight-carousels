@@ -1,0 +1,1 @@
+Copy ready CTA unchanged from assets/cta.png.

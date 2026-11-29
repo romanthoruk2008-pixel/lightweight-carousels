@@ -1,13 +1,594 @@
 {
   "carousel_id": "LW-CAR-0139",
   "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "source_commit": "907b791910c8e6ec07f516cc27ddf13978f6c105",
   "branch": "claude/charming-einstein-xgejky",
-  "status": "in_progress",
+  "reference_id": null,
+  "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
+  "status": "incomplete",
   "carousel_complete": false,
-  "next_slide_to_generate": 1,
-  "generated_images": [],
-  "blocked_slides": [],
-  "slides": [],
+  "scope": {
+    "total_slides": 18
+  },
+  "background": "CLEAN #F0F1EB",
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png",
+    "outputs/slide-07.png",
+    "outputs/slide-08.png",
+    "outputs/slide-09.png",
+    "outputs/slide-10.png"
+  ],
+  "blocked_slides": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "next_slide_to_generate": 11,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "gym habits",
+        "tier list",
+        "(worst to best)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-667fedf3-2547-4cc4-83dc-224f31126b5c.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list cover, 1080x1350, solid opaque #F0F1EB, heavy tight lowercase dark grotesk headline, coral #F26445 title marker, grey italic subtitle, official logo area blank. Lower half: white/light-grey bald faceless anatomical mannequin with fine grey shading and dark shorts, front view from thighs up standing by squat rack, arms crossed. No colored muscles. Exact text only \"gym habits\", \"tier list\", \"(worst to best)\".",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "drop these"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-76c4c55e-9f2c-4f5c-b734-ecf3732d67f3.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, opaque #F0F1EB, centered rounded square #5BDCE3 tile with white F, very heavy lowercase dark \"tier\", italic grey subtitle. Leave top-left logo area. Exact text \"F\", \"tier\", \"drop these\" only. No figure or extra text.",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "ego lifting",
+        "heavy weight, half reps, sore joints."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-7736e78c-30f0-493d-855e-eccbb3eee900.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 1 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, struggling with a too-heavy barbell curl, swinging, front view; plain gym props. Leave logo area. Exact text \"#10\", \"ego lifting\", \"heavy weight, half reps, sore joints.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "phone breaks between sets",
+        "a 2-minute rest becomes 15."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-eae51bb0-d086-4f61-911c-d9521e43201d.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 1 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, sitting on a bench scrolling a phone (screen not visible), front view; plain gym props. Leave logo area. Exact text \"#9\", \"phone breaks between sets\", \"a 2-minute rest becomes 15.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "be careful"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-97e5761e-07bd-43ac-b3b2-8cb11d42ec43.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, opaque #F0F1EB, centered rounded square #3FCF5E tile with white C, very heavy lowercase dark \"tier\", italic grey subtitle. Leave top-left logo area. Exact text \"C\", \"tier\", \"be careful\" only. No figure or extra text.",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "failure on every set",
+        "you can’t recover from that every day."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f9cff81b-801c-498c-81a2-364d23b18a68.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 2 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, collapsing at the end of a bench press, side view; plain gym props. Leave logo area. Exact text \"#8\", \"failure on every set\", \"you can’t recover from that every day.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "copying influencer programs",
+        "their plan isn’t built for you."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-e2177c1d-d9cf-4dd7-9620-48d3ec709531.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 2 filled coral stars and half a star, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, looking at a phone and copying a pose, front view; plain gym props. Leave logo area. Exact text \"#7\", \"copying influencer programs\", \"their plan isn’t built for you.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 6 are next",
+        "#1 is the habit",
+        "most people skip."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "GitHub blob copy",
+          "status": "succeeded",
+          "source_file": "assets/cta.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copy ready CTA unchanged from assets/cta.png.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "good"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-73bff470-d225-4051-bed5-2490b7a32f00.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, opaque #F0F1EB, centered rounded square #FFD95A tile with white B, very heavy lowercase dark \"tier\", italic grey subtitle. Leave top-left logo area. Exact text \"B\", \"tier\", \"good\" only. No figure or extra text.",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "training with a buddy",
+        "great, if you actually train."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-6fbaaf6f-4415-4577-9395-533b257074a1.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 3 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, two figures doing a high five between sets, front view; plain gym props. Leave logo area. Exact text \"#6\", \"training with a buddy\", \"great, if you actually train.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "stretching after",
+        "your body says thank you."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 3 filled coral stars and half a star, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, stretching the hamstrings on a mat, side view; plain gym props. Leave logo area. Exact text \"#5\", \"stretching after\", \"your body says thank you.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "great"
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, opaque #F0F1EB, centered rounded square #FF9A52 tile with white A, very heavy lowercase dark \"tier\", italic grey subtitle. Leave top-left logo area. Exact text \"A\", \"tier\", \"great\" only. No figure or extra text.",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "warming up every time",
+        "the boring habit that keeps you training."
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 4 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, squatting with an empty bar, side view; plain gym props. Leave logo area. Exact text \"#4\", \"warming up every time\", \"the boring habit that keeps you training.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "resting properly",
+        "a real rest means a stronger next set."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 4 filled coral stars and half a star, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, sitting on a bench drinking from a plain water bottle, calm, front view; plain gym props. Leave logo area. Exact text \"#3\", \"resting properly\", \"a real rest means a stronger next set.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "elite"
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, opaque #F0F1EB, centered rounded square #F26445 tile with white S, very heavy lowercase dark \"tier\", italic grey subtitle. Leave top-left logo area. Exact text \"S\", \"tier\", \"elite\" only. No figure or extra text.",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "sleeping enough",
+        "you grow while you sleep, not while you lift."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 5 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, lying in bed asleep, side view; plain gym props. Leave logo area. Exact text \"#2\", \"sleeping enough\", \"you grow while you sleep, not while you lift.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "tracking every set",
+        "you can’t beat last week if you don’t remember it."
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 5 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, standing by a rack, logging on a phone (screen not visible), focused, front view; plain gym props. Leave logo area. Exact text \"#1\", \"tracking every set\", \"you can’t beat last week if you don’t remember it.\". No extra wording, no colored muscles.",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set you lift. the #1 habit on this list.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [],
+      "errors": [
+        {
+          "attempt": 1,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 2,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        },
+        {
+          "attempt": 3,
+          "error": "requested the last 1 conversation images, but only 0 were available"
+        }
+      ],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 product ending, 1080x1350, opaque #F0F1EB, generate only text and background. Do not draw a phone, hand, app or UI; official muscle-balance phone strip will be inserted at y=800 with at least 40px body-text gap. Bold lowercase headline with coral bars under \"every set you lift\" and \"the #1 habit\"; regular body, logo area blank. Exact text \"harda tracks every set you lift. the #1 habit on this list.\", \"log your workouts and check your muscle balance.\".",
+      "prompt_file": "prompts/slide-18.txt"
+    }
+  ],
   "agent_visual_review": "not_performed",
-  "user_review": "pending"
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0139-phone.zip"
 }
