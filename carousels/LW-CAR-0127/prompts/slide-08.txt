@@ -1,0 +1,1 @@
+Copy the ready CTA image from carousels/LW-CAR-0127/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.
