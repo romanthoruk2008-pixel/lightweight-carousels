@@ -4,10 +4,251 @@
   "branch": "claude/charming-einstein-xgejky",
   "status": "in_progress",
   "carousel_complete": false,
-  "next_slide_to_generate": 1,
-  "generated_images": [],
+  "next_slide_to_generate": 8,
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png",
+    "outputs/slide-07.png"
+  ],
   "blocked_slides": [],
-  "slides": [],
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "gym snacks",
+        "tier list",
+        "(in our opinion)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-9c832b36-b4da-4829-9fa0-1123a8f9e367.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list cover, clean opaque #F0F1EB, approved Harda heavy lowercase grotesk. Exact copy: \"gym snacks\", \"tier list\", \"(in our opinion)\". Coral #F26445 marker behind \"tier list\", italic grey subtitle, white faceless mannequin holding banana and plain shaker, dark shorts. Leave logo area for official logo.",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "skip these"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-5cfd908d-823e-40b5-9326-387829a98f35.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider on opaque #F0F1EB. Rounded square #5BDCE3 tile with white F, bold dark lowercase tier and italic grey subtitle. Exact copy: \"F\", \"tier\", \"skip these\". Leave logo area. No figure.",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "nothing all day",
+        "running on air is not a plan."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-8b332bae-ef0a-4d1f-b8c7-6c686e118d98.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier item slide, clean opaque #F0F1EB. Exact copy: \"#10\", \"nothing all day\", \"running on air is not a plan.\". Coral title marker, 1 coral stars, remaining grey stars. White faceless mannequin with dark shorts, fine shading: sitting on a bench with an empty plate, front view. Leave logo area. Plain unbranded props.",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "candy bar",
+        "tasty now, crash mid-set."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-412cb6fb-4fbb-4ee3-8818-c31a580acf44.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier item slide, clean opaque #F0F1EB. Exact copy: \"#9\", \"candy bar\", \"tasty now, crash mid-set.\". Coral title marker, 1 coral stars, remaining grey stars. White faceless mannequin with dark shorts, fine shading: holding a plain unbranded candy bar, front view. Leave logo area. Plain unbranded props.",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "you can do better"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d811869f-7ac3-4fc0-a8ec-5e9e5e7e68a4.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider on opaque #F0F1EB. Rounded square #3FCF5E tile with white C, bold dark lowercase tier and italic grey subtitle. Exact copy: \"C\", \"tier\", \"you can do better\". Leave logo area. No figure.",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "granola bar",
+        "fine, but often mostly sugar."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-3331abc5-8d61-4e69-b812-7327fde75d14.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier item slide, clean opaque #F0F1EB. Exact copy: \"#8\", \"granola bar\", \"fine, but often mostly sugar.\". Coral title marker, 2 coral stars and a half star, remaining grey stars. White faceless mannequin with dark shorts, fine shading: holding a plain bar, front view. Leave logo area. Plain unbranded props.",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "protein bar",
+        "handy, but some are just candy."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-39ec30b7-ebfe-41cc-a264-2fe09ae21217.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "official logo composited x48 y19 218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier item slide, clean opaque #F0F1EB. Exact copy: \"#7\", \"protein bar\", \"handy, but some are just candy.\". Coral title marker, 2 coral stars and a half star, remaining grey stars. White faceless mannequin with dark shorts, fine shading: holding a plain unbranded bar while walking with a gym bag, side view. Leave logo area. Plain unbranded props.",
+      "prompt_file": "prompts/slide-07.txt"
+    }
+  ],
   "agent_visual_review": "not_performed",
-  "user_review": "pending"
+  "user_review": "pending",
+  "checkpoint_note": "Tool orchestration error after slide 7; outputs reconciled from generated image files and committed before resuming at slide 8."
 }
