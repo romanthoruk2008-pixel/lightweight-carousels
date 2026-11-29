@@ -28,13 +28,13 @@
     "outputs/slide-13.png",
     "outputs/slide-14.png",
     "outputs/slide-15.png",
-    "outputs/slide-16.png"
+    "outputs/slide-16.png",
+    "outputs/slide-17.png"
   ],
   "blocked_slides": [
-    17,
     18
   ],
-  "next_slide_to_generate": 17,
+  "next_slide_to_generate": 18,
   "slides": [
     {
       "slide": 1,
@@ -555,25 +555,28 @@
         "you can’t beat last week if you don’t remember it."
       ],
       "file": "outputs/slide-17.png",
-      "attempts": [],
-      "errors": [
+      "attempts": [
         {
           "attempt": 1,
-          "error": "requested the last 1 conversation images, but only 0 were available"
-        },
-        {
-          "attempt": 2,
-          "error": "requested the last 1 conversation images, but only 0 were available"
-        },
-        {
-          "attempt": 3,
-          "error": "requested the last 1 conversation images, but only 0 were available"
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-e1125425-c873-4cdb-800d-68a599e1e4d8.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
         }
       ],
-      "save_status": "not_saved",
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
-      "prompt": "S2 item slide, 1080x1350, opaque #F0F1EB. Rank, heavy lowercase title on coral marker, 5 filled coral stars, pale-grey empty stars, regular dark body. Lower area: white/light-grey bald faceless anatomical mannequin with fine grey shading, smooth pelvis, dark shorts, standing by a rack, logging on a phone (screen not visible), focused, front view; plain gym props. Leave logo area. Exact text \"#1\", \"tracking every set\", \"you can’t beat last week if you don’t remember it.\". No extra wording, no colored muscles.",
+      "prompt": "S2 tier-list carousel slide, 1080x1350 portrait. Solid opaque #F0F1EB background, no texture. Heavy tight grotesk headlines in #2A2A2A, lowercase exactly as supplied; clean regular sans body in #2A2A2A; italic tier subtitles in #6B6B6B. Leave the top 110 px free for the official logo to be composited later. The lower half may contain a realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, a featureless smooth pelvis and opaque #2A2A2A shorts. Use plain black/grey unbranded gym equipment, no readable text and no coloured muscles. Exact text only: \"#1\" / \"tracking every set\" / \"you can’t beat last week if you don’t remember it.\". Put rank \"#1\" above the heavy lowercase item title \"tracking every set\" on a coral #F26445 marker bar (not behind the rank). Beneath the title show 5 filled coral stars and 0 empty pale-grey #D6D6D2 stars. Place the exact body \"you can’t beat last week if you don’t remember it.\" below in regular dark sans, left aligned. Lower half illustration: standing by a rack, logging on a phone (screen not visible), focused, front view. No extra text or added design elements.",
       "prompt_file": "prompts/slide-17.txt"
     },
     {
