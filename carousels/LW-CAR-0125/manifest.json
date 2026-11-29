@@ -1,0 +1,363 @@
+{
+  "carousel_id": "LW-CAR-0125",
+  "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "branch": "claude/charming-einstein-xgejky",
+  "reference_id": null,
+  "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
+  "status": "in_progress",
+  "carousel_complete": false,
+  "scope": {
+    "total_slides": 20
+  },
+  "background": "CLEAN #F0F1EB",
+  "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
+  "generated_images": [],
+  "blocked_slides": [],
+  "next_slide_to_generate": 1,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "calves",
+        "tier list",
+        "(ranked worst to best)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second line only, italic regular grey #6B6B6B subtitle. Lower area: realistic white/light-grey bald faceless anatomical mannequin, rear view full body standing up on the toes, calves filled #F26445 with all other muscles grey, fine anatomical shading, dark shorts. Leave top 110px clear for official logo compositing. Exact text only: \"calves\" / \"tier list\" / \"(ranked worst to best)\".",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "skip these"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"skip these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"skip these\".",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #12",
+      "exact_text": [
+        "#12",
+        "jump rope for calves",
+        "great for conditioning, not for calf size."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#12\" first; heavy lowercase item title \"jump rope for calves\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"great for conditioning, not for calf size.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; skipping a jump rope, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#12\" / \"jump rope for calves\" / \"great for conditioning, not for calf size.\".",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #11",
+      "exact_text": [
+        "#11",
+        "walking on toes",
+        "it burns, but there’s almost no load."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#11\" first; heavy lowercase item title \"walking on toes\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"it burns, but there’s almost no load.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; walking on the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#11\" / \"walking on toes\" / \"it burns, but there’s almost no load.\".",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "you can do better"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #3FCF5E tile with soft shadow and large bold white \"C\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"you can do better\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"C\" / \"tier\" / \"you can do better\".",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "calf raise without a step",
+        "no stretch at the bottom. half the rep is missing."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#10\" first; heavy lowercase item title \"calf raise without a step\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"no stretch at the bottom. half the rep is missing.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; calf raise on flat ground, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#10\" / \"calf raise without a step\" / \"no stretch at the bottom. half the rep is missing.\".",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "bodyweight single-leg raise",
+        "fine at home, hard to load."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#9\" first; heavy lowercase item title \"bodyweight single-leg raise\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"fine at home, hard to load.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; single-leg calf raise on flat ground, holding a wall, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#9\" / \"bodyweight single-leg raise\" / \"fine at home, hard to load.\".",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 8 are next",
+        "calves won’t grow?",
+        "track them."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copy the ready CTA image from carousels/LW-CAR-0125/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "solid picks"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FFD95A tile with soft shadow and large bold white \"B\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"solid picks\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"B\" / \"tier\" / \"solid picks\".",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "farmer’s walk on toes",
+        "calves and grip at the same time."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"farmer’s walk on toes\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"calves and grip at the same time.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; walking on the toes holding heavy dumbbells, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"farmer’s walk on toes\" / \"calves and grip at the same time.\".",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "donkey calf raise",
+        "a great stretch, but rare in most gyms."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#7\" first; heavy lowercase item title \"donkey calf raise\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a great stretch, but rare in most gyms.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; on a donkey calf raise machine, hinged forward, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#7\" / \"donkey calf raise\" / \"a great stretch, but rare in most gyms.\".",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "smith machine calf raise",
+        "easy to load on a step."
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#6\" first; heavy lowercase item title \"smith machine calf raise\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"easy to load on a step.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; smith machine bar on the shoulders, toes on a step, up on the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#6\" / \"smith machine calf raise\" / \"easy to load on a step.\".",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "worth your time"
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FF9A52 tile with soft shadow and large bold white \"A\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"worth your time\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"A\" / \"tier\" / \"worth your time\".",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "seated calf raise",
+        "trains the lower calf with bent knees."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#5\" first; heavy lowercase item title \"seated calf raise\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"trains the lower calf with bent knees.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated calf raise machine, up on the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#5\" / \"seated calf raise\" / \"trains the lower calf with bent knees.\".",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "single-leg db calf raise",
+        "one leg, a deep stretch, works anywhere."
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#4\" first; heavy lowercase item title \"single-leg db calf raise\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"one leg, a deep stretch, works anywhere.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; one foot on a step, dumbbell in one hand, up on the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#4\" / \"single-leg db calf raise\" / \"one leg, a deep stretch, works anywhere.\".",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "hack squat calf raise",
+        "heavy and stable on a machine you already use."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"hack squat calf raise\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"heavy and stable on a machine you already use.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; on a hack squat machine, pushing with the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"hack squat calf raise\" / \"heavy and stable on a machine you already use.\".",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "build your calves on these"
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"build your calves on these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"build your calves on these\".",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "leg press calf raise",
+        "a huge stretch and you can go really heavy."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#2\" first; heavy lowercase item title \"leg press calf raise\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a huge stretch and you can go really heavy.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated in a 45-degree leg press, pushing the platform with the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#2\" / \"leg press calf raise\" / \"a huge stretch and you can go really heavy.\".",
+      "prompt_file": "prompts/slide-18.txt"
+    },
+    {
+      "slide": 19,
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "standing calf raise",
+        "the classic for a reason. full stretch, heavy load."
+      ],
+      "file": "outputs/slide-19.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#1\" first; heavy lowercase item title \"standing calf raise\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"the classic for a reason. full stretch, heavy load.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing calf raise machine, up on the toes, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#1\" / \"standing calf raise\" / \"the classic for a reason. full stretch, heavy load.\".",
+      "prompt_file": "prompts/slide-19.txt"
+    },
+    {
+      "slide": 20,
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set and shows if your legs keep up.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-20.png",
+      "attempts": [],
+      "errors": [],
+      "save_status": "not_saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and exact left-aligned text. Large lowercase heavy dark headline \"harda tracks every set and shows if your legs keep up.\"; follow its specified style: large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set' and 'your legs keep up'. Regular dark body \"log your workouts and check your muscle balance.\". Keep body above y=750, leaving room for the phone strip. Leave top 110px clear for official logo. Never draw a phone, hand, app or UI; paste the official phone strip unchanged across the width at y=800.",
+      "prompt_file": "prompts/slide-20.txt"
+    }
+  ],
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0125-phone.zip",
+  "source_commit": "4944daf7b8304e6ccab23dba7fa67dfdd2c82d7b"
+}
