@@ -21,12 +21,12 @@
     "outputs/slide-06.png",
     "outputs/slide-07.png",
     "outputs/slide-08.png",
-    "outputs/slide-09.png"
+    "outputs/slide-09.png",
+    "outputs/slide-10.png",
+    "outputs/slide-11.png",
+    "outputs/slide-12.png"
   ],
   "blocked_slides": [
-    10,
-    11,
-    12,
     13,
     14,
     15,
@@ -36,7 +36,7 @@
     19,
     20
   ],
-  "next_slide_to_generate": 10,
+  "next_slide_to_generate": 13,
   "slides": [
     {
       "slide": 1,
@@ -335,9 +335,25 @@
         "strong, but more back and glutes than hamstrings."
       ],
       "file": "outputs/slide-10.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-6166f45b-7b74-4744-9f3d-37b09222db30.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"conventional deadlift\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"strong, but more back and glutes than hamstrings.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; conventional barbell deadlift at the top, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"conventional deadlift\" / \"strong, but more back and glutes than hamstrings.\".",
@@ -352,9 +368,25 @@
         "a good stretch, but balance limits the weight."
       ],
       "file": "outputs/slide-11.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-0b7028f4-20df-440f-8124-0ec3c1eb88d1.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#7\" first; heavy lowercase item title \"single-leg rdl\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a good stretch, but balance limits the weight.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing on one leg, hinging forward with a dumbbell, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#7\" / \"single-leg rdl\" / \"a good stretch, but balance limits the weight.\".",
@@ -369,9 +401,25 @@
         "a solid stretch with straighter legs."
       ],
       "file": "outputs/slide-12.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-518cfe0b-7899-43f5-b327-3c7d335be0d6.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#6\" first; heavy lowercase item title \"stiff-leg deadlift\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a solid stretch with straighter legs.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; barbell stiff-leg deadlift, legs almost straight, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#6\" / \"stiff-leg deadlift\" / \"a solid stretch with straighter legs.\".",
