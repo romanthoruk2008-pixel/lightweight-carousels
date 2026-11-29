@@ -15,12 +15,12 @@
   "generated_images": [
     "outputs/slide-01.png",
     "outputs/slide-02.png",
-    "outputs/slide-03.png"
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png"
   ],
   "blocked_slides": [
-    4,
-    5,
-    6,
     7,
     8,
     9,
@@ -36,7 +36,7 @@
     19,
     20
   ],
-  "next_slide_to_generate": 4,
+  "next_slide_to_generate": 7,
   "slides": [
     {
       "slide": 1,
@@ -146,9 +146,25 @@
         "all quads, zero glutes."
       ],
       "file": "outputs/slide-04.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-06888864-8abd-4115-954c-402fdb1bddb1.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#11\" first; heavy lowercase item title \"leg extension\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"all quads, zero glutes.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated leg extension machine, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#11\" / \"leg extension\" / \"all quads, zero glutes.\".",
@@ -163,9 +179,25 @@
         "you can do better"
       ],
       "file": "outputs/slide-05.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-a946c1a0-a69c-49c2-941f-2b04ff2fb94a.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #3FCF5E tile with soft shadow and large bold white \"C\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"you can do better\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"C\" / \"tier\" / \"you can do better\".",
@@ -180,9 +212,25 @@
         "mostly hamstrings."
       ],
       "file": "outputs/slide-06.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-b35302d4-9c9a-4310-a9f7-cecef9152f01.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#10\" first; heavy lowercase item title \"seated leg curl\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"mostly hamstrings.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated leg curl machine, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#10\" / \"seated leg curl\" / \"mostly hamstrings.\".",
