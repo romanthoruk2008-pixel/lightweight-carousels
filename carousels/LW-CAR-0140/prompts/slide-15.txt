@@ -1,0 +1,1 @@
+S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #F26445 tile with soft shadow and large bold white "S" alongside very heavy lowercase dark #2A2A2A "tier"; italic regular grey #6B6B6B subtitle "elite" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: "S" / "tier" / "elite".
