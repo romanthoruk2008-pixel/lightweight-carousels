@@ -19,10 +19,10 @@
     "outputs/slide-04.png",
     "outputs/slide-05.png",
     "outputs/slide-06.png",
-    "outputs/slide-07.png"
+    "outputs/slide-07.png",
+    "outputs/slide-08.png"
   ],
   "blocked_slides": [
-    8,
     9,
     10,
     11,
@@ -34,7 +34,7 @@
     17,
     18
   ],
-  "next_slide_to_generate": 8,
+  "next_slide_to_generate": 9,
   "slides": [
     {
       "slide": 1,
@@ -276,9 +276,16 @@
         "when you plan them."
       ],
       "file": "outputs/slide-08.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "GitHub blob copy",
+          "status": "succeeded",
+          "source_file": "assets/cta.png"
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "Copy the ready CTA image from carousels/LW-CAR-0140/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
