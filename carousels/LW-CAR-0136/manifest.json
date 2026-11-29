@@ -24,17 +24,17 @@
     "outputs/slide-09.png",
     "outputs/slide-10.png",
     "outputs/slide-11.png",
-    "outputs/slide-12.png"
+    "outputs/slide-12.png",
+    "outputs/slide-13.png",
+    "outputs/slide-14.png",
+    "outputs/slide-15.png"
   ],
   "blocked_slides": [
-    13,
-    14,
-    15,
     16,
     17,
     18
   ],
-  "next_slide_to_generate": 13,
+  "next_slide_to_generate": 16,
   "slides": [
     {
       "slide": 1,
@@ -432,9 +432,25 @@
         "stable rows, nothing to cheat."
       ],
       "file": "outputs/slide-13.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ad72fa07-0421-4449-a170-b487a92bc8b3.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#4\" first; heavy lowercase item title \"seated row machine\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"stable rows, nothing to cheat.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated chest-supported row machine, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#4\" / \"seated row machine\" / \"stable rows, nothing to cheat.\".",
@@ -449,9 +465,25 @@
         "every gym has one, and it works."
       ],
       "file": "outputs/slide-14.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-edac0c94-9492-4a34-b529-54770eb6c152.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"lat pulldown\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"every gym has one, and it works.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated lat pulldown, rear view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"lat pulldown\" / \"every gym has one, and it works.\".",
@@ -466,9 +498,25 @@
         "the best of the best"
       ],
       "file": "outputs/slide-15.png",
-      "attempts": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-67417a1f-ad14-4a6d-be4f-db9025a91045.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
       "errors": [],
-      "save_status": "not_saved",
+      "save_status": "pushed_to_target_branch",
       "agent_visual_review": "not_performed",
       "user_review": "pending",
       "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"the best of the best\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"the best of the best\".",
