@@ -1,0 +1,13 @@
+{
+  "carousel_id": "LW-CAR-0139",
+  "content_version": "1.0",
+  "branch": "claude/charming-einstein-xgejky",
+  "status": "in_progress",
+  "carousel_complete": false,
+  "next_slide_to_generate": 1,
+  "generated_images": [],
+  "blocked_slides": [],
+  "slides": [],
+  "agent_visual_review": "not_performed",
+  "user_review": "pending"
+}
