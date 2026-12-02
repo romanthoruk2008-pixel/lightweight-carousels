@@ -1,0 +1,379 @@
+{
+  "carousel_id": "LW-CAR-0140",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#2A2A2A",
+    "text_body_grey": "#6B6B6B",
+    "white": "#FFFFFF",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own tier list, S2 look (owner request 2026-11-28, batch Q). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs and LW-CAR-0023/outputs (owner-approved S2 tier lists)"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Rest day activities tier list 😴 What’s yours? 👇 #restday #gymtok #tierlist #gymhumor",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "rest day activities",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark on an accent marker bar"
+        },
+        {
+          "string": "(be honest)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "not rest",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #10",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "4 hours of scrolling",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "your thumb got the workout.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a couch scrolling a phone (screen not visible), side view"
+    },
+    {
+      "n": 4,
+      "role": "item #9",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "going to the gym anyway",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "it was supposed to be a rest day.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "walking into the gym with a guilty posture, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "meh",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #8",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "eating everything",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "a rest day, not a cheat week.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sitting with many plain food boxes, front view"
+    },
+    {
+      "n": 7,
+      "role": "item #7",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "sleeping all day",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "rest, but you’ll feel worse.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "asleep on a couch in the daytime, side view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "file": "carousels/LW-CAR-0140/assets/cta.png",
+      "text": [
+        {
+          "string": "the top 6 are next",
+          "style": "ready image"
+        },
+        {
+          "string": "rest days count",
+          "style": "ready image"
+        },
+        {
+          "string": "when you plan them.",
+          "style": "ready image"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "good",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #6",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "meal prep",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "future you says thanks.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "packing food into plain containers in a kitchen, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #5",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "a light stretch",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "your back says thanks.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "stretching on a mat, side view"
+    },
+    {
+      "n": 12,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "great",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "a long walk",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "moving without training. perfect.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "walking outside on a path, side view"
+    },
+    {
+      "n": 14,
+      "role": "item #3",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "a sauna session",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "relaxing and great after a hard week.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sitting in a plain wooden sauna with a towel, front view"
+    },
+    {
+      "n": 15,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "elite",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "a full night of sleep",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "this is when you actually grow.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying in bed asleep, side view"
+    },
+    {
+      "n": 17,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "planning next week",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "you start the week knowing what to beat.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sitting at a desk looking at a phone (screen not visible), calm, front view"
+    },
+    {
+      "n": 18,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "harda tracks every set you lift, so you know when you’ve earned the rest.",
+          "style": "large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set you lift' and 'earned the rest'"
+        },
+        {
+          "string": "log your workouts and check your muscle balance.",
+          "style": "regular, text_dark, two lines"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no numbers, studies or citations.",
+    "Ending and mid slide: workout logging and the Muscle balance screen only (real screens)."
+  ]
+}

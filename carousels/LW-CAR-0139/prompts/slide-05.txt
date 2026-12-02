@@ -1,0 +1,1 @@
+S2 tier divider, opaque #F0F1EB, centered rounded square #3FCF5E tile with white C, very heavy lowercase dark "tier", italic grey subtitle. Leave top-left logo area. Exact text "C", "tier", "be careful" only. No figure or extra text.

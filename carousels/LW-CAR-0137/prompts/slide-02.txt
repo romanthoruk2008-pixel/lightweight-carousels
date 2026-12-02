@@ -1,0 +1,5 @@
+Use case: infographic
+Asset type: S2 tier-divider slide, 1080 × 1350 portrait, in the same carousel as the most recent approved-style S2 cover.
+Input image: the most recent image is the S2 cover; match its flat off-white background, logo placement area, heavy grotesk typography, spacing and graphic finish. This slide is a tier divider, not another cover.
+Composition: clean opaque #F0F1EB background. Center a group around the vertical middle: rounded square tile in #5BDCE3 with a soft shadow, a very large bold white capital F inside; to its right, very large heavy tight lowercase "tier" in #2A2A2A. Center the italic regular grey subtitle "please stop" below the group. Leave the top-left logo area blank for the real Harda logo to be inserted later. Generous negative space.
+Exact text only: "F", "tier", "please stop". No figure, no other wording, no extra icons, phone, watermark, signature, arch, texture or panel.

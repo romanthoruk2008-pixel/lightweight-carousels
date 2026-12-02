@@ -1,0 +1,726 @@
+{
+  "carousel_id": "LW-CAR-0024",
+  "brand": "Harda",
+  "content_version": "1.0",
+  "design_style": "S2",
+  "source_commit": "dc97329d37702ab4a23e1a33933ab73dcbdeaacd",
+  "instructions": "prompts/codex-task.md",
+  "style_masters": [
+    "carousels/LW-CAR-0022/outputs"
+  ],
+  "logo": {
+    "file": "assets/logo/harda-logo-full.png",
+    "x": 48,
+    "y": 19,
+    "width": 218,
+    "height": 71,
+    "method": "original PNG with own transparency, no backing patch"
+  },
+  "status": "approved_by_owner_12_of_12",
+  "carousel_complete": true,
+  "generated_images": 12,
+  "agent_visual_review": "not_performed",
+  "user_review": "approved",
+  "authorized_slides": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "approved_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "pending_review_slides": [],
+  "next_slide_to_generate": null,
+  "next_action": "None. All 12 slides accepted by the owner; ready to post.",
+  "remote_save": {
+    "remote": "origin",
+    "branch": "claude/charming-einstein-xgejky",
+    "status": "pushed_to_target_branch",
+    "commit_lookup": "git log -1 -- carousels/LW-CAR-0024/manifest.json"
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "content_version": "1.0",
+      "role": "hook",
+      "exact_text": [
+        "1 exercise",
+        "per muscle",
+        "(if you could only pick one)"
+      ],
+      "file": "outputs/slide-01.png",
+      "prompt_file": "prompts/slide-01.txt",
+      "references": [
+        "carousels/LW-CAR-0022/outputs/slide-01.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:01:00.898822+00:00",
+          "prompt_file": "prompts/slide-01.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-01.png"
+          ],
+          "finished_at": "2026-10-20T08:01:52.543670+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-4308aa0f-db0f-4e60-8735-31314cd6ec95.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-01.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 2,
+      "content_version": "1.0",
+      "role": "muscle chest",
+      "exact_text": [
+        "chest",
+        "incline smith press",
+        "hits your whole chest, and it’s easy to add weight every week."
+      ],
+      "file": "outputs/slide-02.png",
+      "prompt_file": "prompts/slide-02.txt",
+      "references": [
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:01:53.130106+00:00",
+          "prompt_file": "prompts/slide-02.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:02:54.125336+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-2f67f953-fedf-478f-b328-163ba9609879.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-02.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 3,
+      "content_version": "1.0",
+      "role": "muscle back",
+      "exact_text": [
+        "back",
+        "pull-ups",
+        "width and thickness in one move, and you can do them anywhere."
+      ],
+      "file": "outputs/slide-03.png",
+      "prompt_file": "prompts/slide-03.txt",
+      "references": [
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:02:54.809858+00:00",
+          "prompt_file": "prompts/slide-03.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:04:09.067618+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-c330531c-91f3-4743-8519-8f6aaf85ed23.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-03.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 4,
+      "content_version": "1.0",
+      "role": "muscle shoulders",
+      "exact_text": [
+        "shoulders",
+        "lateral raise",
+        "side delts make you look wider, and your presses barely touch them."
+      ],
+      "file": "outputs/slide-04.png",
+      "prompt_file": "prompts/slide-04.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:08:52.286388+00:00",
+          "prompt_file": "prompts/slide-04.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:09:51.524367+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-52786f58-dac7-4a82-9fe1-9ca7b114f09a.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-04.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 5,
+      "content_version": "1.0",
+      "role": "muscle biceps",
+      "exact_text": [
+        "biceps",
+        "bayesian cable curl",
+        "arm behind your body, a big stretch and tension the whole way."
+      ],
+      "file": "outputs/slide-05.png",
+      "prompt_file": "prompts/slide-05.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:09:58.504123+00:00",
+          "prompt_file": "prompts/slide-05.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:10:39.887449+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-ffd10679-a09c-40f0-8c37-2ed6bd19549d.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-05.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 6,
+      "content_version": "1.0",
+      "role": "muscle triceps",
+      "exact_text": [
+        "triceps",
+        "overhead cable extension",
+        "trains the long head in a big stretch, the part most people miss."
+      ],
+      "file": "outputs/slide-06.png",
+      "prompt_file": "prompts/slide-06.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:10:46.452600+00:00",
+          "prompt_file": "prompts/slide-06.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:12:12.179980+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-6139b607-484e-4f6c-807a-13ac8ab91d5e.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-06.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 7,
+      "content_version": "1.0",
+      "role": "muscle quads",
+      "exact_text": [
+        "quads",
+        "leg press",
+        "heavy and stable, so your quads do all the work."
+      ],
+      "file": "outputs/slide-07.png",
+      "prompt_file": "prompts/slide-07.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:12:22.217742+00:00",
+          "prompt_file": "prompts/slide-07.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:13:12.126089+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-0bf78dff-3601-4127-bfa1-e81025e97a2e.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-07.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 8,
+      "content_version": "1.0",
+      "role": "muscle hamstrings",
+      "exact_text": [
+        "hamstrings",
+        "romanian deadlift",
+        "stretches and loads your hamstrings and glutes together."
+      ],
+      "file": "outputs/slide-08.png",
+      "prompt_file": "prompts/slide-08.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:13:23.225549+00:00",
+          "prompt_file": "prompts/slide-08.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:14:12.878055+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-8d8475a8-ba06-49b6-9201-5f78ee99d20a.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-08.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 9,
+      "content_version": "1.0",
+      "role": "muscle glutes",
+      "exact_text": [
+        "glutes",
+        "hip thrust",
+        "your glutes do the work, and it’s easy to go heavy."
+      ],
+      "file": "outputs/slide-09.png",
+      "prompt_file": "prompts/slide-09.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:14:23.996282+00:00",
+          "prompt_file": "prompts/slide-09.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:15:47.938900+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-ffb18c60-6464-443a-987e-ee0e66565819.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-09.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 10,
+      "content_version": "1.0",
+      "role": "muscle calves",
+      "exact_text": [
+        "calves",
+        "standing calf raise",
+        "slow reps and a full stretch at the bottom. that’s the whole secret."
+      ],
+      "file": "outputs/slide-10.png",
+      "prompt_file": "prompts/slide-10.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:15:56.488145+00:00",
+          "prompt_file": "prompts/slide-10.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:16:31.317467+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-03a9f387-f93c-4b38-9df2-28ddb7bb9e07.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-10.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 11,
+      "content_version": "1.0",
+      "role": "muscle abs",
+      "exact_text": [
+        "abs",
+        "hanging leg raise",
+        "a big range for your abs, and no machine needed."
+      ],
+      "file": "outputs/slide-11.png",
+      "prompt_file": "prompts/slide-11.txt",
+      "references": [
+        "carousels/LW-CAR-0024/outputs/slide-02.png",
+        "carousels/LW-CAR-0022/outputs/slide-03.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:16:38.346610+00:00",
+          "prompt_file": "prompts/slide-11.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0024/outputs/slide-02.png",
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-03.png"
+          ],
+          "finished_at": "2026-10-20T08:17:15.331836+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-17893385-bb56-4394-90ef-1bfba8401705.png",
+          "raw_result_format": {
+            "size": [
+              1122,
+              1402
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-11.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved"
+    },
+    {
+      "slide": 12,
+      "content_version": "1.0",
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set you lift and shows which muscles fall behind.",
+        "log your workouts and check your muscle balance, so no muscle gets left out."
+      ],
+      "file": "outputs/slide-12.png",
+      "prompt_file": "prompts/slide-12.txt",
+      "references": [
+        "carousels/LW-CAR-0022/outputs/slide-19.png"
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "started_at": "2026-10-20T08:17:22.812418+00:00",
+          "prompt_file": "prompts/slide-12.txt",
+          "transparent_background": false,
+          "referenced_image_paths": [
+            "/workspace/lightweight-carousels/carousels/LW-CAR-0022/outputs/slide-19.png"
+          ],
+          "finished_at": "2026-10-20T08:17:51.534779+00:00",
+          "raw_result_file": "/workspace/generated_images/exec-51f1bad1-98f6-4bcf-a2e1-a4b28d23e703.png",
+          "raw_result_format": {
+            "size": [
+              1092,
+              1440
+            ],
+            "mode": "RGB"
+          },
+          "result_file": "outputs/slide-12.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "original Harda PNG, x48 y19 218x71, own alpha, no backing patch"
+          },
+          "user_review": "approved"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "approved",
+      "source_ui": {
+        "source": "carousels/LW-CAR-0022/outputs/slide-19.png",
+        "source_commit": "6d83188204e06e7c3a4cedf79fab334ee2e195dc",
+        "strip": "production-assets/approved-phone-hand-strip.png",
+        "source_crop": [
+          0,
+          720,
+          1080,
+          1350
+        ],
+        "placement": [
+          0,
+          720
+        ],
+        "scale": "1:1, no resampling",
+        "ui_generated_or_retyped": false
+      }
+    }
+  ],
+  "archive": "LW-CAR-0024-1080x1350.zip",
+  "continuation_source_commit": "6d83188204e06e7c3a4cedf79fab334ee2e195dc",
+  "owner_approval": "2026-10-21: owner explicitly accepted all 12 slides from output commit ace16827fd63778d39983d8ef4ef54270ba51734 and requested pushing the user-approved status to GitHub.",
+  "phone_ending_update_2026_11_10": {
+    "slide": "slide-12.png",
+    "new_strip": "assets/phone/harda-phone-hand-muscle-map.png",
+    "screen": "assets/phone/screen-muscle-map.png",
+    "reason": "Owner request: replace the old composited phone (seams, peach hand) with a clean drawn phone, white hand and real Harda screenshot with status bar.",
+    "text_changed": false
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "carousel_id": "LW-CAR-0129",
+  "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "branch": "claude/charming-einstein-xgejky",
+  "reference_id": null,
+  "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
+  "status": "complete",
+  "carousel_complete": true,
+  "scope": {
+    "total_slides": 20
+  },
+  "background": "CLEAN #F0F1EB",
+  "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png",
+    "outputs/slide-07.png",
+    "outputs/slide-08.png",
+    "outputs/slide-09.png",
+    "outputs/slide-10.png",
+    "outputs/slide-11.png",
+    "outputs/slide-12.png",
+    "outputs/slide-13.png",
+    "outputs/slide-14.png",
+    "outputs/slide-15.png",
+    "outputs/slide-16.png",
+    "outputs/slide-17.png",
+    "outputs/slide-18.png",
+    "outputs/slide-19.png",
+    "outputs/slide-20.png"
+  ],
+  "blocked_slides": [],
+  "next_slide_to_generate": null,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "biceps tier list",
+        "part 2",
+        "(dumbbells only)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-7ca1ee6f-1f63-4bc8-90c5-6484a17cea8b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second line only, italic regular grey #6B6B6B subtitle. Lower area: realistic white/light-grey bald faceless anatomical mannequin with fine grey shading, featureless smooth pelvis and dark shorts, front view from thighs up in a front double biceps pose while holding two plain dumbbells; biceps filled #F26445, all other muscles grey. Leave top 110px clear for official logo compositing. Exact text only: \"biceps tier list\" / \"part 2\" / \"(dumbbells only)\".",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "skip these"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-96d38c6e-3caa-4319-a0d1-68e6a50bed20.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"skip these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"F\" / \"tier\" / \"skip these\".",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #12",
+      "exact_text": [
+        "#12",
+        "db 21s",
+        "a pump trick, not a builder."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-b3732fe7-0271-4c03-badf-3fd9c6424888.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#12\" first; heavy lowercase item title \"db 21s\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars and 4 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a pump trick, not a builder.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing, curling two dumbbells halfway, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#12\" / \"db 21s\" / \"a pump trick, not a builder.\".",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #11",
+      "exact_text": [
+        "#11",
+        "drag curl",
+        "hard to feel and easy to cheat."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-171ecf05-d0aa-4a7c-b476-44b29cadbae7.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#11\" first; heavy lowercase item title \"drag curl\" on coral #F26445 marker bar only, not behind rank; 1 filled coral stars, one half-filled coral star and 3 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"hard to feel and easy to cheat.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing, dragging two dumbbells up along the body, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#11\" / \"drag curl\" / \"hard to feel and easy to cheat.\".",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "you can do better"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-44715a3a-42b2-4bb5-99b6-c6b5c7ed096f.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #3FCF5E tile with soft shadow and large bold white \"C\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"you can do better\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"C\" / \"tier\" / \"you can do better\".",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "alternating curl",
+        "one arm rests while the other swings."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-9a57ab46-61fd-4e42-af13-c98764a78547.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#10\" first; heavy lowercase item title \"alternating curl\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"one arm rests while the other swings.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing alternating dumbbell curl, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#10\" / \"alternating curl\" / \"one arm rests while the other swings.\".",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "cross-body curl",
+        "fine, but nothing special."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-9f58dca0-81db-42ce-a013-2bd0e4278094.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#9\" first; heavy lowercase item title \"cross-body curl\" on coral #F26445 marker bar only, not behind rank; 2 filled coral stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"fine, but nothing special.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing, curling one dumbbell across the body, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#9\" / \"cross-body curl\" / \"fine, but nothing special.\".",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 8 are next",
+        "same curls forever?",
+        "your log knows."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "GitHub blob copy",
+          "status": "succeeded",
+          "source_file": "assets/cta.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copy the ready CTA image from carousels/LW-CAR-0129/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "solid picks"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-8c4ae539-e082-4586-9ebd-38bdb3864d34.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FFD95A tile with soft shadow and large bold white \"B\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"solid picks\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"B\" / \"tier\" / \"solid picks\".",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "hammer curl",
+        "thicker arms, a little less biceps."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-23d4af25-3caf-4c61-924b-a38358d6fa8e.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#8\" first; heavy lowercase item title \"hammer curl\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars and 2 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"thicker arms, a little less biceps.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing hammer curl, palms facing in, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#8\" / \"hammer curl\" / \"thicker arms, a little less biceps.\".",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "seated curl",
+        "no swinging, just biceps."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-962b8de2-776f-41de-8609-76c3006d0504.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#7\" first; heavy lowercase item title \"seated curl\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"no swinging, just biceps.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated on the end of a bench, curling two dumbbells, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#7\" / \"seated curl\" / \"no swinging, just biceps.\".",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "zottman curl",
+        "a curl up and a reverse curl down."
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f32ce3b8-4381-41d7-8014-ac18c5239d4c.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#6\" first; heavy lowercase item title \"zottman curl\" on coral #F26445 marker bar only, not behind rank; 3 filled coral stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a curl up and a reverse curl down.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing, dumbbells at the top of a curl with palms turning down, front view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#6\" / \"zottman curl\" / \"a curl up and a reverse curl down.\".",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "worth your time"
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f06fdc9f-64b7-410f-92a9-26bbb01bdde9.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FF9A52 tile with soft shadow and large bold white \"A\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"worth your time\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"A\" / \"tier\" / \"worth your time\".",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "spider curl",
+        "tension at the top, where it’s usually easy."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-4c1f0335-908e-48ea-a7cb-9cd84591632b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#5\" first; heavy lowercase item title \"spider curl\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"tension at the top, where it’s usually easy.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; lying chest-down on an incline bench, arms hanging, curling dumbbells, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#5\" / \"spider curl\" / \"tension at the top, where it’s usually easy.\".",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "concentration curl",
+        "a great squeeze, one arm at a time."
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-82d4d47a-36b0-4111-ba6b-e3e724ace76f.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#4\" first; heavy lowercase item title \"concentration curl\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars and 1 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"a great squeeze, one arm at a time.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated, elbow against the inner thigh, curling one dumbbell, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#4\" / \"concentration curl\" / \"a great squeeze, one arm at a time.\".",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "waiter curl",
+        "one dumbbell, held by the plate, a constant squeeze."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d858d0a6-74cd-44f0-abbc-2416c4c970be.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#3\" first; heavy lowercase item title \"waiter curl\" on coral #F26445 marker bar only, not behind rank; 4 filled coral stars, one half-filled coral star and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"one dumbbell, held by the plate, a constant squeeze.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; standing, holding one dumbbell vertically by its top plate, curling it up, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#3\" / \"waiter curl\" / \"one dumbbell, held by the plate, a constant squeeze.\".",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "build your biceps on these"
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ffab7cb7-1a50-4a6c-8193-ceff6384e66a.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #F26445 tile with soft shadow and large bold white \"S\" beside very heavy lowercase dark \"tier\"; italic regular grey #6B6B6B subtitle \"build your biceps on these\" beneath. Leave top 110px clear for official logo. No figure. Exact text only: \"S\" / \"tier\" / \"build your biceps on these\".",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "db preacher curl",
+        "no cheating, a big stretch at the bottom."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-a10e5a77-5915-4dd2-b230-5bda45b114c1.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#2\" first; heavy lowercase item title \"db preacher curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"no cheating, a big stretch at the bottom.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; one arm on a preacher bench pad, curling a dumbbell, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#2\" / \"db preacher curl\" / \"no cheating, a big stretch at the bottom.\".",
+      "prompt_file": "prompts/slide-18.txt"
+    },
+    {
+      "slide": 19,
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "incline db curl",
+        "arms behind your body, the deepest stretch dumbbells give."
+      ],
+      "file": "outputs/slide-19.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ab89984a-4bc6-4522-b38a-ce7bbf9636b5.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark rank number \"#1\" first; heavy lowercase item title \"incline db curl\" on coral #F26445 marker bar only, not behind rank; 5 filled coral stars and 0 pale-grey #D6D6D2 empty stars beneath title; regular dark sans body \"arms behind your body, the deepest stretch dumbbells give.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts; seated on an incline bench, arms hanging back, curling two dumbbells, side view. Plain black/grey unbranded props, no readable labels or coloured muscles. Leave top 110px clear for official logo. Exact text only: \"#1\" / \"incline db curl\" / \"arms behind your body, the deepest stretch dumbbells give.\".",
+      "prompt_file": "prompts/slide-19.txt"
+    },
+    {
+      "slide": 20,
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set and shows if your arms keep up.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-20.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-8c06cac4-ea3f-457c-8365-4e2b60f61574.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71",
+            "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png composited unchanged at x=0,y=800"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and exact left-aligned text. Large lowercase heavy dark headline \"harda tracks every set and shows if your arms keep up.\"; follow its specified style: large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set' and 'your arms keep up'. Regular dark body \"log your workouts and check your muscle balance.\". Keep body above y=750, leaving room for the phone strip. Leave top 110px clear for official logo. Never draw a phone, hand, app or UI; paste the official phone strip unchanged across the width at y=800.",
+      "prompt_file": "prompts/slide-20.txt"
+    }
+  ],
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0129-phone.zip",
+  "source_commit": "633740fae4b1541c081c9c319b39fe4fd1112f0e"
+}

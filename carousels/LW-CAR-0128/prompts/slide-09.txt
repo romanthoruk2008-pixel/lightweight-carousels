@@ -1,0 +1,1 @@
+S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center rounded square #FFD95A tile with soft shadow and large bold white "B" beside very heavy lowercase dark "tier"; italic regular grey #6B6B6B subtitle "solid picks" beneath. Leave top 110px clear for official logo. No figure. Exact text only: "B" / "tier" / "solid picks".

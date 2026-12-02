@@ -1,0 +1,379 @@
+{
+  "carousel_id": "LW-CAR-0134",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#2A2A2A",
+    "text_body_grey": "#6B6B6B",
+    "white": "#FFFFFF",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own tier list, S2 look (owner request 2026-11-28, batch P). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs and LW-CAR-0023/outputs (owner-approved S2 tier lists)"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Ranking every squat variation. Back squat only #5 👇 #squat #legday #tierlist #gymtips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "ranking every",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "squat variation",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark on an accent marker bar"
+        },
+        {
+          "string": "(worst to best)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "skip these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #10",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bosu ball squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "you’re training balance, not legs.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "squatting on a bosu ball, front view"
+    },
+    {
+      "n": 4,
+      "role": "item #9",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "jump squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "fun, but too light to build size.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "mid-air jump squat, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "you can do better",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #8",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "goblet squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "great to learn. your arms give out first.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "goblet squat holding a dumbbell, side view"
+    },
+    {
+      "n": 7,
+      "role": "item #7",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "sumo squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "more adductors than quads.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "wide-stance squat with a dumbbell, front view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "file": "carousels/LW-CAR-0134/assets/cta.png",
+      "text": [
+        {
+          "string": "the top 6 are next",
+          "style": "ready image"
+        },
+        {
+          "string": "squat stuck?",
+          "style": "ready image"
+        },
+        {
+          "string": "check your log.",
+          "style": "ready image"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid picks",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #6",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "box squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "teaches depth, but a short range.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell squat down to a box, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #5",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "back squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "a classic, but your back often limits it.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom, side view"
+    },
+    {
+      "n": 12,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "worth your time",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "front squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "an upright torso and all quads.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "front squat, bar on the front of the shoulders, side view"
+    },
+    {
+      "n": 14,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bulgarian split squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "one leg, a deep stretch, brutal.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "rear foot on a bench, front knee bent deep, side view"
+    },
+    {
+      "n": 15,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "the best of the best",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "pendulum squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "deep knees and a stable back.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "pendulum squat machine at the bottom, side view"
+    },
+    {
+      "n": 17,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "hack squat",
+          "style": "heaviest weight, lowercase, text_dark on an accent marker bar"
+        },
+        {
+          "string": "deep, stable and all quads.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "hack squat machine, deep knee bend, side view"
+    },
+    {
+      "n": 18,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "harda tracks every set and shows if your legs keep up.",
+          "style": "large, lowercase, heaviest weight, text_dark; accent marker bars under 'every set' and 'your legs keep up'"
+        },
+        {
+          "string": "log your workouts and check your muscle balance.",
+          "style": "regular, text_dark, two lines"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no numbers, studies or citations.",
+    "Ending and mid slide: workout logging and the Muscle balance screen only (real screens)."
+  ]
+}

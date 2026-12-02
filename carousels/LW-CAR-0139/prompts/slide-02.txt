@@ -1,0 +1,1 @@
+S2 tier divider, opaque #F0F1EB, centered rounded square #5BDCE3 tile with white F, very heavy lowercase dark "tier", italic grey subtitle. Leave top-left logo area. Exact text "F", "tier", "drop these" only. No figure or extra text.

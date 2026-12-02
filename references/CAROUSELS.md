@@ -177,7 +177,53 @@
 
 ---
 
+## REF-008 — Chest exercise tier list (Arrow)
+
+Назва або тема: chest tier list (from worst to best)
+Посилання на оригінал: Arrow @arrowfitnessapp, TikTok, ~2026-10-16. 19.3K лайків, 86 коментарів, 7045 збережень. Звук: Into You (Slowed) - Altare.alt & Eclipse.
+Підпис: «Chest exercise tier list. Do you agree?? #gymtips #tierlist #chestexercise #chestday #hypertrophy»
+Що подобається: власник хоче спробувати цей стиль з нашими кольорами (2026-10-19).
+Статус: **уся карусель (19 слайдів) записана**; усі 19 файлів у репозиторії (власник надсилає по 5 скриншотів). Файли лежать у репозиторії: `references/images/REF-008/`.
+
+### Слайди (частина 1, порядок від власника)
+1. ![](images/REF-008/slide-01.jpg) Обкладинка: `chest` / `tier list` (зелена смуга-маркер під `tier list`) / `(from worst to best)` курсивом. Фігура спереду, руки на поясі, груди зелені, чорні шорти.
+2. ![](images/REF-008/slide-02.jpg) Роздільник: блакитний квадрат `F` + `tier`; курсив `avoid these`.
+3. ![](images/REF-008/slide-03.jpg) `#12 hex press` (маркер під `hex press`), 1 зірка з 5. Текст: `a lot of people think these target the ‘inner chest’, but you can’t bias it.` Фігура: жим гантелей разом лежачи на рівній лаві.
+4. ![](images/REF-008/slide-04.jpg) `#11 decline press` (маркер), 1,5 зірки з 5. Текст: `decline presses are unnecessary. flat presses already target your lower fibres well.` Фігура: жим штанги на лаві з від'ємним нахилом.
+5. ![](images/REF-008/slide-05.jpg) Роздільник: зелений квадрат `C` + `tier`; курсив `there are better options`.
+
+### Слайди (частина 2, порядок від власника)
+6. ![](images/REF-008/slide-06.jpg) `#10 db flys` (маркер), 2,5 зірки з 5. Текст: `zero tension at the top. using a cable or machine is going to be far better.` Фігура: розведення гантелей лежачи на лаві, руки розведені.
+7. ![](images/REF-008/slide-07.jpg) `#9 push-ups` (маркер), 3 зірки з 5. Текст: `great for beginners, but they get too easy the stronger you get.` Фігура: віджимання, вид збоку, внизу слайда.
+8. ![](images/REF-008/slide-08.jpg) Роздільник: жовтий квадрат `B` + `tier`; курсив `solid, but not the best`.
+9. ![](images/REF-008/slide-09.jpg) `#8 standing cable flys` (маркер), 3,5 зірки з 5. Текст: `feel very awkward. easy to lose balance and hard to perform when the weight gets heavier.` Фігура: зведення рук у кросовері стоячи, вид спереду, рама кросовера.
+10. ![](images/REF-008/slide-10.jpg) `#7 barbell flat/incline bench` (маркер), 3,5 зірки з 5. Текст: `may be a classic, but it’s more of an ego exercise than one for building muscle.` Фігура: жим штанги лежачи в стійці, вид спереду під кутом.
+
+### Слайди (частина 3, порядок від власника)
+11. ![](images/REF-008/slide-11.jpg) Роздільник: помаранчевий квадрат `A` + `tier`; курсив `great choices`.
+12. ![](images/REF-008/slide-12.jpg) `#6 db flat/incline bench` (маркер), 4 зірки з 5. Текст: `very solid exercise. feels a lot more natural than barbell, and you get a better range of motion.` Фігура: жим гантелей лежачи на лаві, вид спереду.
+13. ![](images/REF-008/slide-13.jpg) `#5 flat machine press` (маркер), 4 зірки з 5. Текст: `a very solid exercise. great stability & tension. amazing for the mid/lower chest.` Фігура: жим у тренажері сидячи.
+14. ![](images/REF-008/slide-14.jpg) `#4 seated cable fly` (маркер), 4,5 зірки з 5. Текст: `far superior to standing. a lot more stable, and you can load a lot more weight.` Фігура: зведення рук у кросовері сидячи на лаві, вид спереду.
+15. ![](images/REF-008/slide-15.jpg) Роздільник: червоний квадрат `S` + `tier`; курсив `the best of the best`.
+
+### Слайди (частина 4, остання, порядок від власника)
+16. ![](images/REF-008/slide-16.jpg) `#3 incline smith machine` (маркер), 4,5 зірки з 5. Текст: `incredible exercise. fixed path, great stability and easy to overload.` Фігура: жим на похилій лаві в машині Сміта.
+17. ![](images/REF-008/slide-17.jpg) `#2 pec deck` (маркер), 5 зірок з 5. Текст: `the best isolation exercise for the chest. incredible tension & feels amazing.` Фігура: зведення рук у тренажері «батерфляй» сидячи.
+18. ![](images/REF-008/slide-18.jpg) `#1 incline machine press` (маркер), 5 зірок з 5. Текст: `the best exercise for chest growth. targets your whole chest well & feels amazing.` Фігура: жим у похилому важільному тренажері з дисками.
+19. ![](images/REF-008/slide-19.jpg) Фінал (продукт Arrow, без телефона): великий жирний текст `arrow tells you exactly what to eat and what to lift to gain muscle or lose fat.` (маркер під `what to eat` і `what to lift`). Під ним: `every week it checks your weight and fixes your calories for you, so you keep making progress.` Чотири картки: `week 1 2,400`, `week 2 2,400`, `week 3 2,550` (зелена), `week 4 2,550`; курсив `daily calories, adjusted when your weight stalls`.
+
+Разом 19 слайдів: обкладинка, 6 роздільників тірів (F, C, B, A, S; D немає), 12 вправ, фінал.
+
+---
+
 <!-- Наступні каруселі додавай новими розділами REF-005, REF-006 тощо, за тим самим зразком. -->
+
+## REF-009 — 4-day upper/lower split, exercise grid (massmetrics)
+
+- Джерело: TikTok, акаунт massmetrics, фото-карусель «OPTIMAL Workout Split for Muscle Growth», 6 слайдів; приблизно 8.1K лайків, 8.4K збережень, 541 поширення (скріншоти власника 2026-11-10).
+- Зображення: `references/images/REF-009/slide-01.jpg` … `slide-06.jpg` (скріншоти TikTok з телефона; інтерфейс TikTok ігнорувати).
+- Структура: 1 обкладинка (великий заголовок + біла фігура з руками навхрест) → 4 слайди «день» (номер у квадраті + назва дня, сітка 2 × 3 карток: номер і назва вправи, маленька біла фігура з підсвіченим м'язом, «N sets × reps») → 1 фінал з телефоном.
+- Використання: **лише макет і формат.** Текст, вибір вправ, кольори й фінал у нас свої (Harda S2: біла фігура, кораловий акцент замість лаймового). Перша карусель за цим зразком: LW-CAR-0107.
 
 ## Правила для агентів
 

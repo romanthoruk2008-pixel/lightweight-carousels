@@ -1,0 +1,9 @@
+Opaque revision2 production assembly after one new image-tool call per slide.
+All image-tool calls: transparent_background=false, full solid#F0F1EB with DOTS requested in the returned image.
+assemble_slide.py composites any returned alpha onto solid#F0F1EB, fits uniformly to1080x1350, saves RGB generated plate and final PNG. No independent-axis stretching.
+Exact original wordmark matte: original-wordmark-layer.tiff at+0+0. Working TIFF is not an upload PNG.
+Final slide9: new opaque top retained through y750; lower generated region discarded and replaced by opaque background-dots.png. Original-phone-hand-layer.tiff copied unchanged at+0+750, scale1. Source rectangle1080x830+0+520 from accepted LW-CAR-0001 slide8; old arch/background excluded by retained contour matte. Phone moved230px down from source to reserve text space, naturally cropped by bottom. Generation prompt planned y650; final assembly uses y750.
+No UI generation, redrawing or perspective transformation. Standalone raw original screenshot unavailable; source is expressly requested accepted composite.
+Actual slide9 command:
+python3 carousels/LW-CAR-0014/production-assets/assemble_slide.py 9 /workspace/generated_images/exec-ff7a6750-812d-4f09-9f28-5022c48f3049.png
+No post-generation visual QA/OCR or regeneration.

@@ -1,0 +1,12 @@
+Use case: infographic
+Asset type: slide 01 of Harda's pre-workout rituals S2 tier-list carousel, final 1080 × 1350 portrait image.
+Input image: the most recent image is the approved LW-CAR-0023 S2 carousel cover; match its typography hierarchy, spacing, illustration finish and layout closely.
+Primary request: Recreate the same S2 cover layout and style, changing only its exact text and figure pose as specified here.
+Scene/backdrop: flat opaque #F0F1EB, no texture, arch, panels or additional decoration. Keep top 110 px clear except for the official brand wordmark placed later.
+Subject and composition: centered headline group in the upper half, with a realistic white/light-grey bald faceless anatomical mannequin in the lower half, cropped around thighs, holding a plain unbranded coffee cup and wearing a gym bag over one shoulder. Fine grey anatomical shading, smooth featureless pelvis, no highlighted muscles. Clean editorial gym infographic.
+Style: match the approved reference's heavy tight lowercase grotesk headline, dark #2A2A2A; smaller centered regular italic grey subtitle #6B6B6B; coral #F26445 marker bar behind the second title line; exact style of reference. Leave top-left logo area blank for later placement.
+Text verbatim and only these words:
+"pre-workout rituals"
+"tier list"
+"(what you do before the gym)"
+The title occupies two centered lines; coral marker behind "tier list". Do not add any other text, icons, phone UI, watermarks or signature.

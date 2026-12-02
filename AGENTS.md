@@ -33,11 +33,19 @@ Do not launch agents, connect accounts or start bulk generation based only on th
 
 One directory and working branch per carousel. One visual producer owns the whole series. Only the assigned worker edits its manifest; coordinator edits the global summary. These are procedural conventions, not an installed lock service.
 
+Commit each carousel as one complete commit (all slides in numbered order, prompts, manifest, caption); if a limit interrupts it, push what exists marked incomplete. Mark user_review approved only after the owner says so. Repository size is accepted for now.
+
 Freeze exact text at a known content version/commit. Do not silently rewrite Claude's copy. Record actual calls, reference/style/content versions, outputs and errors after each slide; checkpoint after a carousel or interruption.
 
 Before resuming, reconcile the log with actual outputs; do not blindly repeat in_progress calls. Separate generated, remotely saved and owner-approved. Skip existing/accepted outputs unless explicitly asked to correct them.
 
 No default audit scripts or checksum passes are required. Record the output actually returned and whether its remote save succeeded. Keep not_run/not_performed for checks that did not happen. A successful save is not a visual review or owner approval. Temporary cloud paths are not durable storage.
+
+## Failure retries — owner directive 2026-10-30
+
+For each failed image-generation slide, make up to TWO additional attempts (three attempts total per slide), without pausing for permission. Use a meaningful supported correction, such as opaque sports clothing and neutral instructional overlays after a safety rejection; do not bypass safeguards. Preserve each prompt, error and attempt. Never regenerate a successful slide automatically, and do not add visual QA, OCR or reviewer passes.
+
+If both additional attempts fail, mark that slide failed_after_retries and the carousel incomplete, record the exact missing slide and blocker, then continue the remaining slides and subsequent assigned carousels/packages. Package, commit and push each carousel's actual results, including incomplete results. This directive overrides older batch/task wording that says to stop the whole batch on the first generation error. It does not authorize extra paid APIs, new unassigned batches or invented outputs.
 
 ## Generation boundaries
 
@@ -57,4 +65,4 @@ Select an app screen that supports the carousel's actual message and product fea
 
 ## Reference fidelity is the priority
 
-Claude must preserve the chosen reference's topic, hook, wording, text density and voice rather than invent a new gym-bro script. The visual producer preserves its composition, asset choices, anatomy/poses, hierarchy and sequencing. Do not introduce unsolicited creative variations. Record exact reference IDs/commit and the limited brand substitutions. The owner states the reference owner permitted this use. The actual Lightweight font remains unspecified; do not invent an approved font. Current task is documentation only, no generation.
+Claude must preserve the chosen reference's topic, hook, wording, text density and voice rather than invent a new gym-bro script. The visual producer preserves its composition, asset choices, anatomy/poses, hierarchy and sequencing. Do not introduce unsolicited creative variations. Record exact reference IDs/commit and the limited brand substitutions. The owner states the reference owner permitted this use. The Lightweight font is Rubik (owner, 2026-10-18). Fitness claims, exercise-to-muscle mappings and debatable statements in the assigned reference are kept verbatim by owner decision: they are deliberate engagement triggers. Do not "correct" them and do not add new claims of your own. Current task is documentation only, no generation.

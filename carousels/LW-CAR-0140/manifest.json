@@ -1,0 +1,628 @@
+{
+  "carousel_id": "LW-CAR-0140",
+  "content_version": "1.0",
+  "generation_round": "initial complete carousel",
+  "branch": "claude/charming-einstein-xgejky",
+  "reference_id": null,
+  "reference_use": "Approved S2 layouts from LW-CAR-0022 and LW-CAR-0023.",
+  "status": "complete",
+  "carousel_complete": true,
+  "scope": {
+    "total_slides": 18
+  },
+  "background": "CLEAN #F0F1EB",
+  "font_family": "heavy grotesk headings, clean sans body, italic tier lines",
+  "generated_images": [
+    "outputs/slide-01.png",
+    "outputs/slide-02.png",
+    "outputs/slide-03.png",
+    "outputs/slide-04.png",
+    "outputs/slide-05.png",
+    "outputs/slide-06.png",
+    "outputs/slide-07.png",
+    "outputs/slide-08.png",
+    "outputs/slide-09.png",
+    "outputs/slide-10.png",
+    "outputs/slide-11.png",
+    "outputs/slide-12.png",
+    "outputs/slide-13.png",
+    "outputs/slide-14.png",
+    "outputs/slide-15.png",
+    "outputs/slide-16.png",
+    "outputs/slide-17.png",
+    "outputs/slide-18.png"
+  ],
+  "blocked_slides": [],
+  "next_slide_to_generate": null,
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "exact_text": [
+        "rest day activities",
+        "tier list",
+        "(be honest)"
+      ],
+      "file": "outputs/slide-01.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-db868dcf-2173-4a0e-aecb-c8714ade2d35.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 cover slide, 1080x1350 portrait. Solid opaque #F0F1EB, no texture. Same approved S2 tier-list cover layout: heavy tight lowercase grotesk headline in #2A2A2A, coral #F26445 marker behind the second title line only, italic regular grey subtitle #6B6B6B. Lower area: relaxed realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, featureless smooth pelvis, dark #2A2A2A shorts and a plain hoodie, holding an unbranded mug, front view from thighs up. Leave top 110px clear for official logo compositing. Exact text only: \"rest day activities\" / \"tier list\" / \"(be honest)\".",
+      "prompt_file": "prompts/slide-01.txt"
+    },
+    {
+      "slide": 2,
+      "role": "tier divider F",
+      "exact_text": [
+        "F",
+        "tier",
+        "not rest"
+      ],
+      "file": "outputs/slide-02.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-802d4d60-b83d-450a-a894-f9cc7a154f3a.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #5BDCE3 tile with soft shadow and large bold white \"F\" alongside very heavy lowercase dark #2A2A2A \"tier\"; italic regular grey #6B6B6B subtitle \"not rest\" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: \"F\" / \"tier\" / \"not rest\".",
+      "prompt_file": "prompts/slide-02.txt"
+    },
+    {
+      "slide": 3,
+      "role": "item #10",
+      "exact_text": [
+        "#10",
+        "4 hours of scrolling",
+        "your thumb got the workout."
+      ],
+      "file": "outputs/slide-03.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-402b3824-d603-4798-ba73-96e4ea95f737.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#10\" first; heavy lowercase item title \"4 hours of scrolling\" on coral #F26445 marker bar only (not behind the rank); 1 filled #F26445 stars and 4 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"your thumb got the workout.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, lying on a couch scrolling a phone (screen not visible), side view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#10\" / \"4 hours of scrolling\" / \"your thumb got the workout.\".",
+      "prompt_file": "prompts/slide-03.txt"
+    },
+    {
+      "slide": 4,
+      "role": "item #9",
+      "exact_text": [
+        "#9",
+        "going to the gym anyway",
+        "it was supposed to be a rest day."
+      ],
+      "file": "outputs/slide-04.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-24bd5c71-f885-40cc-8a39-5681bb4eecd1.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#9\" first; heavy lowercase item title \"going to the gym anyway\" on coral #F26445 marker bar only (not behind the rank); 1 filled #F26445 stars, one half-filled coral star and 3 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"it was supposed to be a rest day.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, walking into the gym with a guilty posture, front view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#9\" / \"going to the gym anyway\" / \"it was supposed to be a rest day.\".",
+      "prompt_file": "prompts/slide-04.txt"
+    },
+    {
+      "slide": 5,
+      "role": "tier divider C",
+      "exact_text": [
+        "C",
+        "tier",
+        "meh"
+      ],
+      "file": "outputs/slide-05.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-9d2684e2-fc33-401e-8209-f30ec2993b78.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #3FCF5E tile with soft shadow and large bold white \"C\" alongside very heavy lowercase dark #2A2A2A \"tier\"; italic regular grey #6B6B6B subtitle \"meh\" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: \"C\" / \"tier\" / \"meh\".",
+      "prompt_file": "prompts/slide-05.txt"
+    },
+    {
+      "slide": 6,
+      "role": "item #8",
+      "exact_text": [
+        "#8",
+        "eating everything",
+        "a rest day, not a cheat week."
+      ],
+      "file": "outputs/slide-06.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-2e84f5e9-f411-4b82-874c-4337752d472e.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#8\" first; heavy lowercase item title \"eating everything\" on coral #F26445 marker bar only (not behind the rank); 2 filled #F26445 stars and 3 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"a rest day, not a cheat week.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, sitting with many plain food boxes, front view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#8\" / \"eating everything\" / \"a rest day, not a cheat week.\".",
+      "prompt_file": "prompts/slide-06.txt"
+    },
+    {
+      "slide": 7,
+      "role": "item #7",
+      "exact_text": [
+        "#7",
+        "sleeping all day",
+        "rest, but you’ll feel worse."
+      ],
+      "file": "outputs/slide-07.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-ca5ea0b9-1ab1-46d7-a70d-7ebe6408dd29.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#7\" first; heavy lowercase item title \"sleeping all day\" on coral #F26445 marker bar only (not behind the rank); 2 filled #F26445 stars, one half-filled coral star and 2 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"rest, but you’ll feel worse.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, asleep on a couch in the daytime, side view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#7\" / \"sleeping all day\" / \"rest, but you’ll feel worse.\".",
+      "prompt_file": "prompts/slide-07.txt"
+    },
+    {
+      "slide": 8,
+      "role": "harda mid slide",
+      "exact_text": [
+        "the top 6 are next",
+        "rest days count",
+        "when you plan them."
+      ],
+      "file": "outputs/slide-08.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "GitHub blob copy",
+          "status": "succeeded",
+          "source_file": "assets/cta.png"
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "Copy the ready CTA image from carousels/LW-CAR-0140/assets/cta.png unchanged to outputs/slide-08.png. Do not generate or edit it.",
+      "prompt_file": "prompts/slide-08.txt"
+    },
+    {
+      "slide": 9,
+      "role": "tier divider B",
+      "exact_text": [
+        "B",
+        "tier",
+        "good"
+      ],
+      "file": "outputs/slide-09.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d2ad3ad8-b501-488f-af49-38ab05b5604c.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #FFD95A tile with soft shadow and large bold white \"B\" alongside very heavy lowercase dark #2A2A2A \"tier\"; italic regular grey #6B6B6B subtitle \"good\" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: \"B\" / \"tier\" / \"good\".",
+      "prompt_file": "prompts/slide-09.txt"
+    },
+    {
+      "slide": 10,
+      "role": "item #6",
+      "exact_text": [
+        "#6",
+        "meal prep",
+        "future you says thanks."
+      ],
+      "file": "outputs/slide-10.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-377e9bd6-a436-46c9-945f-8814463e5e9b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#6\" first; heavy lowercase item title \"meal prep\" on coral #F26445 marker bar only (not behind the rank); 3 filled #F26445 stars and 2 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"future you says thanks.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, packing food into plain containers in a kitchen, side view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#6\" / \"meal prep\" / \"future you says thanks.\".",
+      "prompt_file": "prompts/slide-10.txt"
+    },
+    {
+      "slide": 11,
+      "role": "item #5",
+      "exact_text": [
+        "#5",
+        "a light stretch",
+        "your back says thanks."
+      ],
+      "file": "outputs/slide-11.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d46720f5-cf02-4b3d-9290-cefa8e341b15.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#5\" first; heavy lowercase item title \"a light stretch\" on coral #F26445 marker bar only (not behind the rank); 3 filled #F26445 stars, one half-filled coral star and 1 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"your back says thanks.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, stretching on a mat, side view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#5\" / \"a light stretch\" / \"your back says thanks.\".",
+      "prompt_file": "prompts/slide-11.txt"
+    },
+    {
+      "slide": 12,
+      "role": "tier divider A",
+      "exact_text": [
+        "A",
+        "tier",
+        "great"
+      ],
+      "file": "outputs/slide-12.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-0e9f03b7-f414-447f-92f2-24075e53fa17.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #FF9A52 tile with soft shadow and large bold white \"A\" alongside very heavy lowercase dark #2A2A2A \"tier\"; italic regular grey #6B6B6B subtitle \"great\" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: \"A\" / \"tier\" / \"great\".",
+      "prompt_file": "prompts/slide-12.txt"
+    },
+    {
+      "slide": 13,
+      "role": "item #4",
+      "exact_text": [
+        "#4",
+        "a long walk",
+        "moving without training. perfect."
+      ],
+      "file": "outputs/slide-13.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-d7fa9394-ff5d-4d58-b917-163f48391456.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#4\" first; heavy lowercase item title \"a long walk\" on coral #F26445 marker bar only (not behind the rank); 4 filled #F26445 stars and 1 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"moving without training. perfect.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, walking outside on a path, side view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#4\" / \"a long walk\" / \"moving without training. perfect.\".",
+      "prompt_file": "prompts/slide-13.txt"
+    },
+    {
+      "slide": 14,
+      "role": "item #3",
+      "exact_text": [
+        "#3",
+        "a sauna session",
+        "relaxing and great after a hard week."
+      ],
+      "file": "outputs/slide-14.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-5f6ee2c7-62ca-402a-a6ae-cc27bb17d94b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#3\" first; heavy lowercase item title \"a sauna session\" on coral #F26445 marker bar only (not behind the rank); 4 filled #F26445 stars and 1 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"relaxing and great after a hard week.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, sitting in a plain wooden sauna with a towel, front view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#3\" / \"a sauna session\" / \"relaxing and great after a hard week.\".",
+      "prompt_file": "prompts/slide-14.txt"
+    },
+    {
+      "slide": 15,
+      "role": "tier divider S",
+      "exact_text": [
+        "S",
+        "tier",
+        "elite"
+      ],
+      "file": "outputs/slide-15.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-b004e10d-2ecc-43db-bd6d-1edd7968ff11.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #F26445 tile with soft shadow and large bold white \"S\" alongside very heavy lowercase dark #2A2A2A \"tier\"; italic regular grey #6B6B6B subtitle \"elite\" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: \"S\" / \"tier\" / \"elite\".",
+      "prompt_file": "prompts/slide-15.txt"
+    },
+    {
+      "slide": 16,
+      "role": "item #2",
+      "exact_text": [
+        "#2",
+        "a full night of sleep",
+        "this is when you actually grow."
+      ],
+      "file": "outputs/slide-16.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-c7813a89-04bb-4526-a89c-c95c30d5fd8b.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#2\" first; heavy lowercase item title \"a full night of sleep\" on coral #F26445 marker bar only (not behind the rank); 5 filled #F26445 stars and 0 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"this is when you actually grow.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, lying in bed asleep, side view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#2\" / \"a full night of sleep\" / \"this is when you actually grow.\".",
+      "prompt_file": "prompts/slide-16.txt"
+    },
+    {
+      "slide": 17,
+      "role": "item #1",
+      "exact_text": [
+        "#1",
+        "planning next week",
+        "you start the week knowing what to beat."
+      ],
+      "file": "outputs/slide-17.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-e1bdc3e6-acc3-415f-b1b2-8f183352a37a.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 tier-list item slide, 1080x1350 portrait, solid opaque #F0F1EB, no texture. Very heavy tight lowercase dark #2A2A2A rank number \"#1\" first; heavy lowercase item title \"planning next week\" on coral #F26445 marker bar only (not behind the rank); 5 filled #F26445 stars and 0 pale-grey #D6D6D2 empty stars below the title; regular dark sans body \"you start the week knowing what to beat.\" below, left aligned. Lower half: realistic white/light-grey bald faceless anatomical mannequin, fine grey shading, smooth featureless pelvis, opaque #2A2A2A shorts, sitting at a desk looking at a phone (screen not visible), calm, front view. Plain black/grey unbranded props, no readable labels or colored muscles. Leave top 110px clear for official logo compositing. Exact text only: \"#1\" / \"planning next week\" / \"you start the week knowing what to beat.\".",
+      "prompt_file": "prompts/slide-17.txt"
+    },
+    {
+      "slide": 18,
+      "role": "product ending",
+      "exact_text": [
+        "harda tracks every set you lift, so you know when you’ve earned the rest.",
+        "log your workouts and check your muscle balance."
+      ],
+      "file": "outputs/slide-18.png",
+      "attempts": [
+        {
+          "attempt": 1,
+          "tool": "image_gen.imagegen",
+          "status": "succeeded",
+          "raw_result_file": "/Users/macbookpro/.codex/generated_images/01a22720-dc65-7090-85ed-406acad9b697/exec-f0589e83-421b-433e-be1c-54ed618545cd.png",
+          "export": {
+            "size": [
+              1080,
+              1350
+            ],
+            "mode": "RGB",
+            "has_alpha": false,
+            "logo": "assets/logo/harda-logo-full.png composited at x=48,y=19,size=218x71",
+            "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png composited unchanged at x=0,y=800"
+          }
+        }
+      ],
+      "errors": [],
+      "save_status": "pushed_to_target_branch",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "prompt": "S2 product ending, 1080x1350, solid opaque #F0F1EB. Generate only background and the exact left-aligned text. Large lowercase heavy dark #2A2A2A headline \"harda tracks every set you lift, so you know when you’ve earned the rest.\", coral #F26445 marker bars under \"every set you lift\" and \"earned the rest\"; regular dark body \"log your workouts and check your muscle balance.\" on two lines. Leave top 110px clear for the official logo. Ensure body ends by y=750. Never draw a phone, hand or app UI; the official phone strip will be pasted unchanged across the full width at y=800.",
+      "prompt_file": "prompts/slide-18.txt"
+    }
+  ],
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "phone_zip": "LW-CAR-0140-phone.zip",
+  "source_commit": "3043b5f958a8f4badc6f7e15315da2f2fb556378"
+}

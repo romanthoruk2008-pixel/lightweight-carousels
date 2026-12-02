@@ -1,0 +1,1 @@
+S2 tier divider, 1080x1350, solid opaque #F0F1EB. Center a rounded square #FFD95A tile with soft shadow and large bold white "B" alongside very heavy lowercase dark #2A2A2A "tier"; italic regular grey #6B6B6B subtitle "good" beneath. Leave top-left official logo area free, top 110px clear. No figure. Exact text only: "B" / "tier" / "good".
