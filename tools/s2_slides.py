@@ -14,7 +14,7 @@ Every command also updates manifest.json.
 
 Logo swap for every future slide: replace the file named in LOGO below.
 """
-import json, sys, zipfile
+import json, sys, zipfile, zlib
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -24,7 +24,36 @@ FONTS = REPO / 'tools/fonts'
 LOGO = REPO / 'assets/logo/harda-logo-full-v2.png'
 W, H = 1080, 1350
 BG, DARK, GREY, ACCENT, STAR0 = '#F0F1EB', '#16181A', '#5E5E5E', '#F26445', '#D6D6D2'
+WINTER = False      # copy.json "theme": "winter" -> black background with falling snow
+SEED = 0
 TIER = {'S': '#F26445', 'A': '#FF9A52', 'B': '#FFD95A', 'C': '#3FCF5E', 'F': '#5BDCE3'}
+
+
+def use_theme(copy, n=0):
+    global WINTER, SEED, BG, DARK, GREY, STAR0, LOGO
+    WINTER = copy.get('theme') == 'winter'
+    SEED = zlib.crc32(f"{copy['carousel_id']}-{n}".encode())
+    if WINTER:
+        BG, DARK, GREY, STAR0 = '#0D0E12', '#FFFFFF', '#B9BEC6', '#43474F'
+        LOGO = REPO / 'assets/logo/harda-logo-full-v2-dark.png'
+
+
+def snow():
+    """Black winter night: soft depth, three layers of falling snow, mist at the bottom."""
+    rng = np.random.default_rng(SEED)
+    y = np.linspace(0, 1, H)[:, None]; x = np.linspace(-1, 1, W)[None, :]
+    glow = np.exp(-((x / 0.75) ** 2 + ((y - 0.72) / 0.33) ** 2)) * 20
+    mist = np.clip((y - 0.86) / 0.14, 0, 1) ** 1.6 * 46
+    base = (glow + mist)[..., None] * np.array([0.86, 0.95, 1.12]) + np.array([13, 14, 18])
+    im = Image.fromarray(np.clip(base, 0, 255).astype('uint8'))
+    for count, r0, r1, blur, power in ((330, 1.0, 2.2, 0.6, 0.62), (75, 2.6, 4.6, 1.3, 0.60), (16, 9, 20, 6.5, 0.26)):
+        m = Image.new('L', (W, H), 0); d = ImageDraw.Draw(m)
+        for _ in range(count):
+            cx, cy, r = rng.uniform(0, W), rng.uniform(0, H), rng.uniform(r0, r1)
+            quiet = 0.38 if 95 < cy < 560 else 1          # keep the headline area calm
+            d.ellipse([cx - r, cy - r * 1.12, cx + r, cy + r * 1.12], fill=int(255 * power * quiet * rng.uniform(0.45, 1)))
+        im.paste('#EAF1FA', (0, 0), m.filter(ImageFilter.GaussianBlur(blur)))
+    return im
 
 
 def font(name, size):
@@ -85,7 +114,7 @@ def balanced(s, f, track, maxw):
 
 
 def canvas():
-    im = Image.new('RGB', (W, H), BG)
+    im = snow() if WINTER else Image.new('RGB', (W, H), BG)
     logo = Image.open(LOGO).convert('RGBA').resize((218, 71), Image.LANCZOS)
     im.paste(logo, (48, 19), logo)
     return im
@@ -168,9 +197,13 @@ def item(slide):
         if t: text(d, x, base, t, f, DARK, tr)
         if i + 1 < len(rows): base += int(size * 0.90)
     y = base + 44
-    for i in range(5):
-        star(im, 91 + i * 75, y, 54, max(0, min(1, slide['rating_stars'] - i)))
-    f = font('Inter-Regular', 40); y += 54 + 66
+    if 'rating_stars' in slide:
+        for i in range(5):
+            star(im, 91 + i * 75, y, 54, max(0, min(1, slide['rating_stars'] - i)))
+        y += 54 + 66
+    else:
+        y += 38                                            # step lists have no rating
+    f = font('Inter-Regular', 40)
     lines = balanced(body, f, 0, 850)
     for ln in lines:
         text(d, 93, y, ln, f, DARK); y += 47
@@ -223,6 +256,10 @@ def phone_slide(rows, body, strip, eyes=False):
     f = font('Inter-Regular', 42); y = base + step * (len(rows) - 1) + 104
     for ln in balanced(body, f, 0, 720):
         text(d, 75, y, ln, f, DARK); y += 48
+    if WINTER:
+        st = Image.open(REPO / strip.replace('.png', '-cutout.png')).convert('RGBA')
+        im.paste(st, (0, max(H - st.height, y - 48 + 14 + 40)), st)
+        return im
     st = Image.open(REPO / strip).convert('RGB')
     top = max(H - st.height, y - 48 + 14 + 40)
     im.paste(st, (0, top))
@@ -263,8 +300,53 @@ def mark_wrap(headline, marks, size_track=(96, -0.035), maxw=930):
     return out
 
 
+def place_dark(base_im, floor, raw):
+    """Winter theme: cut the figure out (alpha, or a flat near-black background) and set it on the snow."""
+    src = Image.open(raw); w, h = src.size
+    rgba = np.asarray(src.convert('RGBA')).astype(float); a, al = rgba[..., :3], rgba[..., 3]
+    if al.min() > 200:                                     # no transparency: remove the flat background
+        edge = np.r_[a[0], a[:int(h * .8), 0], a[:int(h * .8), -1]]
+        bg = np.median(edge, 0)
+        if bg.max() > 70: raise SystemExit('Background must be transparent or flat near-black #0D0E12')
+        near = Image.fromarray(((np.abs(a - bg).max(2) < 13) * 255).astype('uint8')).filter(ImageFilter.MedianFilter(3))
+        for x in range(0, w, max(1, w // 40)):
+            for y in (0, h - 1):
+                if near.getpixel((x, y)) == 255: ImageDraw.floodfill(near, (x, y), 128)
+        for y in range(0, h, max(1, h // 40)):
+            for x in (0, w - 1):
+                if near.getpixel((x, y)) == 255: ImageDraw.floodfill(near, (x, y), 128)
+        for y in range(4, h, 9):                           # gaps between arms, legs and equipment
+            for x in range(4, w, 9):
+                if near.getpixel((x, y)) == 255:
+                    ImageDraw.floodfill(near, (x, y), 64)
+                    arr = np.asarray(near); size = np.count_nonzero(arr == 64)
+                    if size > w * h * 0.0006: near = Image.fromarray(np.where(arr == 64, 128, arr).astype('uint8'))
+                    else: near = Image.fromarray(np.where(arr == 64, 0, arr).astype('uint8'))
+        m = Image.fromarray(((np.asarray(near) != 128) * 255).astype('uint8')).filter(ImageFilter.MinFilter(3))
+        al = np.asarray(m.filter(ImageFilter.GaussianBlur(0.8))).astype(float)
+    lum = a.mean(2, keepdims=True)                         # black equipment must stay visible on black
+    a = np.clip(a + np.clip((78 - lum) / 78, 0, 1) * 44, 0, 255)
+    solid = np.asarray(Image.fromarray(((al > 128) * 255).astype('uint8')).filter(ImageFilter.MedianFilter(5))) > 0
+    ys, xs = np.where(solid.any(1))[0], np.where(solid.any(0))[0]
+    if not len(ys): raise SystemExit('No figure found in the image')
+    y0, y1, x0, x1 = ys[0], ys[-1] + 1, xs[0], xs[-1] + 1
+    bottom = y1 >= h - max(2, h // 100); low = H if bottom else 1300
+    s = min((low - floor - 14) / (y1 - y0), 990 / (x1 - x0))
+    fig = Image.fromarray(np.dstack([a, al]).astype('uint8'), 'RGBA').crop((x0, y0, x1, y1))
+    fig = fig.resize((round((x1 - x0) * s), round((y1 - y0) * s)), Image.LANCZOS)
+    ox, oy = (W - fig.width) // 2, low - fig.height
+    out = base_im.copy()
+    if not bottom:                                         # soft light on the snow under the figure
+        g = Image.new('L', (W, H), 0)
+        ImageDraw.Draw(g).ellipse([ox - 20, low - 34, ox + fig.width + 20, low + 30], fill=70)
+        out.paste('#DDE8F5', (0, 0), g.filter(ImageFilter.GaussianBlur(24)))
+    out.paste(fig, (ox, oy), fig)
+    return out
+
+
 def place(base_im, floor, raw):
     """Put the figure under the text: find it, match its background, scale, paste."""
+    if WINTER: return place_dark(base_im, floor, raw)
     a = np.asarray(Image.open(raw).convert('RGB')).astype(float)
     h, w, _ = a.shape
     b = max(4, w // 100)
@@ -327,7 +409,7 @@ def main():
     byn = {s['n']: s for s in copy['slides']}
     if act == 'prepare':
         for n, s in byn.items():
-            r = s['role']
+            r = s['role']; use_theme(copy, n)
             if r.startswith('tier divider'): im = divider(s)
             elif r == 'harda mid slide':
                 a, b, c, body = strings(s)
@@ -341,6 +423,7 @@ def main():
         n = int(sys.argv[3]); s = byn[n]
         if s['role'] != 'hook' and not s['role'].startswith('item'):
             raise SystemExit(f'Slide {n} has no figure; "prepare" builds it')
+        use_theme(copy, n)
         im, floor = cover(s) if s['role'] == 'hook' else item(s)
         im = place(im, floor, sys.argv[4])
         im.save(out / f'slide-{n:02d}.png', optimize=True); print('saved', n, im.size, im.mode)

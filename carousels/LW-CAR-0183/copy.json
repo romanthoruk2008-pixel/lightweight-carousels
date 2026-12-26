@@ -1,0 +1,429 @@
+{
+  "carousel_id": "LW-CAR-0183",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "winter arc habits tier list",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter test in S3 (owner request 2026-12-26, batch X). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Winter arc habits tier list ❄️ Which one do you actually do? 👇 #winterarc #gymhabits #discipline #tierlist",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "winter arc habits",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(it’s not too late)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "front view from the waist up, standing tall with arms crossed, chin slightly down; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "just for the video",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #12",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "buying a black hoodie",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "step one for everyone. step two for nobody.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding up an oversized plain hoodie on a hanger and looking at it, front view"
+    },
+    {
+      "n": 4,
+      "role": "item #11",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "posting “day 1”",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "day 2 was never posted.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "taking a mirror-style selfie with a plain phone, one arm flexed, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "it’s complicated",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #10",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the 5am alarm",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "great, if you slept. you didn’t.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sitting on the edge of a simple bed frame, holding a plain round alarm clock, front view"
+    },
+    {
+      "n": 7,
+      "role": "item #9",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cold showers",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you feel tough. your squat doesn’t care.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing under a simple shower head with falling water, arms tight around the body, shorts on, front view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 8 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "#1 takes",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "ten seconds.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "and it’s the one most people skip.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "good start",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #8",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "no sugar",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "works until someone brings donuts.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding up one flat hand to refuse a plain box of donuts on a small table, front view"
+    },
+    {
+      "n": 11,
+      "role": "item #7",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "reading 10 pages",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "yes, between sets counts.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated on a flat bench, reading a plain book, front three-quarter view"
+    },
+    {
+      "n": 12,
+      "role": "item #6",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "10,000 steps",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "free, easy, and you can call your mom.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "walking briskly through ankle-deep snow, side view"
+    },
+    {
+      "n": 13,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "this is it",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "drinking enough water",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "boring, free, and you’ll train better.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "drinking from a large plain water bottle, side view, from the waist up"
+    },
+    {
+      "n": 15,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "protein in every meal",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "eggs, chicken, yogurt. repeat until march.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with chicken and eggs in natural colours, front view, from the waist up"
+    },
+    {
+      "n": 16,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "8 hours of sleep",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you grow in bed, not at 5am.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sleeping on the side in a simple bed under a plain blanket, one muscular arm on top, side view"
+    },
+    {
+      "n": 17,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "the whole arc is here",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "3 workouts a week",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "not six. three that really happen.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing overhead press with a loaded barbell, front view"
+    },
+    {
+      "n": 19,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "writing down every set",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the only habit that proves it’s working.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing next to a loaded barbell on a rack, typing on a plain phone (screen not visible), front three-quarter view"
+    },
+    {
+      "n": 20,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "winter ends. your numbers stay. log them.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda tracks every set and shows your muscle balance.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "log them."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

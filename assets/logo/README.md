@@ -7,3 +7,4 @@
 | `lightweight-logo-full.png` | Old Lightweight logo | Do not use (rebranded to Harda on 2026-10-19). |
 | `harda-app-icon-2026-12.png` | **Current app icon** (dino behind glass, blue background), sent by the owner on 2026-12-26 | Source of the icon in `harda-logo-full-v2.png`. |
 | `harda-logo-full-v2.png` | "Harda" wordmark + the current blue icon | Logo for LW-CAR-0142 and later (same place and size: x 48, y 19, 218 x 71), placed by `tools/s2_slides.py`. |
+| `harda-logo-full-v2-dark.png` | White wordmark + the current blue icon | Dark slides of the winter test (LW-CAR-0182 to 0184). Made by Claude, waiting for the owner's approval. |

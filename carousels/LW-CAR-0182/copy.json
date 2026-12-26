@@ -1,0 +1,270 @@
+{
+  "carousel_id": "LW-CAR-0182",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "you missed the winter arc",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter test in S3 (owner request 2026-12-26, batch X). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 You missed the winter arc? Start now, here’s the plan ❄️ Save it and tell us your week 👇 #winterarc #gymmotivation #discipline #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "you missed the",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "winter arc",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(start now. here’s the plan)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "rear three-quarter view, full body, standing alone in ankle-deep snow with a plain gym bag in one hand, looking over the shoulder; back muscles filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "relax.",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "it’s not too late",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "winter isn’t over. this is all you need.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing calmly in ankle-deep snow, hands on the hips, looking forward, front view"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 1",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "just show up",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "3 workouts. they don’t have to be good.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking forward with a plain gym bag on one shoulder, front three-quarter view"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 2",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "add water and steps",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "a big bottle and a daily walk. that’s the homework.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking through ankle-deep snow with a large plain water bottle in one hand, side view"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 3",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "fix your sleep",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "same bedtime. the phone sleeps in another room.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "sleeping on the side in a simple bed under a plain blanket, one muscular arm on top, side view"
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "halfway there",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "don’t trust",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "your memory.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda logs every set, so you can see it working.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 4",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "eat like you train",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "protein in every meal. nothing fancy.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with chicken and eggs in natural colours, front view, from the waist up"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 5",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "add a little weight",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "one more rep, or a slightly heavier dumbbell.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing, curling one big dumbbell with full focus, front three-quarter view; biceps filled #F26445"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 6",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "you’ll want to quit",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "everyone does. go anyway, do half.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "seated on a flat bench, elbows on the knees, head down, a barbell on the rack behind, front view"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "week 8",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "beat your week 1",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "open your log. look how light it was.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom with big plates, front three-quarter view; quads filled #F26445"
+    },
+    {
+      "n": 11,
+      "role": "item step",
+      "text": [
+        {
+          "string": "march",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "take the photo",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "same mirror, same light. who is that?",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "front double biceps pose, from the thighs up; biceps, shoulders and chest filled #F26445"
+    },
+    {
+      "n": 12,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "every good arc starts on a random tuesday.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "log your first workout in harda tonight.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "a random tuesday."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

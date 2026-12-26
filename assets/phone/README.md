@@ -8,3 +8,5 @@
 | `old-phone-hand-strip.png`, `old-phone-hand-foreground.png` | The old composited phone (seams, peach hand). Kept only for reference; do not use. |
 
 All S2 endings up to LW-CAR-0106 were switched to the new strips on 2026-11-10 (about half each); text was not changed. Rule: `carousels/CODEX-SERIES-RULES.md`, "Product ending".
+
+`*-cutout.png`: the same strips with a transparent background, for the dark winter theme.
