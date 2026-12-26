@@ -1,0 +1,428 @@
+{
+  "carousel_id": "LW-CAR-0148",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "shoulder tier list dumbbells only",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch R). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Shoulder tier list: dumbbells only 🪨 Who has tried #1? 👇 #shoulders #shoulderworkout #tierlist #dumbbellworkout",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "shoulder tier list",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbells only",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(for boulder shoulders)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "rear three-quarter view from the waist up, both arms out at the top of a dumbbell lateral raise; all three delt heads filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "skip these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #12",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "double front raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "your presses already did this job.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, both dumbbells raised straight in front to shoulder height, side view"
+    },
+    {
+      "n": 4,
+      "role": "item #11",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbell upright row",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "there’s a nicer way to hit your side delts.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, two dumbbells pulled up to the chest with elbows high, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "you can do better",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #10",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbell shrug",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "those are traps, friend.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, dumbbells at the sides, shoulders shrugged up, front view"
+    },
+    {
+      "n": 7,
+      "role": "item #9",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "arnold press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "a cool name and a lot of twisting.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated on a bench, two dumbbells in front of the face with palms toward the head, front view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 8 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "wide shoulders",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "take a while.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda keeps every set, so you can see them coming.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid picks",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #8",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "standing dumbbell press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "strong core, lighter weights.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, pressing two dumbbells overhead, front view"
+    },
+    {
+      "n": 11,
+      "role": "item #7",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bent-over rear delt fly",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "great, once you stop swinging.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "bent over with a flat back, arms out to the sides with dumbbells, front view"
+    },
+    {
+      "n": 12,
+      "role": "item #6",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "y-raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "light weights, big humility.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying chest-down on an incline bench, arms raised in a Y with light dumbbells, side view"
+    },
+    {
+      "n": 13,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "worth your time",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "leaning lateral raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "hold a rack, lean out, no easy part left.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "one hand on a squat rack, body leaning away, other arm raising a dumbbell to the side, front view"
+    },
+    {
+      "n": 15,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "chest-supported rear fly",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "lie on an incline bench. cheating is over.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying chest-down on an incline bench, arms out to the sides with dumbbells, rear three-quarter view"
+    },
+    {
+      "n": 16,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "seated dumbbell press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "back on the pad, push heavy.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated on an upright bench, pressing two dumbbells overhead, front three-quarter view"
+    },
+    {
+      "n": 17,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "build your shoulders on these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbell lateral raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "wide shoulders start here. do more of these.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, both arms out to the sides at shoulder height with dumbbells, front view"
+    },
+    {
+      "n": 19,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lying lateral raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "sideways on an incline bench. tiny weight, unreal burn.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying sideways on an incline bench, top arm raising a dumbbell to the side, front view"
+    },
+    {
+      "n": 20,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "boulders are built one logged set at a time.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "track it in harda and check your muscle balance.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "one logged set"
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

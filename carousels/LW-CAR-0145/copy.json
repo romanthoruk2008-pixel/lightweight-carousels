@@ -1,0 +1,428 @@
+{
+  "carousel_id": "LW-CAR-0145",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "triceps tier list just dumbbells",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch R). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Triceps tier list: just dumbbells 💪 Ever tried #1? 👇 #triceps #armday #tierlist #dumbbellworkout",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "triceps tier list",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "just dumbbells",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(no cables, no machines)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "rear view from the waist up, seated, both hands holding one heavy dumbbell overhead with elbows bent; both triceps filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "skip these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #12",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "double kickback",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "two light weights and one sore back.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "bent over, both dumbbells extended back at the same time, side view"
+    },
+    {
+      "n": 4,
+      "role": "item #11",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "one-arm kickback",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "hard for one second, easy for the rest.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "one knee and hand on a bench, one arm extended back with a dumbbell, side view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "you can do better",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #10",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "push-up on dumbbells",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "wobbly, and your chest does most of it.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "push-up with hands close together on two dumbbells, side view"
+    },
+    {
+      "n": 7,
+      "role": "item #9",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "standing one-arm extension",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "half your focus goes on not falling over.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, one dumbbell behind the head, elbow up, front three-quarter view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 8 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "same dumbbells,",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "bigger arms?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "only if you add reps. harda remembers them for you.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid picks",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #8",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbell floor press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "elbows in, lock it out. short but heavy.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on the floor, pressing two dumbbells with elbows close to the body, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #7",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "close-grip dumbbell press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "squeeze two dumbbells together and push.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a flat bench, two dumbbells pressed together above the chest, front three-quarter view"
+    },
+    {
+      "n": 12,
+      "role": "item #6",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cross-body extension",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "lower it to the other shoulder. easy on the elbows.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a flat bench, one dumbbell lowered across the body toward the opposite shoulder, front three-quarter view"
+    },
+    {
+      "n": 13,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "worth your time",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "tate press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "looks weird. your triceps don’t care.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a flat bench, elbows out, two dumbbells touching the chest with palms facing the feet, front three-quarter view"
+    },
+    {
+      "n": 15,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbell skull crusher",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "lower them next to your head, not onto your nose.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a flat bench, two dumbbells lowered beside the head, elbows up, side view"
+    },
+    {
+      "n": 16,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "incline skull crusher",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the bench goes up, the stretch gets deeper.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on an incline bench, two dumbbells lowered behind the head, side view"
+    },
+    {
+      "n": 17,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "build your triceps on these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "seated overhead extension",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "one heavy dumbbell, both hands, a huge stretch.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated upright on a bench, both hands holding one dumbbell behind the head, side view"
+    },
+    {
+      "n": 19,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "rolling dumbbell extension",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "roll back, stretch, press up. heavy and smooth.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on the floor, elbows moved back past the head, two dumbbells near the shoulders, side view"
+    },
+    {
+      "n": 20,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "just dumbbells. just triceps. just track it.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda logs every set and shows if your arms keep up.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "just track it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

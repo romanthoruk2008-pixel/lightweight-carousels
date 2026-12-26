@@ -1,0 +1,388 @@
+{
+  "carousel_id": "LW-CAR-0158",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "gym outfits tier list",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch T). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Gym outfits tier list 👕 What are you wearing today? 👇 #gymoutfit #gymhumor #tierlist #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "gym outfits",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(be honest)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "full body, front view, standing in an oversized plain hoodie and shorts with a gym bag on one shoulder; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "go home and change",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #10",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "jeans",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "no pair has ever survived a squat.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "squatting in dark grey jeans and a plain white t-shirt, side view"
+    },
+    {
+      "n": 4,
+      "role": "item #9",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "flip-flops",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "one dropped plate away from regret.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing in shorts, plain t-shirt and black flip-flops, a weight plate on the floor nearby, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "it’s a choice",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #8",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "brand-new everything",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the tags came off in the parking lot.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing stiffly in a perfectly matching dark set, new shoes and a towel, front view"
+    },
+    {
+      "n": 7,
+      "role": "item #7",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the tank with no sides",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "at this point, it’s a necklace.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "wearing a very loose stringer tank top, front three-quarter view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 6 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "dressed for it?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "now lift.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda doesn’t judge outfits. only skipped leg days.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #6",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "a football shirt",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "your team lost. you still showed up.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "wearing a plain football jersey without text or logos, holding a dumbbell, front view"
+    },
+    {
+      "n": 11,
+      "role": "item #5",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the plain black t-shirt",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you own nine of them.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing in a plain black t-shirt and shorts, front view"
+    },
+    {
+      "n": 12,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "great",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the pump cover",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "it comes off after set two. we all know.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "pulling an oversized grey t-shirt off over a tank top, front view"
+    },
+    {
+      "n": 14,
+      "role": "item #3",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "an old band t-shirt",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "older than half the people in here.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "wearing a faded plain t-shirt with a worn collar, curling a dumbbell, front view"
+    },
+    {
+      "n": 15,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "elite",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the 10-year-old hoodie",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "three holes in it. strongest person in the room.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "deadlifting in an old hoodie with small holes and the hood up, side view"
+    },
+    {
+      "n": 17,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "whatever was clean",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you showed up. that’s the whole outfit.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing relaxed in a wrinkled plain t-shirt, mismatched socks and shorts, front view"
+    },
+    {
+      "n": 18,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "wear anything. just log the workout.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda tracks every set and shows your muscle balance.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "log the workout."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

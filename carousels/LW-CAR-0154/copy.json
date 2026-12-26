@@ -1,0 +1,265 @@
+{
+  "carousel_id": "LW-CAR-0154",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "5 push-ups ranked",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch S). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 5 push-ups ranked. How many can you do in one go? 👇 #pushups #homeworkout #tierlist #calisthenics",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "5 push-ups",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "ranked",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(how many can you do?)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "front three-quarter view, full body, at the top of a push-up on the floor; chest and triceps filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "mostly for show",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #5",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "clap push-up",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "loud, fun, and gone in five reps.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "mid-air above the floor, hands clapping under the chest, side view"
+    },
+    {
+      "n": 4,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "you can do better",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "item #4",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "knee push-up",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "a great first step. just don’t move in.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "push-up with the knees on a mat, side view"
+    },
+    {
+      "n": 6,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid picks",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "role": "item #3",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "diamond push-up",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "more triceps than chest. still a good one.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "push-up with hands together in a diamond shape, front three-quarter view"
+    },
+    {
+      "n": 8,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "worth your time",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "item #2",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "feet-up push-up",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "feet on a bench, more work for your upper chest.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "push-up with the feet on a flat bench and hands on the floor, side view"
+    },
+    {
+      "n": 10,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "the best one",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "deficit push-up",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "hands on blocks, chest below them. the deepest one.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "push-up with hands on two low blocks, chest between them near the floor, side view"
+    },
+    {
+      "n": 12,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "did 20 today? try 21 next time.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "log your reps in harda, even without a gym.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "try 21 next time."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "carousel_id": "LW-CAR-0155",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "protein sources tier list",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "long",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch T). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Protein sources tier list 🍗 What’s missing? 👇 #protein #highprotein #tierlist #gymfood",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "protein sources",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(in our opinion)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "front view from the waist up, one arm flexed, the other hand holding a black frying pan with two fried eggs in natural colours; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "nice try",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #16",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#16",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "protein cookies",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "a cookie with good marketing.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding up one plain cookie and looking at it, front view, from the waist up"
+    },
+    {
+      "n": 4,
+      "role": "item #15",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#15",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "peanut butter",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "it’s mostly fat. delicious fat.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "eating from a plain jar of peanut butter with a spoon, front view, from the waist up"
+    },
+    {
+      "n": 5,
+      "role": "item #14",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#14",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "protein chips",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you came for chips. be honest.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "hand inside a plain unlabelled chip bag, front view, from the waist up"
+    },
+    {
+      "n": 6,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "it’s complicated",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "role": "item #13",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#13",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bacon",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "more flavor than protein.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with crispy bacon strips, front view, from the waist up"
+    },
+    {
+      "n": 8,
+      "role": "item #12",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "protein bar",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "fine in a rush. not dinner.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "biting distance from a plain unwrapped bar, side view, from the waist up"
+    },
+    {
+      "n": 9,
+      "role": "item #11",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "beans",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "cheap and filling. tell your friends first.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a bowl of beans, front view, from the waist up"
+    },
+    {
+      "n": 10,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 10 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "food is step one.",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "training is step two.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "you cook. harda logs the sets.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 11,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "role": "item #10",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "tofu",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "tastes like whatever you do to it.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with cubes of tofu, front view, from the waist up"
+    },
+    {
+      "n": 13,
+      "role": "item #9",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cottage cheese",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "weird texture, great protein.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plain tub of cottage cheese and a spoon, front view, from the waist up"
+    },
+    {
+      "n": 14,
+      "role": "item #8",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "canned tuna",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "cheap, easy, and the whole office knows.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding an open plain can of tuna and a fork, front view, from the waist up"
+    },
+    {
+      "n": 15,
+      "role": "item #7",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "protein shake",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "two minutes, done. not a personality.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "drinking from a plain black shaker, side view, from the waist up"
+    },
+    {
+      "n": 16,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "great",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "role": "item #6",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "salmon",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "tasty, fancy, hard on the wallet.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with a salmon fillet, front view, from the waist up"
+    },
+    {
+      "n": 18,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lean beef",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "burgers count if you cook them.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with a lean steak, front view, from the waist up"
+    },
+    {
+      "n": 19,
+      "role": "item #4",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "greek yogurt",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "breakfast, snack and dessert in one tub.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a bowl of plain yogurt and a spoon, front view, from the waist up"
+    },
+    {
+      "n": 20,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "undefeated",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "role": "item #3",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "chicken thighs",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the juicy one. dry chicken is a choice.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with roasted chicken thighs, front view, from the waist up"
+    },
+    {
+      "n": 22,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "eggs",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "cheap, fast, good at any hour.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with three fried eggs, front view, from the waist up"
+    },
+    {
+      "n": 23,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "chicken breast",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "boring. undefeated.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated at a small table with a plate of grilled chicken breast, knife and fork in hand, front view"
+    },
+    {
+      "n": 24,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "you handle the chicken. harda handles the sets.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "log your workouts and see your progress.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "harda handles the sets."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

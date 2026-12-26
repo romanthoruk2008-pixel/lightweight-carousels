@@ -1,0 +1,428 @@
+{
+  "carousel_id": "LW-CAR-0144",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "exercises you keep skipping",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch R). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Exercises you keep skipping, ranked by guilt. How many are you guilty of? 👇 #gymtok #gymhumor #legday #tierlist",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "exercises you",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "keep skipping",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(ranked by guilt)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "full body, rear three-quarter view, tiptoeing away from a leg curl machine and looking back over the shoulder at it; hamstrings and calves filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "nobody skips these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #12",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bench press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "there’s a line for it right now.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "flat barbell bench press, bar at the chest, front three-quarter view"
+    },
+    {
+      "n": 4,
+      "role": "item #11",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "biceps curls",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "somehow there’s always time for curls.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, curling two dumbbells, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "only on bad days",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #10",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lat pulldown",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the machine was taken. you didn’t wait.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated at a lat pulldown machine, bar at the upper chest, rear three-quarter view"
+    },
+    {
+      "n": 7,
+      "role": "item #9",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "squats",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "“my knee feels weird today.”",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom, side view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 8 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "nice excuses.",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "better log.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda shows which muscles got nothing this month.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "skipped a lot",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #8",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lunges",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you’d honestly rather do anything else.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "walking lunge with dumbbells at the sides, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #7",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "planks",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "one minute that feels like a whole movie.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "forearm plank on a mat, side view"
+    },
+    {
+      "n": 12,
+      "role": "item #6",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "leg curls",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you did leg extensions and called it a day.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying leg curl machine, heels pulled toward the glutes, side view"
+    },
+    {
+      "n": 13,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "almost always skipped",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "face pulls",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you’ll do them next week. you said that last week.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing at a high cable, pulling a rope to the face with elbows high, front three-quarter view"
+    },
+    {
+      "n": 15,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "split squats",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you looked at the bench. you walked away.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "bulgarian split squat with the back foot on a bench, side view"
+    },
+    {
+      "n": 16,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "calf raises",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "leg day ended ten minutes ago, apparently.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing calf raise machine, up on the toes, side view"
+    },
+    {
+      "n": 17,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "who even does these?",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "tibialis raises",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you just had to look up what this is.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "leaning back against a wall, heels on the floor, toes lifted up, side view"
+    },
+    {
+      "n": 19,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the warm-up set",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "straight to your working weight. every single time.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing in front of an empty barbell on a squat rack with small plates on the floor beside it, hands on the hips, front three-quarter view, no coloured muscles"
+    },
+    {
+      "n": 20,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "harda shows what you skipped. sorry in advance.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "log your workouts and check your muscle balance.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "what you skipped."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}
