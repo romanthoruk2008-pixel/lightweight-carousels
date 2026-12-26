@@ -1,0 +1,262 @@
+{
+  "carousel_id": "LW-CAR-0147",
+  "content_version": "1.0",
+  "design_style": "S2",
+  "status": "complete_pending_owner_review",
+  "built_with": "tools/s2_slides.py",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "outputs/slide-01.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-01.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-01-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 2,
+      "file": "outputs/slide-02.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 3,
+      "file": "outputs/slide-03.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-03.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-03-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 4,
+      "file": "outputs/slide-04.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-04.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-04-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 5,
+      "file": "outputs/slide-05.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-05.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-05-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 6,
+      "file": "outputs/slide-06.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 7,
+      "file": "outputs/slide-07.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-07.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-07-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 8,
+      "file": "outputs/slide-08.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-08.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-08-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 9,
+      "file": "outputs/slide-09.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-09.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-09-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 10,
+      "file": "outputs/slide-10.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 11,
+      "file": "outputs/slide-11.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 12,
+      "file": "outputs/slide-12.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-12.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-12-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 13,
+      "file": "outputs/slide-13.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-13.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-13-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 14,
+      "file": "outputs/slide-14.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-14.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-14-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 15,
+      "file": "outputs/slide-15.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-15.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-15-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 16,
+      "file": "outputs/slide-16.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 17,
+      "file": "outputs/slide-17.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-17.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-17-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 18,
+      "file": "outputs/slide-18.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-18.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-18-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 19,
+      "file": "outputs/slide-19.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-19.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-19-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 20,
+      "file": "outputs/slide-20.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 21,
+      "file": "outputs/slide-21.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-21.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-21-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 22,
+      "file": "outputs/slide-22.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-22.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-22-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 23,
+      "file": "outputs/slide-23.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-23.txt",
+      "raw_result_file": "/tmp/LW-CAR-0147-23-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 24,
+      "file": "outputs/slide-24.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    }
+  ],
+  "missing_slides": []
+}
