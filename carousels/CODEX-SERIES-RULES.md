@@ -56,3 +56,6 @@ For each failed image-generation slide, make up to TWO additional attempts (thre
 
 If both additional attempts fail, mark that slide failed_after_retries and the carousel incomplete, record the exact missing slide and blocker, then continue the remaining slides and subsequent assigned carousels/packages. Package, commit and push each carousel's actual results, including incomplete results. This directive overrides older batch/task wording that says to stop the whole batch on the first generation error. It does not authorize extra paid APIs, new unassigned batches or invented outputs.
 
+## LW-CAR-0142 and later — owner directive 2026-12-26
+
+Follow `carousels/RUN-RU.md`: figures only from the image tool with the `assets/s2-refs/` images attached, all text by `tools/s2_slides.py`, logo `assets/logo/harda-logo-full-v2.png`. Where this differs from the rules above, RUN-RU.md wins.
