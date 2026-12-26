@@ -10,13 +10,14 @@
     {
       "slide": 1,
       "file": "outputs/slide-01.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-01.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-01-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-01-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 2,
@@ -30,24 +31,26 @@
     {
       "slide": 3,
       "file": "outputs/slide-03.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-03.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-03-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-03-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 4,
       "file": "outputs/slide-04.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-04.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-04-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-04-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 5,
@@ -61,24 +64,26 @@
     {
       "slide": 6,
       "file": "outputs/slide-06.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-06.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-06-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-06-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 7,
       "file": "outputs/slide-07.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-07.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-07-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-07-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 8,
@@ -101,24 +106,26 @@
     {
       "slide": 10,
       "file": "outputs/slide-10.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-10.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-10-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-10-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 11,
       "file": "outputs/slide-11.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-11.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-11-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-11-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 12,
@@ -132,24 +139,26 @@
     {
       "slide": 13,
       "file": "outputs/slide-13.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-13.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-13-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-13-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 14,
       "file": "outputs/slide-14.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-14.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-14-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-14-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 15,
@@ -163,24 +172,26 @@
     {
       "slide": 16,
       "file": "outputs/slide-16.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-16.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-16-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-16-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 17,
       "file": "outputs/slide-17.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-17.txt",
-      "raw_result_file": "/tmp/LW-CAR-0159-17-raw.png",
+      "raw_result_file": "/tmp/LW-CAR-0159-17-shirtless-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "wardrobe_revision": "User requested male mannequins shirtless; exact original style and scene retained, same two references, opaque dark #2A2A2A gym shorts and white training shoes."
     },
     {
       "slide": 18,
