@@ -2,16 +2,66 @@
   "carousel_id": "LW-CAR-0207",
   "content_version": "1.0",
   "design_style": "S2",
-  "status": "in_progress",
+  "status": "complete_pending_owner_review",
   "built_with": "tools/s2_slides.py",
   "agent_visual_review": "not_performed",
   "user_review": "pending",
   "slides": [
     {
+      "slide": 1,
+      "file": "outputs/slide-01.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-01.txt",
+      "raw_result_file": "/workspace/generated_images/exec-0119b0c1-d135-4d31-9ff0-7c622346e96f.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
       "slide": 2,
       "file": "outputs/slide-02.png",
       "attempts": 1,
       "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 3,
+      "file": "outputs/slide-03.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": [
+        "prompts/slide-03-a.txt",
+        "prompts/slide-03-b.txt"
+      ],
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 4,
+      "file": "outputs/slide-04.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": [
+        "prompts/slide-04-a.txt",
+        "prompts/slide-04-b.txt"
+      ],
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 5,
+      "file": "outputs/slide-05.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": [
+        "prompts/slide-05-a.txt",
+        "prompts/slide-05-b.txt"
+      ],
       "status": "saved",
       "agent_visual_review": "not_performed",
       "user_review": "pending"
@@ -26,6 +76,32 @@
       "user_review": "pending"
     },
     {
+      "slide": 7,
+      "file": "outputs/slide-07.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": [
+        "prompts/slide-07-a.txt",
+        "prompts/slide-07-b.txt"
+      ],
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 8,
+      "file": "outputs/slide-08.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": [
+        "prompts/slide-08-a.txt",
+        "prompts/slide-08-b.txt"
+      ],
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
       "slide": 9,
       "file": "outputs/slide-09.png",
       "attempts": 1,
@@ -35,12 +111,5 @@
       "user_review": "pending"
     }
   ],
-  "missing_slides": [
-    1,
-    3,
-    4,
-    5,
-    7,
-    8
-  ]
+  "missing_slides": []
 }
