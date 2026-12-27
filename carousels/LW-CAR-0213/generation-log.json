@@ -1,0 +1,81 @@
+{
+  "source_commit": "62d04496d2975419776ff7188c5a73285968740a",
+  "carousel_id": "LW-CAR-0213",
+  "run": "carousels/RUN-NEW-FORMATS.md",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "figures": [
+    {
+      "slide": 1,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0213/prompts/slide-01.txt",
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-235fdb3f-a0d0-49a7-a5e2-f196d26f2621.png",
+      "status": "saved"
+    },
+    {
+      "slide": 2,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0213/prompts/slide-02.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-2598e8f8-5cb3-4d1d-be62-2c58d2a48dac.png",
+      "status": "saved"
+    },
+    {
+      "slide": 3,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0213/prompts/slide-03.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-b3b27f10-3dd1-4819-8945-692bf495fb32.png",
+      "status": "saved"
+    },
+    {
+      "slide": 5,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0213/prompts/slide-05.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-8c6132cb-a95e-4636-85b4-3ae725fb8ccd.png",
+      "status": "saved"
+    },
+    {
+      "slide": 6,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0213/prompts/slide-06.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-152f1f0a-6fa6-4e3e-bdf1-6694b609b3eb.png",
+      "status": "saved"
+    },
+    {
+      "slide": 7,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0213/prompts/slide-07.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-ad0fbc2d-6bdf-4a5e-b409-b256eb267e49.png",
+      "status": "saved"
+    }
+  ]
+}
