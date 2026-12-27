@@ -1,0 +1,179 @@
+{
+  "carousel_id": "LW-CAR-0213",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "5 s-tier exercises i started too late",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 5 s-tier exercises i started too late 😮‍💨 How many have you tried? 👇 #gymtips #exercises #gymtok #musclebuilding",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "5 s-tier exercises",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "i started too late",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(don’t wait like i did)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front three-quarter view from the waist up, one hand on the forehead, regretful pose, muscular; shoulders and chest filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item #5",
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "cable raise from behind",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "side delts, stretched. dumbbells can’t do this.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "standing sideways to a low cable, cable running behind the body, outer arm raised to the side, front view; side delts filled #F26445"
+    },
+    {
+      "n": 3,
+      "role": "item #4",
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "pendulum squat",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "deep, smooth, and your lower back stays out of it.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "on a pendulum squat machine at the bottom, side view; quads filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 3 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "how many",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "have you tried?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "add one to your next workout in harda.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 5,
+      "role": "item #3",
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "cross-cable pushdown",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "two cables, no attachment, elbows feel great.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "standing between two high cables, arms crossed at the top and pushed down to the sides, front view; triceps filled #F26445"
+    },
+    {
+      "n": 6,
+      "role": "item #2",
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "one-arm lat pulldown",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "a long stretch, one side at a time. finally felt my lats.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "half-kneeling next to a high cable, one handle pulled down to the ribs, rear three-quarter view; lats filled #F26445"
+    },
+    {
+      "n": 7,
+      "role": "item #1",
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "45° back extension",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "round your upper back, hips into the pad. glutes on fire.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "on a 45-degree back extension bench, torso lowered, upper back slightly rounded, side view; glutes filled #F26445 as an overlay on the shorts"
+    },
+    {
+      "n": 8,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "try one this week. log it. thank us later.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "harda tracks every set, so you see if it works for you.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "log it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

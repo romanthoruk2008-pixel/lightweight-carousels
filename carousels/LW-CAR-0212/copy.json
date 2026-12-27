@@ -1,0 +1,420 @@
+{
+  "carousel_id": "LW-CAR-0212",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "the best split for your week",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 The best split for your week 📅 How many days do you have? 👇 #workoutsplit #gymbeginner #workoutroutine #gymtips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "the best split",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "for your week",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(how many days do you have?)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, front view, standing with one hand on the chin, thinking; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "week 1 day",
+      "text": [
+        {
+          "string": "1 day",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "full body",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "one is better than zero. make it count.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "role": "week 2 days",
+      "text": [
+        {
+          "string": "2 days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "full body × 2",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "the smallest plan that still works.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "role": "week 3 days",
+      "text": [
+        {
+          "string": "3 days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "full body × 3",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "perfect for beginners and busy weeks.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "more days?",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "keep going.",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "it gets better.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "whatever you pick, harda tracks it.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 6,
+      "role": "week 4 days",
+      "text": [
+        {
+          "string": "4 days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "upper / lower",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "everything twice, three days off.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "upper",
+          "upper"
+        ],
+        [
+          "lower",
+          "lower"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "upper",
+          "upper"
+        ],
+        [
+          "lower",
+          "lower"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "role": "week 5 days",
+      "text": [
+        {
+          "string": "5 days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "upper lower + ppl",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "for people who like it here.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "upper",
+          "upper"
+        ],
+        [
+          "lower",
+          "lower"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "push",
+          "push"
+        ],
+        [
+          "pull",
+          "pull"
+        ],
+        [
+          "lower",
+          "legs"
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "role": "week 6 days",
+      "text": [
+        {
+          "string": "6 days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "push pull legs × 2",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "only if you really show up six times.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "push",
+          "push"
+        ],
+        [
+          "pull",
+          "pull"
+        ],
+        [
+          "lower",
+          "legs"
+        ],
+        [
+          "push",
+          "push"
+        ],
+        [
+          "pull",
+          "pull"
+        ],
+        [
+          "lower",
+          "legs"
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "role": "week 7 days",
+      "text": [
+        {
+          "string": "7 days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "take a day off",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "muscles grow when you rest. go home.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "the best split is the one you finish.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "set it up in harda and log every workout.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "the one you finish."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

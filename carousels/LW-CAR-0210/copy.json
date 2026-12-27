@@ -1,0 +1,350 @@
+{
+  "carousel_id": "LW-CAR-0210",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "full body workout 3 days a week",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Full body workout, 3 days a week 🏋️ Pick 1 on every slide, swap next time. Save it 👇 #fullbodyworkout #beginnerworkout #workoutroutine #gymtips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "full body",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "workout",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(3 days a week, pick 1 on every slide)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, front view, standing with hands on the hips; chest, shoulders, arms, abs, quads and calves filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "structure",
+      "text": [
+        {
+          "string": "6 exercises,",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "whole body",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "do it three times a week. swap A and B every time.",
+          "style": "regular"
+        }
+      ],
+      "list": [
+        [
+          "quads",
+          "heavy first"
+        ],
+        [
+          "chest",
+          "push"
+        ],
+        [
+          "back",
+          "pull"
+        ],
+        [
+          "hamstrings",
+          "don’t skip"
+        ],
+        [
+          "shoulders",
+          "the wide part"
+        ],
+        [
+          "arms",
+          "you earned it"
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "role": "pick",
+      "mini": "quads",
+      "text": [
+        {
+          "string": "1 / 6 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "quads",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2–3 sets × 6–10 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "leg",
+            "press"
+          ],
+          "illustration": "45-degree leg press, knees deeply bent, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "back",
+            "squat"
+          ],
+          "illustration": "barbell back squat at the bottom, side view"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "role": "pick",
+      "mini": "chest",
+      "text": [
+        {
+          "string": "2 / 6 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "chest",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2–3 sets × 6–10 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "machine",
+            "chest press"
+          ],
+          "illustration": "seated in a chest press machine, handles pushed out, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "dumbbell",
+            "bench press"
+          ],
+          "illustration": "lying on a flat bench, two dumbbells at chest level, side view"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "pick",
+      "mini": "back",
+      "text": [
+        {
+          "string": "3 / 6 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "back",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2–3 sets × 8–12 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "lat",
+            "pulldown"
+          ],
+          "illustration": "seated at a lat pulldown machine, bar at the upper chest, rear three-quarter view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "seated",
+            "cable row"
+          ],
+          "illustration": "seated at a cable row, V-handle at the stomach, side view"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "halfway there",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "three days",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "a week. that’s it.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda shows how many you’ve done.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "pick",
+      "mini": "hamstrings",
+      "text": [
+        {
+          "string": "4 / 6 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "hamstrings",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2 sets × 8–12 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "dumbbell",
+            "rdl"
+          ],
+          "illustration": "dumbbells at mid-shin, hips pushed back, flat back, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "lying",
+            "leg curl"
+          ],
+          "illustration": "lying leg curl machine, heels near the glutes, side view"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "role": "pick",
+      "mini": "shoulders",
+      "text": [
+        {
+          "string": "5 / 6 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "shoulders",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2 sets × 10–15 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "dumbbell",
+            "lateral raise"
+          ],
+          "illustration": "standing dumbbell lateral raise at shoulder height, front view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "shoulder press",
+            "machine"
+          ],
+          "illustration": "seated in a shoulder press machine, handles overhead, front three-quarter view"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "pick",
+      "mini": "arms",
+      "text": [
+        {
+          "string": "6 / 6 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "arms",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2 sets × 10–15 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "cable",
+            "curl"
+          ],
+          "illustration": "standing at a low cable, straight bar at chest height, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "rope",
+            "pushdown"
+          ],
+          "illustration": "standing at a high cable, rope ends next to the thighs, side view"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "three workouts a week. zero guessing.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "log each one in harda and swap A and B next time.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "zero guessing."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

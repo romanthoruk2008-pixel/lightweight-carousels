@@ -1,0 +1,566 @@
+{
+  "carousel_id": "LW-CAR-0211",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "4-day splits ranked",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Every 4-day split, ranked 📅 Which one do you run? 👇 #workoutsplit #upperlower #gymtips #tierlist",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "4-day split",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(ranked worst to best)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, front view, standing with crossed arms; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "are you okay?",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "week #8",
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "push / pull, no legs",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "a great top half. who’s carrying it?",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "push",
+          "push"
+        ],
+        [
+          "pull",
+          "pull"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "push",
+          "push"
+        ],
+        [
+          "pull",
+          "pull"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 1
+    },
+    {
+      "n": 4,
+      "role": "week #7",
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "chest twice, rest once",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "we know who you are.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "chest",
+          "chest"
+        ],
+        [
+          "back",
+          "back"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "chest",
+          "chest"
+        ],
+        [
+          "arms",
+          "arms"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 1.5
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "it’s okay",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "week #6",
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "bro split",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "every muscle once, then a week of silence.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "chest",
+          "chest"
+        ],
+        [
+          "back",
+          "back"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "arms",
+          "arms"
+        ],
+        [
+          "lower",
+          "legs"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 2.5
+    },
+    {
+      "n": 7,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "solid",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "role": "week #5",
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "ppl + full body",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "push, pull, legs, then a bit of everything.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "push",
+          "push"
+        ],
+        [
+          "pull",
+          "pull"
+        ],
+        [
+          "lower",
+          "legs"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 3
+    },
+    {
+      "n": 9,
+      "role": "week #4",
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "full body × 4",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "works, if every session stays short.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "full",
+          "full"
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          "full",
+          "full"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 3.5
+    },
+    {
+      "n": 10,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 3 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "a split only works",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "if you do it.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda shows how many days you really did.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 11,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "great",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "role": "week #3",
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "torso / limbs",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "fresh arms on their own day. fun and balanced.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "torso",
+          "torso"
+        ],
+        [
+          "limbs",
+          "limbs"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "torso",
+          "torso"
+        ],
+        [
+          "limbs",
+          "limbs"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 4
+    },
+    {
+      "n": 13,
+      "role": "week #2",
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "push + quads / pull + hams",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "every muscle twice, nothing left out.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "push-quads",
+          "push"
+        ],
+        [
+          "pull-hams",
+          "pull"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "push-quads",
+          "push"
+        ],
+        [
+          "pull-hams",
+          "pull"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 4.5
+    },
+    {
+      "n": 14,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "the best of the best",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "role": "week #1",
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "upper / lower",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "simple, balanced, three days off. hard to beat.",
+          "style": "regular"
+        }
+      ],
+      "days": [
+        [
+          "upper",
+          "upper"
+        ],
+        [
+          "lower",
+          "lower"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          "upper",
+          "upper"
+        ],
+        [
+          "lower",
+          "lower"
+        ],
+        [
+          null,
+          ""
+        ],
+        [
+          null,
+          ""
+        ]
+      ],
+      "rating_stars": 5
+    },
+    {
+      "n": 16,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "pick one. run it for 8 weeks. track it.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "set up your split in harda and log every day.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "track it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

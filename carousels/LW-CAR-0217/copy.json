@@ -1,0 +1,306 @@
+{
+  "carousel_id": "LW-CAR-0217",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "best push exercises gym or home",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Best push exercises for every muscle: gym or home 🏠 Where do you train? 👇 #pushday #homeworkout #gymtips #workoutroutine",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "best push exercises",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "gym or home",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(every muscle, two options)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front three-quarter view, full body, at the top of a push-up; chest, shoulders and triceps filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "pick",
+      "mini": "upper-chest",
+      "text": [
+        {
+          "string": "1 / 6 · push muscles",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "upper chest",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets, stop 1–2 reps before failure",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "gym",
+          "name": [
+            "low-incline",
+            "dumbbell press"
+          ],
+          "illustration": "lying on a low incline bench, two dumbbells at chest level, side view"
+        },
+        {
+          "badge": "home",
+          "name": [
+            "feet-up",
+            "push-up"
+          ],
+          "illustration": "push-up with the feet on a plain chair, side view"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "pick",
+      "mini": "chest",
+      "text": [
+        {
+          "string": "2 / 6 · push muscles",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "chest",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets, stop 1–2 reps before failure",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "gym",
+          "name": [
+            "pec",
+            "deck"
+          ],
+          "illustration": "seated in a pec deck machine, arms halfway together, front three-quarter view"
+        },
+        {
+          "badge": "home",
+          "name": [
+            "deficit",
+            "push-up"
+          ],
+          "illustration": "push-up with hands on two low blocks, chest between them, side view"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "role": "pick",
+      "mini": "front-delts",
+      "text": [
+        {
+          "string": "3 / 6 · push muscles",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "front delts",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets, stop 1–2 reps before failure",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "gym",
+          "name": [
+            "shoulder press",
+            "machine"
+          ],
+          "illustration": "seated in a shoulder press machine, handles halfway up, front three-quarter view"
+        },
+        {
+          "badge": "home",
+          "name": [
+            "pike",
+            "push-up"
+          ],
+          "illustration": "hips high, head lowered between the hands, side view"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "three more to go",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "gym or home,",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "it still counts.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda logs both.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 6,
+      "role": "pick",
+      "mini": "side-delts",
+      "text": [
+        {
+          "string": "4 / 6 · push muscles",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "side delts",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets, stop 1–2 reps before failure",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "gym",
+          "name": [
+            "cable",
+            "lateral raise"
+          ],
+          "illustration": "standing sideways to a low cable, outer arm raised to the side, front view"
+        },
+        {
+          "badge": "home",
+          "name": [
+            "band",
+            "lateral raise"
+          ],
+          "illustration": "standing on a resistance band, arms out to the sides, front view"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "role": "pick",
+      "mini": "triceps",
+      "text": [
+        {
+          "string": "5 / 6 · push muscles",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "triceps, stretched",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets, stop 1–2 reps before failure",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "gym",
+          "name": [
+            "overhead cable",
+            "extension"
+          ],
+          "illustration": "facing away from a cable, rope behind the head, side view"
+        },
+        {
+          "badge": "home",
+          "name": [
+            "overhead band",
+            "extension"
+          ],
+          "illustration": "standing on a long band, hands behind the head, elbows up, side view"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "role": "pick",
+      "mini": "triceps",
+      "text": [
+        {
+          "string": "6 / 6 · push muscles",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "triceps, squeezed",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets, stop 1–2 reps before failure",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "gym",
+          "name": [
+            "rope",
+            "pushdown"
+          ],
+          "illustration": "standing at a high cable, rope ends next to the thighs, side view"
+        },
+        {
+          "badge": "home",
+          "name": [
+            "diamond",
+            "push-up"
+          ],
+          "illustration": "push-up with hands together in a diamond shape, front three-quarter view"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "no gym today? you still have a push day.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "log it in harda, wherever you train.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "you still have a push day."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

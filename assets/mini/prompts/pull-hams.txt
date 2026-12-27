@@ -1,0 +1,12 @@
+ATTACH THESE REFERENCE IMAGES (required, never generate without them): assets/mini/lower.png ; assets/s2-refs/male-highlight.png
+The first one defines the body, pose, size and framing. The second one shows how a coral muscle looks.
+
+Draw ONE small body map: a single full-body male anatomical mannequin, rear view, standing straight, feet shoulder width, arms relaxed and slightly away from the body, seen from behind, bare feet, opaque dark #2A2A2A shorts. Clean and readable even at 150 pixels wide.
+
+COLOUR: fill the whole back, rear delts and the hamstrings flat coral #F26445 with the fine muscle lines visible on top. Every other muscle stays white. The first reference has coral legs: do NOT copy that unless the legs are named here.
+
+STYLE (match the attached references exactly, they are owner-approved): a WHITE anatomical mannequin, almost paper-white skin (#F7F7F5 to #FFFFFF in the light), drawn like a fine pencil/engraving anatomy plate: thin crisp grey contour lines and delicate hatching along the muscle fibres, every muscle group clearly separated (delts, chest, abs, serratus, arms, quads, calves), only light soft-grey shading. It must read as a WHITE ILLUSTRATION WITH LINEWORK, not as a 3D render. NOT grey, NOT clay, NOT marble, NOT plastic, NOT glossy, NOT a shop-window dummy, no dark airbrushed shadows on the body. Athletic muscular build, bald, smooth completely faceless head, smooth featureless pelvis under the clothing.
+
+BACKGROUND: one flat solid opaque colour #F0F1EB, edge to edge. No room, no wall, no floor line, no gradient, no texture, no panel, no frame. Only a small soft contact shadow under the feet or equipment.
+
+DO NOT DRAW: any text, letters, numbers, title, stars, badge, logo, watermark, arrows, marker bars, phone UI, brand names or readable labels on props. The text is added later by a script. One image, one scene, not a contact sheet.

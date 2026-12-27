@@ -1,0 +1,309 @@
+{
+  "carousel_id": "LW-CAR-0206",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "build your perfect leg day",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Build your perfect leg day 🦵 Pick 1 exercise on every slide and save it for your next workout. What did you pick? 👇 #legday #legworkout #workoutroutine #gymtips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "build your perfect",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "leg day",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(pick 1 on every slide)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "side view, full body, deep barbell back squat; quads and glutes filled #F26445 (glutes as an overlay on the shorts)"
+    },
+    {
+      "n": 2,
+      "role": "structure",
+      "text": [
+        {
+          "string": "5 jobs,",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "1 workout",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "pick one exercise for each. that’s your whole leg day.",
+          "style": "regular"
+        }
+      ],
+      "list": [
+        [
+          "quads",
+          "front of your legs"
+        ],
+        [
+          "hamstrings",
+          "back of your legs"
+        ],
+        [
+          "glutes",
+          "the big one"
+        ],
+        [
+          "adductors",
+          "inner thighs"
+        ],
+        [
+          "calves",
+          "yes, them too"
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "role": "pick",
+      "mini": "quads",
+      "text": [
+        {
+          "string": "1 / 5 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "quads",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets × 6–10 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "hack",
+            "squat"
+          ],
+          "illustration": "on a hack squat machine at the bottom, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "leg",
+            "press"
+          ],
+          "illustration": "45-degree leg press, knees deeply bent, side view"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "role": "pick",
+      "mini": "hamstrings",
+      "text": [
+        {
+          "string": "2 / 5 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "hamstrings",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets × 8–12 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "romanian",
+            "deadlift"
+          ],
+          "illustration": "barbell at mid-shin, hips pushed back, flat back, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "seated",
+            "leg curl"
+          ],
+          "illustration": "seated leg curl machine, heels pulled under the seat, side view"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "pick",
+      "mini": "glutes",
+      "text": [
+        {
+          "string": "3 / 5 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "glutes",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets × 8–12 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "hip",
+            "thrust"
+          ],
+          "illustration": "shoulders on a bench, padded barbell on the hips, hips locked out, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "bulgarian",
+            "split squat"
+          ],
+          "illustration": "back foot on a bench, torso leaning forward, deep single-leg squat with dumbbells, side view"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "two more jobs",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "log what",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "you picked.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda remembers it for your next leg day.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "pick",
+      "mini": "adductors",
+      "text": [
+        {
+          "string": "4 / 5 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "adductors",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "2 sets × 10–15 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "adductor",
+            "machine"
+          ],
+          "illustration": "seated in an adductor machine, knees coming together, front three-quarter view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "sumo",
+            "squat"
+          ],
+          "illustration": "wide stance squat with one dumbbell hanging between the legs, front view"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "role": "pick",
+      "mini": "calves",
+      "text": [
+        {
+          "string": "5 / 5 · pick 1",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "calves",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "3 sets × 10–15 reps",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "A",
+          "name": [
+            "standing",
+            "calf raise"
+          ],
+          "illustration": "standing calf raise machine, up on the toes, side view"
+        },
+        {
+          "badge": "B",
+          "name": [
+            "leg press",
+            "calf raise"
+          ],
+          "illustration": "45-degree leg press, legs almost straight, pushing with the toes, side view"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "leg day done. now beat it next week.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "log it in harda and see what to add.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "beat it next week."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

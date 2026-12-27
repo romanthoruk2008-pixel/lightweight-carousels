@@ -1,0 +1,414 @@
+{
+  "carousel_id": "LW-CAR-0218",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "chest exercises ranked",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Chest exercises, ranked again 🔥 Bench press only #7. Come and argue 👇 #chestday #chestworkout #tierlist #gymtips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "every chest exercise",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "ranked",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(sorry in advance, bench)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front view from the thighs up, arms crossed low in front of the body, chest squeezed; chest filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "skip these",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #12",
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "plate squeeze press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "ten kilos of plate, zero kilos of progress.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "standing, pressing one weight plate forward between both palms, front three-quarter view",
+      "rating_stars": 1
+    },
+    {
+      "n": 4,
+      "role": "item #11",
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "guillotine press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "a barbell above your neck. what could go wrong?",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "flat bench press with the bar lowered toward the neck, side view",
+      "rating_stars": 1.5
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "you can do better",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #10",
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "dumbbell pullover",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "half chest, half lats, fully confused.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "upper back across a flat bench, one dumbbell behind the head, front three-quarter view",
+      "rating_stars": 2
+    },
+    {
+      "n": 7,
+      "role": "item #9",
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "decline barbell press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "strong, but upside down.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "lying on a decline bench, pressing a barbell, side view",
+      "rating_stars": 2.5
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 8 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "where is your",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "bench press?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda knows how long it’s been stuck.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "solid picks",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #8",
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "push-ups",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "free, honest, and hard to outgrow with a backpack on.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "push-up with a plain backpack on the back, side view",
+      "rating_stars": 3
+    },
+    {
+      "n": 11,
+      "role": "item #7",
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "barbell bench press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "the king of ego. a decent chest builder.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "flat barbell bench press, bar at the chest, side view",
+      "rating_stars": 3.5
+    },
+    {
+      "n": 12,
+      "role": "item #6",
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "standing cable fly",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "great squeeze, if you stop leaning.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "standing between two cables, handles together in front of the chest, front view",
+      "rating_stars": 3.5
+    },
+    {
+      "n": 13,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "worth your time",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "role": "item #5",
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "weighted dips",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "lean forward, go deep, add a plate.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "on parallel bars with a weight plate on a belt, body leaning forward, side view",
+      "rating_stars": 4
+    },
+    {
+      "n": 15,
+      "role": "item #4",
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "incline smith press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "fixed path, all chest, easy to add weight.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "incline press in a smith machine, front three-quarter view",
+      "rating_stars": 4
+    },
+    {
+      "n": 16,
+      "role": "item #3",
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "flat dumbbell press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "deeper than a bar, and no weak side to hide.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "lying on a flat bench, two dumbbells at chest level, front three-quarter view",
+      "rating_stars": 4.5
+    },
+    {
+      "n": 17,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "build your chest on these",
+          "style": "italic, grey"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "role": "item #2",
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "seated cable fly",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "back on the pad, tension from start to finish.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "seated on an upright bench between two cables, arms open, front view",
+      "rating_stars": 5
+    },
+    {
+      "n": 19,
+      "role": "item #1",
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "machine chest press",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "push until you can’t. nobody has to save you.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "seated in a chest press machine, handles pushed out, front three-quarter view",
+      "rating_stars": 5
+    },
+    {
+      "n": 20,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "ranking is easy. adding a plate isn’t.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "harda logs every set and shows if your chest keeps up.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "adding a plate isn’t."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

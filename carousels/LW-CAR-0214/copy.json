@@ -1,0 +1,234 @@
+{
+  "carousel_id": "LW-CAR-0214",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "weak back? let’s fix it",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Weak back? Here’s the fix 🔧 Which one is you? 👇 #backday #weakback #gymtips #backworkout",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "weak back?",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "let’s fix it",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(find your problem)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "rear view, full body, standing with one hand reaching to the middle of the back; whole back filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "structure",
+      "text": [
+        {
+          "string": "your back is",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "4 muscles",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "most people train one of them.",
+          "style": "regular"
+        }
+      ],
+      "list": [
+        [
+          "lats",
+          "width"
+        ],
+        [
+          "upper back",
+          "thickness"
+        ],
+        [
+          "rear delts",
+          "the back of your shoulders"
+        ],
+        [
+          "lower back",
+          "holds it all together"
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item no width?",
+      "text": [
+        {
+          "string": "no width?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "lat pulldown",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "pull your elbows to your hips, not the bar to your chest.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "seated at a lat pulldown machine, bar at the upper chest, rear view; lats filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item no thickness?",
+      "text": [
+        {
+          "string": "no thickness?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "chest-supported row",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "chest on the pad, squeeze for a second.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "lying chest-down on a T-bar row machine pad, handles pulled up, side view; mid back filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "item flat from the side?",
+      "text": [
+        {
+          "string": "flat from the side?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "reverse pec deck",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "rear delts. two sets at the end of every back day.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "seated backwards in a pec deck machine, arms opened wide, rear view; rear delts filled #F26445"
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "three more fixes",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "what did your back",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "get this month?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda’s muscle map shows it.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "item lower back quits first?",
+      "text": [
+        {
+          "string": "lower back quits first?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "back extension",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "start with bodyweight. add a little every week.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "on a 45-degree back extension bench, body in a straight line, side view; lower back filled #F26445"
+    },
+    {
+      "n": 8,
+      "role": "item grip quits first?",
+      "text": [
+        {
+          "string": "grip quits first?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "use straps",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "your back shouldn’t wait for your fingers.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "romanian deadlift position holding a barbell with lifting straps around the wrists, front three-quarter view; upper back filled #F26445"
+    },
+    {
+      "n": 9,
+      "role": "item zero pull-ups?",
+      "text": [
+        {
+          "string": "zero pull-ups?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "slow negatives",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "jump up, take five seconds down. repeat.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "lowering from the top of a pull-up bar, a plain box under the feet, rear three-quarter view; lats filled #F26445"
+    },
+    {
+      "n": 10,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "a strong back needs proof. log the rows.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "harda tracks every set and shows if your back keeps up.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "log the rows."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

@@ -7,6 +7,8 @@ copy.json, so the type always matches the approved LW-CAR-0022 look.
 
   python3 tools/s2_slides.py prepare LW-CAR-0142            # all slides without a figure
   python3 tools/s2_slides.py place   LW-CAR-0142 3 raw.png  # figure image -> finished slide 3
+  python3 tools/s2_slides.py place   LW-CAR-0206 3 raw.png a  # slides with two figures: a, then b
+  python3 tools/s2_slides.py mini    quads raw.png           # small body map -> assets/mini/quads.png
   python3 tools/s2_slides.py fail    LW-CAR-0142 3 reason   # after the last failed attempt
   python3 tools/s2_slides.py pack    LW-CAR-0142            # JPGs + caption.txt + phone ZIP
 
@@ -346,9 +348,8 @@ def place_dark(base_im, floor, raw):
     return out
 
 
-def place(base_im, floor, raw):
-    """Put the figure under the text: find it, match its background, scale, paste."""
-    if WINTER: return place_dark(base_im, floor, raw)
+def find_figure(raw):
+    """Light theme: match the raw background to BG. Returns the clean image and the figure box."""
     a = np.asarray(Image.open(raw).convert('RGB')).astype(float)
     h, w, _ = a.shape
     b = max(4, w // 100)
@@ -370,13 +371,20 @@ def place(base_im, floor, raw):
     solid = np.asarray(Image.fromarray(((dist > 22) * 255).astype('uint8')).filter(ImageFilter.MedianFilter(5))) > 0
     ys, xs = np.where(solid.any(1))[0], np.where(solid.any(0))[0]
     if not len(ys): raise SystemExit('No figure found in the image')
-    y0, y1, x0, x1 = ys[0], ys[-1] + 1, xs[0], xs[-1] + 1
+    return Image.fromarray(fig.astype('uint8')), (xs[0], ys[0], xs[-1] + 1, ys[-1] + 1)
+
+
+def place(base_im, floor, raw):
+    """Put the figure under the text: find it, match its background, scale, paste."""
+    if WINTER: return place_dark(base_im, floor, raw)
+    fig, (x0, y0, x1, y1) = find_figure(raw)
+    w, h = fig.size
     m = w // 100
     bottom = y1 >= h - m; left = x0 <= m; right = x1 >= w - m
     low = H if bottom else 1300           # legs cropped by the frame run off the slide
     s = min((low - floor - 14) / (y1 - y0), (W if (left or right) else 990) / (x1 - x0))
     nw, nh = round(w * s), round(h * s)
-    fim = Image.fromarray(fig.astype('uint8')).resize((nw, nh), Image.LANCZOS)
+    fim = fig.resize((nw, nh), Image.LANCZOS)
     ox = 0 - round(x0 * s) if left and not right else W - round(x1 * s) if right and not left else round((W - (x0 + x1) * s) / 2)
     oy = low - round(y1 * s) if bottom else max(floor + 14, low - round((y1 - y0) * s)) - round(y0 * s)
     layer = Image.new('RGB', (W, H), BG); layer.paste(fim, (ox, oy))
@@ -384,6 +392,114 @@ def place(base_im, floor, raw):
     cut = floor + 2
     out[cut:] = layer[cut:]               # the figure can never cover text
     return Image.fromarray(out.astype('uint8'))
+
+
+# ---- formats from December 2026: pick one, swaps, structure list, week plan ----
+
+def put(im, fig, box, fade=0.0):
+    """Fit a clean figure (on BG) into a box, standing on its lower edge."""
+    x0, y0, x1, y1 = box
+    s = min((x1 - x0) / fig.width, (y1 - y0) / fig.height)
+    g = fig.resize((max(1, round(fig.width * s)), max(1, round(fig.height * s))), Image.LANCZOS)
+    pos = (round((x0 + x1 - g.width) / 2), y1 - g.height)
+    bg = np.array([int(BG[i:i + 2], 16) for i in (1, 3, 5)], float)
+    under = np.asarray(im.crop((*pos, pos[0] + g.width, pos[1] + g.height))).astype(float)
+    im.paste(Image.fromarray(np.clip(under + (np.asarray(g.convert('RGB')).astype(float) - bg) * (1 - fade), 0, 255).astype('uint8')), pos)
+
+
+def cut_out(raw):
+    fig, box = find_figure(raw)
+    p = 6
+    return fig.crop((max(0, box[0] - p), max(0, box[1] - p), min(fig.width, box[2] + p), min(fig.height, box[3] + p)))
+
+
+def mini(key):
+    p = REPO / 'assets/mini' / f'{key}.png'
+    return Image.open(p).convert('RGB') if p.exists() else None
+
+
+def fit_head(s, size, maxw, tr=-0.05):
+    while width(s, head(size), tr) > maxw: size -= 2
+    return size
+
+
+def structure(slide):
+    im = canvas(); d = ImageDraw.Draw(im); tr = -0.05
+    l1, l2, sub = strings(slide)
+    f = head(min(fit_head(l1, 92, 880), fit_head(l2, 92, 880)))
+    text(d, 90, 235, l1, f, DARK, tr)
+    bar(d, 90, 318, width(l2, f, tr), f.size); text(d, 90, 318, l2, f, DARK, tr)
+    y = 408
+    for ln in balanced(sub, font('Inter-Regular', 38), 0, 880):
+        text(d, 93, y, ln, font('Inter-Regular', 38), DARK); y += 46
+    rows = slide['list']; step = min(140, (1290 - y - 60) // len(rows)); y += 92
+    for k, (name, hint) in enumerate(rows, 1):
+        d.ellipse([90, y - 50, 156, y + 16], fill=ACCENT)
+        d.text((123, y + 1), str(k), font=head(40), fill='#FFFFFF', anchor='ms')
+        fn = head(fit_head(name, 60, 560, -0.045)); w = text(d, 188, y + 2, name, fn, DARK, -0.045)
+        fh = font('Inter-Regular', 35)
+        while fh.getlength(hint) > 1000 - 188 - w - 26: fh = font('Inter-Regular', fh.size - 1)
+        d.text((188 + w + 26, y), hint, font=fh, fill='#6F7274', anchor='ls')
+        y += step
+    return im
+
+
+def badge(d, x, y, kind):
+    """A / B in a dark circle, or a drawn cross / check."""
+    fill = {'no': '#9A9C9E', 'yes': ACCENT}.get(kind, '#16181A')
+    if kind in ('gym', 'home'):
+        f = font('Inter-Bold', 32); w = f.getlength(kind)
+        d.rounded_rectangle([x, y, x + w + 40, y + 58], 29, fill='#16181A'); d.text((x + 20, y + 41), kind, font=f, fill='#FFFFFF', anchor='ls'); return
+    d.ellipse([x, y, x + 68, y + 68], fill=fill)
+    if kind == 'no':
+        for a, b in (((22, 22), (46, 46)), ((46, 22), (22, 46))): d.line([x + a[0], y + a[1], x + b[0], y + b[1]], fill='#FFFFFF', width=8)
+    elif kind == 'yes': d.line([x + 19, y + 36, x + 30, y + 47, x + 50, y + 23], fill='#FFFFFF', width=8, joint='curve')
+    else: d.text((x + 34, y + 49), kind, font=head(42), fill='#FFFFFF', anchor='ms')
+
+
+def pick(slide, figs):
+    """Two exercises on one slide: A or B, gym or home, or old -> better."""
+    im = canvas(); d = ImageDraw.Draw(im); tr = -0.05
+    pill, title, sets = strings(slide)
+    f = font('Inter-Bold', 32); w = f.getlength(pill)
+    d.rounded_rectangle([90, 124, 90 + w + 44, 178], 27, fill='#16181A' if not WINTER else ACCENT)
+    d.text((112, 163), pill, font=f, fill='#FFFFFF', anchor='ls')
+    small = mini(slide['mini']) if slide.get('mini') and not WINTER else None
+    size = fit_head(title, 104, 720 if small else 880)
+    bar(d, 90, 280, width(title, head(size), tr), size); text(d, 90, 280, title, head(size), DARK, tr)
+    fs = font('Inter-Regular', 40)
+    while fs.getlength(sets) > (740 if small else 890): fs = font('Inter-Regular', fs.size - 1)
+    text(d, 93, 350, sets, fs, DARK)
+    if small: put(im, small, (850, 122, 1010, 352))
+    swap = slide['options'][0]['badge'] == 'no'
+    for k, (y0, y1) in enumerate(((400, 815), (895, 1310))):
+        o = slide['options'][k]
+        if figs.get('ab'[k]): put(im, figs['ab'[k]], (450, y0, 1025, y1), 0.45 if o['badge'] == 'no' else 0)
+        badge(d, 90, y0 + 118, o['badge'])
+        size = min(fit_head(l, 54, 385, -0.045) for l in o['name'])
+        for i, l in enumerate(o['name']):
+            text(d, 90, y0 + 262 + i * int(size * 1.04), l, head(size), '#8A8D90' if o['badge'] == 'no' else DARK, -0.045)
+    d.line([90, 855, 990, 855], fill='#CFCFC9', width=3)
+    d.ellipse([494, 809, 586, 901], fill=ACCENT)
+    if swap: d.line([540, 832, 540, 876], fill='#FFFFFF', width=8); d.line([521, 858, 540, 878, 559, 858], fill='#FFFFFF', width=8, joint='curve')
+    else: d.text((540, 869), 'or', font=head(42), fill='#FFFFFF', anchor='ms')
+    return im
+
+
+def week(slide):
+    im, floor = item(slide); d = ImageDraw.Draw(im)
+    top = max(600, floor + 60); h = min(600, 1290 - top)
+    for i, (day, (key, label)) in enumerate(zip(('mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'), slide['days'])):
+        x = 60 + i * 138
+        d.rounded_rectangle([x, top, x + 130, top + h], 20, fill='#FAFAF7' if key else '#E4E5DE')
+        d.text((x + 65, top + 54), day, font=font('Inter-Bold', 34), fill=DARK, anchor='ms')
+        if key:
+            put(im, mini(key), (x + 5, top + 90, x + 125, top + h - 110))
+            f = font('Inter-Bold', 34)
+            while f.getlength(label) > 122: f = font('Inter-Bold', f.size - 1)
+            d.text((x + 65, top + h - 42), label, font=f, fill=ACCENT, anchor='ms')
+        else: d.text((x + 65, top + h // 2 + 10), 'rest', font=font('Inter-Italic', 34), fill='#85888A', anchor='ms')
+    return im
 
 
 def log(root, copy, n, **kw):
@@ -406,6 +522,10 @@ def log(root, copy, n, **kw):
 
 def main():
     act, cid = sys.argv[1:3]
+    if act == 'mini':                                      # small body maps shared by all carousels
+        p = REPO / 'assets/mini'; p.mkdir(exist_ok=True)
+        g = cut_out(sys.argv[3]); g = g.resize((round(g.width * 700 / g.height), 700), Image.LANCZOS)
+        g.save(p / f'{cid}.png', optimize=True); print('mini saved', cid); return
     root = REPO / 'carousels' / cid
     copy = json.loads((root / 'copy.json').read_text(encoding='utf-8')); out = root / 'outputs'; out.mkdir(exist_ok=True)
     byn = {s['n']: s for s in copy['slides']}
@@ -413,6 +533,11 @@ def main():
         for n, s in byn.items():
             r = s['role']; use_theme(copy, n)
             if r.startswith('tier divider'): im = divider(s)
+            elif r == 'structure': im = structure(s)
+            elif r.startswith('week'):
+                need = [k for k, _ in s['days'] if k and mini(k) is None]
+                if need: print('slide', n, 'waits for assets/mini:', ', '.join(need)); continue
+                im = week(s)
             elif r == 'harda mid slide':
                 a, b, c, body = strings(s)
                 im = phone_slide([[(a, 0)], [(b, 0)], [(c, 1)]], body, s['phone_strip'], eyes=True)
@@ -423,6 +548,15 @@ def main():
             log(root, copy, n, source='script', status='saved')
     elif act == 'place':
         n = int(sys.argv[3]); s = byn[n]
+        if s['role'] == 'pick':                            # place ID N raw.png a|b
+            part = sys.argv[5]; parts = root / 'parts'; parts.mkdir(exist_ok=True)
+            use_theme(copy, n)
+            cut_out(sys.argv[4]).save(parts / f'slide-{n:02d}-{part}.png', optimize=True)
+            have = {k: Image.open(parts / f'slide-{n:02d}-{k}.png') for k in 'ab' if (parts / f'slide-{n:02d}-{k}.png').exists()}
+            if len(have) < 2: print('part', part, 'saved, slide', n, 'needs both a and b'); return
+            pick(s, have).save(out / f'slide-{n:02d}.png', optimize=True); print('saved', n)
+            log(root, copy, n, source='image_gen', prompt_file=[f'prompts/slide-{n:02d}-{k}.txt' for k in 'ab'], status='saved')
+            return
         if s['role'] != 'hook' and not s['role'].startswith('item'):
             raise SystemExit(f'Slide {n} has no figure; "prepare" builds it')
         use_theme(copy, n)

@@ -1,0 +1,238 @@
+{
+  "carousel_id": "LW-CAR-0215",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "you’re building your push day wrong",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 You’re building your push day wrong 🛑 Which mistake is yours? 👇 #pushday #chestday #gymtips #workouttips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "your push day",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "is built wrong",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(6 mistakes, 1 fixed workout)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front view, full body, seated on a flat bench under a loaded barbell, both palms up, confused; chest filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item mistake 1",
+      "text": [
+        {
+          "string": "mistake 1",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "four chest presses",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "one incline, one flat. the rest is the same thing again.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "incline dumbbell press on a low bench, front three-quarter view; upper chest filled #F26445"
+    },
+    {
+      "n": 3,
+      "role": "item mistake 2",
+      "text": [
+        {
+          "string": "mistake 2",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "front raises",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "your front delts already worked on every press.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "standing, dumbbells raised in front, side view; front delts filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item mistake 3",
+      "text": [
+        {
+          "string": "mistake 3",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "no lateral raises",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "the one move that makes you look wider. skipped.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "standing at a low cable, one arm raised to the side, front view; side delts filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "three more",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "what did you do",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "last push day?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "if you have to think, log it in harda.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 6,
+      "role": "item mistake 4",
+      "text": [
+        {
+          "string": "mistake 4",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "only pushdowns",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "add one overhead move. your long head is waiting.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "facing away from a cable, rope behind the head, side view; triceps filled #F26445"
+    },
+    {
+      "n": 7,
+      "role": "item mistake 5",
+      "text": [
+        {
+          "string": "mistake 5",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "40 seconds of rest",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "two or three minutes on the big presses. scroll less.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "seated on a bench between sets, a towel over the shoulder, breathing, front view"
+    },
+    {
+      "n": 8,
+      "role": "item mistake 6",
+      "text": [
+        {
+          "string": "mistake 6",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "same weight since may",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "add a rep. then add weight. in that order.",
+          "style": "regular, up to two lines"
+        }
+      ],
+      "illustration": "sliding a small plate onto a barbell in a rack, side view"
+    },
+    {
+      "n": 9,
+      "role": "structure",
+      "text": [
+        {
+          "string": "the fixed",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "push day",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "five exercises. save this slide.",
+          "style": "regular"
+        }
+      ],
+      "list": [
+        [
+          "incline press",
+          "3 × 6–10"
+        ],
+        [
+          "pec deck",
+          "3 × 8–12"
+        ],
+        [
+          "lateral raise",
+          "3 × 10–15"
+        ],
+        [
+          "overhead extension",
+          "3 × 8–12"
+        ],
+        [
+          "rope pushdown",
+          "2 × 10–15"
+        ]
+      ]
+    },
+    {
+      "n": 10,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "now you know. next push day, prove it.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "log the fixed version in harda and beat it next week.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "prove it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "carousel_id": "LW-CAR-0216",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "7 exercise swaps worth making",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "source": {
+    "ref_id": null,
+    "note": "Format idea from the owner's Arrow screenshots (references/images/ARROW-2026-12-27). Exercises, texts, order and pictures are our own."
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 7 exercise swaps worth making 🔁 Which one are you still doing? 👇 #gymtips #exerciseswap #workouttips #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "7 exercise swaps",
+          "style": "cover line 1, heaviest weight"
+        },
+        {
+          "string": "worth making",
+          "style": "cover line 2, heaviest weight, accent marker strip"
+        },
+        {
+          "string": "(same effort, better exercise)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front view from the waist up, holding a light dumbbell away in one hand and a big dumbbell close in the other; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "pick",
+      "mini": "upper-back",
+      "text": [
+        {
+          "string": "swap 1 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "save your back",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "your lower back stops being the limit.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "barbell",
+            "row"
+          ],
+          "illustration": "bent over, barbell pulled to the stomach, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "chest-supported",
+            "row"
+          ],
+          "illustration": "lying chest-down on a T-bar row machine pad, handles pulled up, side view"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "pick",
+      "mini": "hamstrings",
+      "text": [
+        {
+          "string": "swap 2 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "stretch your hams",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "hips bent, hamstrings long.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "lying",
+            "leg curl"
+          ],
+          "illustration": "lying leg curl machine, heels near the glutes, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "seated",
+            "leg curl"
+          ],
+          "illustration": "seated leg curl machine, heels pulled under the seat, side view"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "role": "pick",
+      "mini": "side-delts",
+      "text": [
+        {
+          "string": "swap 3 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "get wider",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "front delts get enough from presses.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "front",
+            "raise"
+          ],
+          "illustration": "standing, dumbbells raised in front, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "lateral",
+            "raise"
+          ],
+          "illustration": "standing dumbbell lateral raise, front view"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "role": "pick",
+      "mini": "triceps",
+      "text": [
+        {
+          "string": "swap 4 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "load the long head",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "a real stretch instead of a swing.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "dumbbell",
+            "kickback"
+          ],
+          "illustration": "one knee and hand on a bench, one arm extended back with a dumbbell, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "overhead cable",
+            "extension"
+          ],
+          "illustration": "facing away from a cable, rope behind the head, elbows forward, side view"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "three more swaps",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "still doing",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "the old ones?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "check your log in harda.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "pick",
+      "mini": "biceps",
+      "text": [
+        {
+          "string": "swap 5 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "feel your biceps",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "heavy at the bottom, where it counts.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "band",
+            "curl"
+          ],
+          "illustration": "standing on a resistance band, curling it, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "incline",
+            "dumbbell curl"
+          ],
+          "illustration": "seated on an incline bench, arms hanging back with dumbbells, side view"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "role": "pick",
+      "mini": "abs",
+      "text": [
+        {
+          "string": "swap 6 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "train abs like abs",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "now you can add weight.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "100",
+            "crunches"
+          ],
+          "illustration": "crunch on a mat, hands behind the head, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "cable",
+            "crunch"
+          ],
+          "illustration": "kneeling at a high cable, rope behind the head, crunching down, side view"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "role": "pick",
+      "mini": "quads",
+      "text": [
+        {
+          "string": "swap 7 / 7",
+          "style": "white on a dark pill"
+        },
+        {
+          "string": "let legs quit first",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "not your arms.",
+          "style": "regular"
+        }
+      ],
+      "options": [
+        {
+          "badge": "no",
+          "name": [
+            "goblet",
+            "squat"
+          ],
+          "illustration": "deep squat holding one dumbbell at the chest, side view"
+        },
+        {
+          "badge": "yes",
+          "name": [
+            "hack",
+            "squat"
+          ],
+          "illustration": "on a hack squat machine at the bottom, side view"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "swap one this week. see what happens.",
+          "style": "large, heaviest weight"
+        },
+        {
+          "string": "harda shows if your numbers go up.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "swap one this week."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Set and rep ranges are general practice, not a study.",
+    "Harda slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

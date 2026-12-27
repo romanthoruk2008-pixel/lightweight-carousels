@@ -1,0 +1,20 @@
+ATTACH THESE REFERENCE IMAGES (required, never generate without them): assets/s2-refs/male-exercise.png ; assets/s2-refs/male-machine.png
+They define the drawing style only. Do not copy their pose or equipment.
+
+Draw ONE illustration for a fitness carousel, figure only.
+
+SCENE: on a 45-degree back extension bench, body in a straight line, side view; lower back filled #F26445.
+
+FIGURE: male athletic mannequin, shirtless, opaque loose dark #2A2A2A gym shorts that fully cover the hips, bare feet or plain white training shoes.
+
+STYLE (match the attached references exactly, they are owner-approved): a WHITE anatomical mannequin, almost paper-white skin (#F7F7F5 to #FFFFFF in the light), drawn like a fine pencil/engraving anatomy plate: thin crisp grey contour lines and delicate hatching along the muscle fibres, every muscle group clearly separated (delts, chest, abs, serratus, arms, quads, calves), only light soft-grey shading. It must read as a WHITE ILLUSTRATION WITH LINEWORK, not as a 3D render. NOT grey, NOT clay, NOT marble, NOT plastic, NOT glossy, NOT a shop-window dummy, no dark airbrushed shadows on the body. Athletic muscular build, bald, smooth completely faceless head, smooth featureless pelvis under the clothing.
+
+COLOUR: the parts named with #F26445 above are filled flat coral #F26445 with the same fine muscle lines visible on top, like the coral muscles in the highlight reference. Everything else on the body stays white. Muscles hidden by the shorts are shown as a flat coral anatomical overlay on the opaque shorts, never as bare skin.
+
+CORRECTNESS: realistic exercise technique and correct equipment, joints and hands: two arms, two legs, five fingers per hand, both hands really gripping the handle or bar, cables and bars connected and straight.
+
+FRAMING: square image. The whole figure and all the equipment are fully inside the frame with a small empty margin on every side (only a "from the waist up" pose may run off the BOTTOM edge). Fill about 85-90% of the image. The exercise or action must be readable in one second.
+
+BACKGROUND: one flat solid opaque colour #F0F1EB, edge to edge. No room, no wall, no floor line, no gradient, no texture, no panel, no frame. Only a small soft contact shadow under the feet or equipment.
+
+DO NOT DRAW: any text, letters, numbers, title, stars, badge, logo, watermark, arrows, marker bars, phone UI, brand names or readable labels on props. The text is added later by a script. One image, one scene, not a contact sheet.
