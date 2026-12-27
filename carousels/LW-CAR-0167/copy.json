@@ -1,0 +1,388 @@
+{
+  "carousel_id": "LW-CAR-0167",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "glutes tier list one cable",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch L). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Glutes tier list with one cable 🍑 Kickbacks: back or diagonal? 👇 #glutes #gluteworkout #cableworkout #tierlist",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "glutes tier list",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "one cable",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(that’s all you need)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "rear three-quarter view, full body, standing at a low cable with an ankle strap, one leg kicked back; glutes filled #F26445 as an overlay on the shorts"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "skip these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #10",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable side bend",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "wrong muscle. walk away slowly.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing next to a low cable, bending sideways with one handle, front view"
+    },
+    {
+      "n": 4,
+      "role": "item #9",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable front kick",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "hip flexors, not glutes. turn around.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "ankle strap on, lifting one straight leg forward at a low cable, side view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "you can do better",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #8",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable squat",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the cable pulls you forward. mostly quads.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "squat facing a low cable, holding a handle at the chest, side view"
+    },
+    {
+      "n": 7,
+      "role": "item #7",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable step-up",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "nice idea, messy setup.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "one foot on a box in front of a low cable, holding a handle, side view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 6 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "one cable,",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "one log.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda logs every rep, so both legs get the same.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "solid picks",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #6",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable reverse lunge",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "step back, stay tall, push through the heel.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "facing a low cable, stepping back into a lunge with a handle in one hand, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #5",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable side raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "for the side of your glutes. slow wins.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "ankle strap on, standing sideways to a low cable, lifting one leg out to the side, front view"
+    },
+    {
+      "n": 12,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "worth your time",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable pull-through",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "rope between your legs, hips to the front.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "facing away from a low cable, hinged forward, pulling a rope between the legs, side view"
+    },
+    {
+      "n": 14,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bent-over kickback",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "lean on the machine, kick back, no swinging.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "leaning forward onto the cable tower, ankle strap on, one leg extended back, side view"
+    },
+    {
+      "n": 15,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "build your glutes on these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "diagonal kickback",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "kick back and slightly out. there it is.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "ankle strap on, one leg kicked back and slightly out to the side at a low cable, rear three-quarter view"
+    },
+    {
+      "n": 17,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable rdl",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "a deep stretch, and the cable never lets go.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "facing a low cable, hips pushed back, straight bar near the shins, flat back, side view"
+    },
+    {
+      "n": 18,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "glutes love small steps. add one rep every week.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda logs every set, so you know what to beat.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "add one rep every week."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

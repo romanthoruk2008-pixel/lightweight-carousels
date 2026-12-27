@@ -1,0 +1,250 @@
+{
+  "carousel_id": "LW-CAR-0174",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "you’re doing it wrong",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch L). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Exercises you’re doing wrong, with a 1-second fix 🔧 Which one is you? 👇 #gymtips #formcheck #gymtok #workouttips",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "you’re doing it",
+          "style": "cover line 1, heaviest weight, text_dark"
+        },
+        {
+          "string": "wrong",
+          "style": "cover line 2, heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "(the 1-second fix)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, side view, struggling with a badly rounded barbell row, a second figure watching with a hand on the chin; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "squat",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "heels coming up? push the whole foot into the floor.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom with correct form, heels flat, side view; quads filled #F26445"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bench press",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "elbows straight out? bring them in a little.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "flat barbell bench press with correct form, elbows at about 45 degrees, front three-quarter view; chest filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lat pulldown",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "pulling with your hands? drive the elbows down.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated at a lat pulldown machine, bar at the upper chest, elbows down, rear three-quarter view; lats filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "biceps curl",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "elbows swinging? pin them to your sides.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing barbell curl with the elbows at the sides, side view; biceps filled #F26445"
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "same mistake",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "every week?",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "not anymore.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "fix it, log it in harda, then add weight.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "rdl",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "turning it into a squat? push the hips back.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell at mid-shin, hips pushed far back, soft knees, flat back, side view; hamstrings filled #F26445"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lateral raise",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "shrugging? go lighter, lead with the elbows.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing dumbbell lateral raise at shoulder height, front view; side delts filled #F26445"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "plank",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "hips sinking? squeeze your glutes.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "forearm plank with a straight body, side view; abs filled #F26445"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "fix your",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable row",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "rocking back and forth? sit still, pull to your stomach.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated cable row with an upright torso, side view; mid back filled #F26445"
+    },
+    {
+      "n": 11,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "good form first. then beat last week.",
+          "style": "large, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda logs every set, so you know what to beat.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "beat last week."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

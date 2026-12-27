@@ -1,0 +1,428 @@
+{
+  "carousel_id": "LW-CAR-0172",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "gym equipment tier list",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch L). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Gym equipment tier list. You can only keep one, what is it? 👇 #gymequipment #gymtok #tierlist #homegym",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "gym equipment",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(if you could keep one)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "full body, front view, standing with crossed arms between a dumbbell rack on one side and a cable tower on the other; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "nobody would notice",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #12",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "the ab roller chair",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "it’s been a coat rack for years.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sitting confused on an old-fashioned ab chair machine, side view"
+    },
+    {
+      "n": 4,
+      "role": "item #11",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "balance ball",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "mostly for sitting and bouncing.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "sitting on a large plain grey exercise ball, front view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "nice to have",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #10",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "battle ropes",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "great for videos.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "half squat, making waves with two heavy ropes, front view"
+    },
+    {
+      "n": 7,
+      "role": "item #9",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "resistance bands",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "perfect for hotels.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing on a band, curling it, front view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 8 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "pick only one.",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "now track it.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda logs every machine and every dumbbell.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "useful",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #8",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "kettlebells",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "fun, and there’s only one heavy enough.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "kettlebell swing at chest height, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #7",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "smith machine",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "hated online, always busy.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "squatting in a smith machine, side view"
+    },
+    {
+      "n": 12,
+      "role": "item #6",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "leg press",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "no bad days on this one.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "45-degree leg press, knees bent, side view"
+    },
+    {
+      "n": 13,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "hard to live without",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "pull-up bar",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "one metal bar, one big back.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "pull-up with the chin over the bar, rear view"
+    },
+    {
+      "n": 15,
+      "role": "item #4",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "barbell and rack",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the reason gyms exist.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat in a rack, side view"
+    },
+    {
+      "n": 16,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "adjustable bench",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you only notice it when they’re all taken.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "incline dumbbell press on an adjustable bench, side view"
+    },
+    {
+      "n": 17,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "touch it and we fight",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cable machine",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "every muscle, one machine, endless line.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing at a cable tower, pulling a handle, front three-quarter view"
+    },
+    {
+      "n": 19,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dumbbells",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "if you keep one thing, keep these.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing in front of a dumbbell rack, holding two dumbbells at the sides, front view"
+    },
+    {
+      "n": 20,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "any equipment works. if you track it.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda logs every set and shows your muscle balance.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "if you track it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

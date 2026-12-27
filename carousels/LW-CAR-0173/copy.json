@@ -1,0 +1,231 @@
+{
+  "carousel_id": "LW-CAR-0173",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "only 5 exercises for life",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch L). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Only 5 exercises for the rest of your life 🤔 Write your 5 👇 #gymtips #gymtok #workoutroutine #strength",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "only 5 exercises",
+          "style": "cover line 1, heaviest weight, text_dark"
+        },
+        {
+          "string": "for life",
+          "style": "cover line 2, heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "(what would you pick?)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, front view, standing with crossed arms, a barbell, two dumbbells and a pull-up bar behind; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "so close:",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "biceps curls",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "you’ll get some from pull-ups. it hurts, we know.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing dumbbell curl, front view; biceps filled #F26445"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "so close:",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lateral raises",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "great muscle, but only five spots.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing dumbbell lateral raise, front view; side delts filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "overhead press",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "shoulders, triceps, and you stay standing.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing barbell overhead press, bar locked out, front view; shoulders filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "romanian deadlift",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "the whole back of your legs in one move.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell at mid-shin, hips pushed back, flat back, side view; hamstrings and glutes filled #F26445 (glutes as an overlay on the shorts)"
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 3 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "what’s your",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "#1?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "whatever you pick, harda logs it.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "item step",
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "incline press",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "chest and shoulders from one bench.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a low incline bench, pressing two dumbbells, front three-quarter view; upper chest filled #F26445"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "pull-ups",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "back, biceps and grip. all you need is a bar.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "pull-up with the chin over the bar, rear view; lats filled #F26445"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "squats",
+          "style": "heaviest weight, text_dark, accent marker strip"
+        },
+        {
+          "string": "any kind you like. legs carry everything else.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom, front three-quarter view; quads filled #F26445"
+    },
+    {
+      "n": 10,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "5 exercises, one log. that’s a plan.",
+          "style": "large, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda tracks every set and shows your muscle balance.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "one log."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

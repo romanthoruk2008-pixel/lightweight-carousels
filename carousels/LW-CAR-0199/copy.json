@@ -1,0 +1,389 @@
+{
+  "carousel_id": "LW-CAR-0199",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "muscles you skip every winter",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch H). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Muscles you skip every winter, ranked ❄️ Which one is yours? 👇 #winterarc #legday #gymhumor #tierlist",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "muscles you skip",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "every winter",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(least to most skipped)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "full body, rear view, walking away through ankle-deep snow with a gym bag in one hand; calves, forearms, rear delts and lower back filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "never skipped",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #10",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "chest",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "it could snow indoors and you’d still bench.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "flat barbell bench press, side view; chest filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item #9",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "biceps",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "hidden under a hoodie, trained anyway.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing, curling two dumbbells, front view; biceps filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "sometimes",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #8",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "back",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "can’t see it, can’t miss it.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated cable row, rear three-quarter view; back filled #F26445"
+    },
+    {
+      "n": 7,
+      "role": "item #7",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "abs",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "“nobody sees them in winter.” right.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "hanging leg raise on a pull-up bar, side view; abs filled #F26445"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 6 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "be honest,",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "which one is yours?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda’s muscle map already knows.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "“next week”",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #6",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "legs",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "long pants season. how convenient.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "45-degree leg press, knees bent, side view; quads filled #F26445"
+    },
+    {
+      "n": 11,
+      "role": "item #5",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "rear delts",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the back half of your shoulders says hi.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated backwards in a reverse pec deck machine, arms opened wide, rear view; rear delts filled #F26445"
+    },
+    {
+      "n": 12,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "almost always",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "lower back",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you’ll think of it while shoveling snow.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "on a 45-degree back extension bench, side view; lower back filled #F26445"
+    },
+    {
+      "n": 14,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "forearms",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "your grip quits first. now you know why.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated on a bench, forearms on the thighs, wrist curl with a barbell, front view; forearms filled #F26445"
+    },
+    {
+      "n": 15,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "nobody remembers these",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "calves",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "boots hide everything.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing calf raise machine, up on the toes, rear three-quarter view; calves filled #F26445"
+    },
+    {
+      "n": 17,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "shins",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "tell the truth. you forgot they exist.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "leaning back against a plain wall segment, heels down, toes lifted, side view; shins filled #F26445"
+    },
+    {
+      "n": 18,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "harda shows what you skipped. all winter.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "log your workouts and check your muscle balance.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "what you skipped."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

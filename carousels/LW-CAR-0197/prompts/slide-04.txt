@@ -1,0 +1,24 @@
+ATTACH THESE REFERENCE IMAGES (required, never generate without them): assets/s3-refs/male-highlight.png ; assets/s3-refs/male-exercise.png
+They define the drawing style only. Do not copy their pose or equipment.
+
+Draw ONE illustration for a fitness carousel, figure only.
+
+SCENE: standing, EZ bar held halfway up, side view.
+
+FIGURE: male athletic mannequin, ALWAYS SHIRTLESS so every muscle is visible, never a hoodie, t-shirt or jacket on the body, opaque loose charcoal #4A4A4C gym shorts that fully cover the hips, bare feet or plain white training shoes.
+
+HAT (required, never leave it out): a classic Santa hat: coral-red #F26445 cloth, thick fluffy white brim, white pom-pom falling to one side. It sits naturally on the bald head in every pose, also when lying down, and is drawn in the same fine linework. The face below it stays smooth and faceless.
+
+WINTER DETAIL: a thin clean layer of fresh white snow lies on the top edges of the equipment (on the plates, bench or machine frame). No falling snow, no other decorations, no beard, no scarf, no gifts.
+
+STYLE (match the attached references exactly, they are owner-approved): a WHITE anatomical mannequin, almost paper-white skin (#F7F7F5 to #FFFFFF in the light), drawn like a fine pencil/engraving anatomy plate: thin crisp grey contour lines and delicate hatching along the muscle fibres, every muscle group clearly separated (delts, chest, abs, serratus, arms, quads, calves), only light soft-grey shading. The bright white body stands out strongly against black. It must read as a WHITE ILLUSTRATION WITH LINEWORK, not as a 3D render. NOT grey, NOT clay, NOT marble, NOT plastic, NOT glossy, NOT a shop-window dummy, no dark airbrushed shadows on the body. Athletic muscular build, bald, smooth completely faceless head, smooth featureless pelvis under the clothing.
+
+COLOUR: fill the biceps flat coral #F26445 with the same fine muscle lines visible on top, like the coral muscles in the highlight reference. Everything else on the body stays white. No other colour except the hat.
+
+CORRECTNESS: realistic exercise technique and correct equipment, joints and hands: two arms, two legs, five fingers per hand, both hands really gripping the handle or bar, cables and bars connected and straight.
+
+FRAMING: square image. The whole figure and all the equipment are fully inside the frame with a small empty margin on every side (only a "from the waist up" pose may run off the BOTTOM edge). Fill about 85-90% of the image. The exercise or action must be readable in one second.
+
+BACKGROUND: transparent (real alpha channel) if the image tool supports it. If not: one flat solid colour #0D0E12, edge to edge, exactly like the references. No falling snow, no floor, no shadow, no glow, no gradient, no room, no frame: the script adds the snowy night behind the figure. If the scene names snow on the ground, draw only a small clean white patch of it around the feet.
+
+DO NOT DRAW: any text, letters, numbers, title, stars, badge, logo, watermark, arrows, marker bars, phone UI, brand names or readable labels on props. The text is added later by a script. One image, one scene, not a contact sheet.

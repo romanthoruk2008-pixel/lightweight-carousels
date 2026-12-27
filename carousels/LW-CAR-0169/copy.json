@@ -1,0 +1,408 @@
+{
+  "carousel_id": "LW-CAR-0169",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "exercises that look easy",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "standard",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch L). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Exercises that look easy until you try them 😅 Tag someone who needs #1 👇 #gymtok #gymchallenge #tierlist #gymhumor",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "exercises that",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "look easy",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(until you try them)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "full body, side view, shaking in a wall sit against a plain light wall segment, arms crossed; quads filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "okay, these are easy",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #11",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "seated calf raise",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you could read a book here.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated calf raise machine, relaxed, side view"
+    },
+    {
+      "n": 4,
+      "role": "item #10",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "glute bridge",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "comfortable, honestly.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on a mat, knees bent, hips up, side view"
+    },
+    {
+      "n": 5,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "a little spicy",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "role": "item #9",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bird dog",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "why am i wobbling?",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "on hands and knees, opposite arm and leg stretched out, side view"
+    },
+    {
+      "n": 7,
+      "role": "item #8",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "face pull",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "light weight, rude surprise.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "standing at a high cable, rope pulled to the face with elbows high, front three-quarter view"
+    },
+    {
+      "n": 8,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 7 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "did you try one",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "just now?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "write your time down. harda keeps it.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 9,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "wait, what?",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "role": "item #7",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "farmer’s carry",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "it’s just walking. with screaming hands.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "walking with a heavy dumbbell in each hand, side view"
+    },
+    {
+      "n": 11,
+      "role": "item #6",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "plank",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "twenty seconds in, time stops.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "forearm plank on a mat, side view"
+    },
+    {
+      "n": 12,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "humbling",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "dead hang",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "just hang there. just try.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "hanging from a pull-up bar with straight arms, front view"
+    },
+    {
+      "n": 14,
+      "role": "item #4",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "hollow hold",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "lying down has never been this hard.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "lying on the back, arms and legs lifted off the floor, side view"
+    },
+    {
+      "n": 15,
+      "role": "item #3",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "wall sit",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "a chair without the chair.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "back against a plain light wall segment, knees at 90 degrees, side view"
+    },
+    {
+      "n": 16,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "pure evil",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "copenhagen plank",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "your inner thighs will write you a letter.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "side plank with the top foot on a bench, body straight, front view"
+    },
+    {
+      "n": 18,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "bulgarian split squat",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "one dumbbell, one leg, one regret.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "back foot on a bench, deep single-leg squat with dumbbells, side view"
+    },
+    {
+      "n": 19,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "looks easy? log it. do it again next week.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "harda keeps every set, even the humbling ones.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "log it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

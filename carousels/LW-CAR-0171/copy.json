@@ -1,0 +1,508 @@
+{
+  "carousel_id": "LW-CAR-0171",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "cheat meals tier list",
+  "design_style": "S2",
+  "language": "en",
+  "background": "CLEAN",
+  "size_class": "long",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#F0F1EB",
+    "text_dark": "#16181A",
+    "text_body_grey": "#5E5E5E",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#D6D6D2"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, S2 look (owner request 2026-12-26, batch L). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (owner-approved S2 look), set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Cheat meals tier list 🍕 What’s your #1? 👇 #cheatmeal #gymfood #tierlist #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "cheat meals",
+          "style": "cover line 1, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "tier list",
+          "style": "cover line 2, lowercase, heaviest weight, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "(no regrets)",
+          "style": "italic, regular, text_body_grey"
+        }
+      ],
+      "illustration": "front view from the waist up, holding a big burger in natural colours with both hands; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "tier divider F",
+      "text": [
+        {
+          "string": "F",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "not worth it",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "role": "item #16",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#16",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "rice cake with chocolate",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "that’s not a cheat. that’s a cry for help.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding one plain rice cake with a thin chocolate layer, front view, from the waist up"
+    },
+    {
+      "n": 4,
+      "role": "item #15",
+      "rating_stars": 1,
+      "text": [
+        {
+          "string": "#15",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "diet ice cream",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "tastes like cold air.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a small plain tub and a spoon, front view, from the waist up"
+    },
+    {
+      "n": 5,
+      "role": "item #14",
+      "rating_stars": 1.5,
+      "text": [
+        {
+          "string": "#14",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "gas station sandwich",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "brave. very brave.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plain wrapped triangle sandwich, front view, from the waist up"
+    },
+    {
+      "n": 6,
+      "role": "tier divider C",
+      "text": [
+        {
+          "string": "C",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "it’s okay",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "role": "item #13",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#13",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "cereal at midnight",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "three bowls. nobody saw.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "eating from a bowl of cereal in one hand, front view, from the waist up"
+    },
+    {
+      "n": 8,
+      "role": "item #12",
+      "rating_stars": 2,
+      "text": [
+        {
+          "string": "#12",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "popcorn",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "half of it is on the floor.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plain popcorn bucket, front view, from the waist up"
+    },
+    {
+      "n": 9,
+      "role": "item #11",
+      "rating_stars": 2.5,
+      "text": [
+        {
+          "string": "#11",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "hot dog",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "gone in four bites.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a hot dog, front view, from the waist up"
+    },
+    {
+      "n": 10,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the top 10 are next",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "eat first.",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "lift tomorrow.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda will be there. it doesn’t judge.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 11,
+      "role": "tier divider B",
+      "text": [
+        {
+          "string": "B",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "good choice",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "role": "item #10",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#10",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "fried chicken",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "technically protein.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a fried chicken drumstick, front view, from the waist up"
+    },
+    {
+      "n": 13,
+      "role": "item #9",
+      "rating_stars": 3,
+      "text": [
+        {
+          "string": "#9",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "donuts",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "one is a snack. six is a lifestyle.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding an open plain box with donuts, front view, from the waist up"
+    },
+    {
+      "n": 14,
+      "role": "item #8",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#8",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "pancakes",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "breakfast that needs a nap.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with a stack of pancakes, front view, from the waist up"
+    },
+    {
+      "n": 15,
+      "role": "item #7",
+      "rating_stars": 3.5,
+      "text": [
+        {
+          "string": "#7",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "nachos",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the best one is always at the bottom.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate of nachos with cheese, front view, from the waist up"
+    },
+    {
+      "n": 16,
+      "role": "tier divider A",
+      "text": [
+        {
+          "string": "A",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "great choice",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "role": "item #6",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#6",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "pasta",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "call it carb loading.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "twisting spaghetti on a fork over a plate, front view, from the waist up"
+    },
+    {
+      "n": 18,
+      "role": "item #5",
+      "rating_stars": 4,
+      "text": [
+        {
+          "string": "#5",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "ice cream, the real one",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "straight from the tub. as intended.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plain tub with scoops of ice cream and a spoon, front view, from the waist up"
+    },
+    {
+      "n": 19,
+      "role": "item #4",
+      "rating_stars": 4.5,
+      "text": [
+        {
+          "string": "#4",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "tacos",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "you ordered three. you wanted eight.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a taco in each hand, front view, from the waist up"
+    },
+    {
+      "n": 20,
+      "role": "tier divider S",
+      "text": [
+        {
+          "string": "S",
+          "style": "white bold letter on a rounded colour tile"
+        },
+        {
+          "string": "tier",
+          "style": "lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "worth every bite",
+          "style": "italic, regular, text_body_grey"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "role": "item #3",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#3",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "sushi",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "expensive, clean, and you’re still hungry.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate of sushi and chopsticks, front view, from the waist up"
+    },
+    {
+      "n": 22,
+      "role": "item #2",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#2",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "burger and fries",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the classic. nobody has ever been sad here.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "holding a tray with a burger and fries, front view, from the waist up"
+    },
+    {
+      "n": 23,
+      "role": "item #1",
+      "rating_stars": 5,
+      "text": [
+        {
+          "string": "#1",
+          "style": "heaviest weight, text_dark"
+        },
+        {
+          "string": "pizza",
+          "style": "heaviest weight, lowercase, text_dark, accent marker strip behind the lower part"
+        },
+        {
+          "string": "the king. we don’t take questions.",
+          "style": "regular, text_dark, up to two lines"
+        }
+      ],
+      "illustration": "seated at a small table with a whole pizza, lifting one slice, front view"
+    },
+    {
+      "n": 24,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "one meal won’t ruin it. one skipped month will.",
+          "style": "large, lowercase, heaviest weight, text_dark"
+        },
+        {
+          "string": "log your workouts in harda and keep going.",
+          "style": "regular, text_dark"
+        }
+      ],
+      "marks": [
+        "one skipped month will."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}
