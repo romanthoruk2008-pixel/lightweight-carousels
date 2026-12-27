@@ -83,10 +83,10 @@
     {
       "slide": 8,
       "file": "outputs/slide-08.png",
-      "attempts": 1,
+      "attempts": 2,
       "source": "image_gen",
       "prompt_file": "prompts/slide-08.txt",
-      "raw_result_file": "/tmp/LW-CAR-0155-08-raw.png",
+      "raw_result_file": "/workspace/scratch/db76c16d099f/winter2-0155-08-attempt1.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
       "user_review": "pending"
