@@ -163,6 +163,23 @@
       "prompt_sent_in_full": true
     },
     {
+      "slide": 12,
+      "file": "outputs/slide-12.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-12.txt",
+      "raw_result_file": "carousels/LW-CAR-0219/recovery/raw/slide-12-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "recovery_origin": "recreated_lost_runtime_output",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "prompt_sent_in_full": true
+    },
+    {
       "slide": 13,
       "file": "outputs/slide-13.png",
       "attempts": 1,
@@ -191,7 +208,6 @@
     }
   ],
   "missing_slides": [
-    12,
     14,
     15,
     16,
