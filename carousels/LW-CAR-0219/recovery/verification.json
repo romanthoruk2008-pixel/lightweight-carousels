@@ -1,0 +1,249 @@
+{
+  "checked_at_utc": "2026-12-27T20:24:18.374311+00:00",
+  "verification": "structural_only",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "totals": {
+    "complete_manifests": 14,
+    "slides": 160,
+    "figure_slots": 135,
+    "required_mini_maps": 28,
+    "present_required_mini_maps": 28
+  },
+  "preserved": {
+    "first_13_manifest_and_zip_blobs_match_original_checkpoint": true,
+    "changes_only_in_LW_CAR_0219": true,
+    "scripted_slides_unchanged": [
+      2,
+      5,
+      8,
+      9,
+      13,
+      17,
+      20
+    ],
+    "slide_14_exact_original_raw_blob": "bc8f1fa0f6ec40239d01a68ef6ee771e3b95193d",
+    "mini_maps_unchanged": true
+  },
+  "carousels": [
+    {
+      "id": "LW-CAR-0206",
+      "manifest_sha": "11f74a113775f02718ebb6d356743faee4e24d04",
+      "zip_sha": "a32ec7bf443b3120d2739101cbc4a4713c118532",
+      "zip": {
+        "slides": 9,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1657046
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0207",
+      "manifest_sha": "b70557928d9ef29c6acad3d9f13cd65165df164d",
+      "zip_sha": "41eab1d6b206a9184701f4cb1bbaccc9a1e63f10",
+      "zip": {
+        "slides": 9,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1580422
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0208",
+      "manifest_sha": "2d625badfe14133470f8526db93532237f0d194e",
+      "zip_sha": "59da8f1bbe9d86519595ed786755bb69e38c184b",
+      "zip": {
+        "slides": 9,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1525490
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0209",
+      "manifest_sha": "0e2f4e5d1106b6621c639502ad7e08a3ca59d283",
+      "zip_sha": "2096cf8bc1d269a0c550cd7a0d7538fa1e25a7f9",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1778497
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0210",
+      "manifest_sha": "03383877660092402eb022b4049f2d066168c748",
+      "zip_sha": "56df14f1ee1d9d994472d7060ef07ed715879388",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1710973
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0211",
+      "manifest_sha": "6aa36d0bfa9a974a1cbd60d332ef51aa4ba4b57c",
+      "zip_sha": "b9df6b991f2c6c6d64e3bb46c3bab26eb47d12d1",
+      "zip": {
+        "slides": 16,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1973785
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0212",
+      "manifest_sha": "43ecfa93a5031975dbd0eaab69ee89bf86b472ea",
+      "zip_sha": "1f422314e8bd826c018d8bfd18560580a8e4554c",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1451203
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0213",
+      "manifest_sha": "1c3de4871fcdedd63bd3844519dcedfa8e17251e",
+      "zip_sha": "2b72b57009763c61f18d892fbdafae0a50435219",
+      "zip": {
+        "slides": 8,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1676878
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0214",
+      "manifest_sha": "8275399799f8b48ca0cbb9842ea090cbdf3feae7",
+      "zip_sha": "f826e8a02d4a03a0ef5560f1bde52b2032f99258",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1816930
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0215",
+      "manifest_sha": "0cb81e277bf2c6234139897d4e75aee05f7a288f",
+      "zip_sha": "d98d2fe80f2ec220a04338168c26c128c0e40fc7",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1846558
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0216",
+      "manifest_sha": "d0aa3fcec5a487ddf3c66c368886bd43e47e3f25",
+      "zip_sha": "8d332253e2f3a299b8b869c61da09f0901c220c5",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1773095
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0217",
+      "manifest_sha": "6f0d71c204065b59b30118ca73eae299293b32c5",
+      "zip_sha": "4d5a561245a2048bf880cf49fcb7820d91109a91",
+      "zip": {
+        "slides": 9,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1723154
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0218",
+      "manifest_sha": "a8ff8611b2db6cb7b08459fd1c68925b852d09b7",
+      "zip_sha": "968f025ece01abe1515d07184a436cc54ac3d117",
+      "zip": {
+        "slides": 20,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 3231742
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0219",
+      "manifest_sha": "9ec980959dbb767f95e698ed3a8e678332b411e4",
+      "zip_sha": "b6acfe4e40bca6d703660b68a6f4b768c03f8f18",
+      "zip": {
+        "slides": 20,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 3146642
+      },
+      "missing_slides": [],
+      "zip_entry_crcs": {
+        "slide-01.jpg": "c0275a6c",
+        "slide-02.jpg": "b41fd221",
+        "slide-03.jpg": "e96ce533",
+        "slide-04.jpg": "91783344",
+        "slide-05.jpg": "d940dae5",
+        "slide-06.jpg": "71c7299c",
+        "slide-07.jpg": "c876f870",
+        "slide-08.jpg": "7350690e",
+        "slide-09.jpg": "58627bd7",
+        "slide-10.jpg": "df1f9e4e",
+        "slide-11.jpg": "c43c7caf",
+        "slide-12.jpg": "42c681ae",
+        "slide-13.jpg": "1168bb4b",
+        "slide-14.jpg": "fa61adc1",
+        "slide-15.jpg": "294f6825",
+        "slide-16.jpg": "96c288d0",
+        "slide-17.jpg": "9cb5f731",
+        "slide-18.jpg": "13ee9e2b",
+        "slide-19.jpg": "091f388f",
+        "slide-20.jpg": "b20030fd",
+        "caption.txt": "c272d571"
+      }
+    }
+  ]
+}

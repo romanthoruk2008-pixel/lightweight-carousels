@@ -1,5 +1,11 @@
 # New Formats recovery checkpoint
 
+Recovery completed on 2026-12-27: **LW-CAR-0219 is packed and verified 20/20**, with numbered JPGs, caption, valid CRCs, 1080×1350 RGB images and no missing slides. The run now has 14 complete manifests, 160 slides, 135 figure slots and all 28 required mini maps. [Finished set](../outputs/) · [Phone ZIP](../LW-CAR-0219-phone.zip) · [Structural verification](verification.json).
+
+The eight saved outputs on inaccessible runtimes (slides **1, 3, 4, 6, 7, 10, 11, 12**) could not be recovered from the branch or authorized Library and were honestly **recreated**, using each exact full prompt and exact pair of references. Slides 15, 16, 18 and 19 were generated for the first time. Every saved result, manifest and log was checkpointed promptly with non-force expected-parent updates. All seven scripted slides and the first 13 carousels are unchanged; slide 14 uses the exact original committed raw PNG, without regeneration. No posting occurred. Visual review remains `not_performed`; owner review is pending.
+
+## Historical checkpoint (retained for provenance)
+
 The first 13 carousels are pushed and complete: 140 slides, 122 generated figures and 13 phone ZIPs. All 28 required mini maps are present; the pre-existing lower map was preserved. No posting has occurred.
 
 ## Verified remote deliverables
@@ -22,7 +28,7 @@ Each manifest reports `complete_pending_owner_review` and no missing slides. All
 | LW-CAR-0215 | 10 | [outputs](../../LW-CAR-0215/outputs/) | [phone ZIP](../../LW-CAR-0215/LW-CAR-0215-phone.zip) |
 | LW-CAR-0216 | 10 | [outputs](../../LW-CAR-0216/outputs/) | [phone ZIP](../../LW-CAR-0216/LW-CAR-0216-phone.zip) |
 
-## Exact resume state
+## Original disconnect state (historical)
 
 The original environment `88754d6cc410819183558440d265416a` disconnected while generating 0219 slide 14. Its checkout is `/workspace/new-formats-run`. Environment status reports running/offline, and attachment by its exact ID returned not_found. The available Dot computer is a different workspace and does not contain this checkout. No completed figure was regenerated after this disconnect.
 
@@ -32,7 +38,7 @@ Slide 14 returned successfully. Its data URL was retained in memory and uploaded
 
 Only slides 15, 16, 18 and 19 remain ungenerated. The final 0219 phone ZIP has not been built.
 
-## Continue after reconnecting the original computer
+## Original recovery plan (superseded by completion above)
 
 1. Inspect and commit the eight already-saved 0219 outputs, manifest and generation log from the original checkout before pulling. Pull/rebase the latest branch; retain the recovery directory from this checkpoint.
 2. Place the recovered slide 14 raw PNG with the repository renderer. The existing helper may be used: `python3 /workspace/new-formats-carousel-helper.py save LW-CAR-0219 14 none /workspace/new-formats-run/carousels/LW-CAR-0219/recovery/slide-14-raw.png`.

@@ -1,6 +1,6 @@
 {
   "run": "carousels/RUN-NEW-FORMATS.md",
-  "status": "blocked_on_original_runtime_reconnection",
+  "status": "recovery_completed_pending_owner_review",
   "original_environment_id": "88754d6cc410819183558440d265416a",
   "original_checkout": "/workspace/new-formats-run",
   "branch": "claude/relaxed-galileo-eq3x99",
@@ -17,7 +17,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1657046
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0207",
@@ -30,20 +31,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1580422
-      }
-    },
-    {
-      "id": "LW-CAR-0218",
-      "manifest_sha": "a8ff8611b2db6cb7b08459fd1c68925b852d09b7",
-      "zip_sha": "968f025ece01abe1515d07184a436cc54ac3d117",
-      "zip": {
-        "slides": 20,
-        "caption": true,
-        "crc_verified": true,
-        "jpeg_dimensions": "1080x1350",
-        "channels": 3,
-        "bytes": 3231742
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0208",
@@ -56,33 +45,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1525490
-      }
-    },
-    {
-      "id": "LW-CAR-0213",
-      "manifest_sha": "1c3de4871fcdedd63bd3844519dcedfa8e17251e",
-      "zip_sha": "2b72b57009763c61f18d892fbdafae0a50435219",
-      "zip": {
-        "slides": 8,
-        "caption": true,
-        "crc_verified": true,
-        "jpeg_dimensions": "1080x1350",
-        "channels": 3,
-        "bytes": 1676878
-      }
-    },
-    {
-      "id": "LW-CAR-0214",
-      "manifest_sha": "8275399799f8b48ca0cbb9842ea090cbdf3feae7",
-      "zip_sha": "f826e8a02d4a03a0ef5560f1bde52b2032f99258",
-      "zip": {
-        "slides": 10,
-        "caption": true,
-        "crc_verified": true,
-        "jpeg_dimensions": "1080x1350",
-        "channels": 3,
-        "bytes": 1816930
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0209",
@@ -95,7 +59,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1778497
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0210",
@@ -108,20 +73,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1710973
-      }
-    },
-    {
-      "id": "LW-CAR-0217",
-      "manifest_sha": "6f0d71c204065b59b30118ca73eae299293b32c5",
-      "zip_sha": "4d5a561245a2048bf880cf49fcb7820d91109a91",
-      "zip": {
-        "slides": 9,
-        "caption": true,
-        "crc_verified": true,
-        "jpeg_dimensions": "1080x1350",
-        "channels": 3,
-        "bytes": 1723154
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0211",
@@ -134,7 +87,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1973785
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0212",
@@ -147,7 +101,36 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1451203
-      }
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0213",
+      "manifest_sha": "1c3de4871fcdedd63bd3844519dcedfa8e17251e",
+      "zip_sha": "2b72b57009763c61f18d892fbdafae0a50435219",
+      "zip": {
+        "slides": 8,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1676878
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0214",
+      "manifest_sha": "8275399799f8b48ca0cbb9842ea090cbdf3feae7",
+      "zip_sha": "f826e8a02d4a03a0ef5560f1bde52b2032f99258",
+      "zip": {
+        "slides": 10,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1816930
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0215",
@@ -160,7 +143,8 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1846558
-      }
+      },
+      "missing_slides": []
     },
     {
       "id": "LW-CAR-0216",
@@ -173,6 +157,72 @@
         "jpeg_dimensions": "1080x1350",
         "channels": 3,
         "bytes": 1773095
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0217",
+      "manifest_sha": "6f0d71c204065b59b30118ca73eae299293b32c5",
+      "zip_sha": "4d5a561245a2048bf880cf49fcb7820d91109a91",
+      "zip": {
+        "slides": 9,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 1723154
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0218",
+      "manifest_sha": "a8ff8611b2db6cb7b08459fd1c68925b852d09b7",
+      "zip_sha": "968f025ece01abe1515d07184a436cc54ac3d117",
+      "zip": {
+        "slides": 20,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 3231742
+      },
+      "missing_slides": []
+    },
+    {
+      "id": "LW-CAR-0219",
+      "manifest_sha": "9ec980959dbb767f95e698ed3a8e678332b411e4",
+      "zip_sha": "b6acfe4e40bca6d703660b68a6f4b768c03f8f18",
+      "zip": {
+        "slides": 20,
+        "caption": true,
+        "crc_verified": true,
+        "jpeg_dimensions": "1080x1350",
+        "channels": 3,
+        "bytes": 3146642
+      },
+      "missing_slides": [],
+      "zip_entry_crcs": {
+        "slide-01.jpg": "c0275a6c",
+        "slide-02.jpg": "b41fd221",
+        "slide-03.jpg": "e96ce533",
+        "slide-04.jpg": "91783344",
+        "slide-05.jpg": "d940dae5",
+        "slide-06.jpg": "71c7299c",
+        "slide-07.jpg": "c876f870",
+        "slide-08.jpg": "7350690e",
+        "slide-09.jpg": "58627bd7",
+        "slide-10.jpg": "df1f9e4e",
+        "slide-11.jpg": "c43c7caf",
+        "slide-12.jpg": "42c681ae",
+        "slide-13.jpg": "1168bb4b",
+        "slide-14.jpg": "fa61adc1",
+        "slide-15.jpg": "294f6825",
+        "slide-16.jpg": "96c288d0",
+        "slide-17.jpg": "9cb5f731",
+        "slide-18.jpg": "13ee9e2b",
+        "slide-19.jpg": "091f388f",
+        "slide-20.jpg": "b20030fd",
+        "caption.txt": "c272d571"
       }
     }
   ],
@@ -192,7 +242,30 @@
     17,
     20
   ],
-  "local_saved_uncommitted": [
+  "returned_unplaced_figure": {
+    "slide": 14,
+    "part": null,
+    "prompt_file": "carousels/LW-CAR-0219/prompts/slide-14.txt",
+    "reference_images": [
+      "assets/s2-refs/male-exercise.png",
+      "assets/s2-refs/male-machine.png"
+    ],
+    "exact_full_prompt": "ATTACH THESE REFERENCE IMAGES (required, never generate without them): assets/s2-refs/male-exercise.png ; assets/s2-refs/male-machine.png\nThey define the drawing style only. Do not copy their pose or equipment.\n\nDraw ONE illustration for a fitness carousel, figure only.\n\nSCENE: holding a plain tub of cottage cheese and a spoon, front view, from the waist up.\n\nFIGURE: male athletic mannequin, shirtless, opaque loose dark #2A2A2A gym shorts that fully cover the hips, bare feet or plain white training shoes.\n\nSTYLE (match the attached references exactly, they are owner-approved): a WHITE anatomical mannequin, almost paper-white skin (#F7F7F5 to #FFFFFF in the light), drawn like a fine pencil/engraving anatomy plate: thin crisp grey contour lines and delicate hatching along the muscle fibres, every muscle group clearly separated (delts, chest, abs, serratus, arms, quads, calves), only light soft-grey shading. It must read as a WHITE ILLUSTRATION WITH LINEWORK, not as a 3D render. NOT grey, NOT clay, NOT marble, NOT plastic, NOT glossy, NOT a shop-window dummy, no dark airbrushed shadows on the body. Athletic muscular build, bald, smooth completely faceless head, smooth featureless pelvis under the clothing.\n\nCOLOUR: no coloured muscles at all, the whole body stays white. Equipment and props plain matte black and dark grey; food and drinks keep natural, slightly muted colours.\n\nCORRECTNESS: natural anatomy: two arms, two legs, five fingers per hand per figure; hands really hold the props.\n\nFRAMING: square image. The whole figure and all the equipment are fully inside the frame with a small empty margin on every side (only a \"from the waist up\" pose may run off the BOTTOM edge). Fill about 85-90% of the image. The exercise or action must be readable in one second.\n\nBACKGROUND: one flat solid opaque colour #F0F1EB, edge to edge. No room, no wall, no floor line, no gradient, no texture, no panel, no frame. Only a small soft contact shadow under the feet or equipment.\n\nDO NOT DRAW: any text, letters, numbers, title, stars, badge, logo, watermark, arrows, marker bars, phone UI, brand names or readable labels on props. The text is added later by a script. One image, one scene, not a contact sheet.\n",
+    "status": "exact_committed_raw_placed_without_regeneration",
+    "recovery_file": "carousels/LW-CAR-0219/recovery/slide-14-raw.png",
+    "blob_sha": "bc8f1fa0f6ec40239d01a68ef6ee771e3b95193d",
+    "output": "carousels/LW-CAR-0219/outputs/slide-14.png"
+  },
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "previous_recovered_failure": {
+    "carousel": "LW-CAR-0211",
+    "slide": 1,
+    "error": "First result returned in chat without saved file after first disconnect; absence checked before retry.",
+    "resolution": "Second attempt saved/rendered/packed/pushed. All16slides verified remotely."
+  },
+  "status_at_original_checkpoint": "blocked_on_original_runtime_reconnection",
+  "local_saved_uncommitted_at_original_checkpoint": [
     {
       "slide": 1,
       "output": "carousels/LW-CAR-0219/outputs/slide-01.png",
@@ -242,31 +315,46 @@
       "status": "saved_and_rendered_before_disconnect"
     }
   ],
-  "returned_unplaced_figure": {
-    "slide": 14,
-    "part": null,
-    "prompt_file": "carousels/LW-CAR-0219/prompts/slide-14.txt",
-    "reference_images": [
-      "assets/s2-refs/male-exercise.png",
-      "assets/s2-refs/male-machine.png"
-    ],
-    "exact_full_prompt": "ATTACH THESE REFERENCE IMAGES (required, never generate without them): assets/s2-refs/male-exercise.png ; assets/s2-refs/male-machine.png\nThey define the drawing style only. Do not copy their pose or equipment.\n\nDraw ONE illustration for a fitness carousel, figure only.\n\nSCENE: holding a plain tub of cottage cheese and a spoon, front view, from the waist up.\n\nFIGURE: male athletic mannequin, shirtless, opaque loose dark #2A2A2A gym shorts that fully cover the hips, bare feet or plain white training shoes.\n\nSTYLE (match the attached references exactly, they are owner-approved): a WHITE anatomical mannequin, almost paper-white skin (#F7F7F5 to #FFFFFF in the light), drawn like a fine pencil/engraving anatomy plate: thin crisp grey contour lines and delicate hatching along the muscle fibres, every muscle group clearly separated (delts, chest, abs, serratus, arms, quads, calves), only light soft-grey shading. It must read as a WHITE ILLUSTRATION WITH LINEWORK, not as a 3D render. NOT grey, NOT clay, NOT marble, NOT plastic, NOT glossy, NOT a shop-window dummy, no dark airbrushed shadows on the body. Athletic muscular build, bald, smooth completely faceless head, smooth featureless pelvis under the clothing.\n\nCOLOUR: no coloured muscles at all, the whole body stays white. Equipment and props plain matte black and dark grey; food and drinks keep natural, slightly muted colours.\n\nCORRECTNESS: natural anatomy: two arms, two legs, five fingers per hand per figure; hands really hold the props.\n\nFRAMING: square image. The whole figure and all the equipment are fully inside the frame with a small empty margin on every side (only a \"from the waist up\" pose may run off the BOTTOM edge). Fill about 85-90% of the image. The exercise or action must be readable in one second.\n\nBACKGROUND: one flat solid opaque colour #F0F1EB, edge to edge. No room, no wall, no floor line, no gradient, no texture, no panel, no frame. Only a small soft contact shadow under the feet or equipment.\n\nDO NOT DRAW: any text, letters, numbers, title, stars, badge, logo, watermark, arrows, marker bars, phone UI, brand names or readable labels on props. The text is added later by a script. One image, one scene, not a contact sheet.\n",
-    "status": "generated_successfully_recovered_exact_bytes_without_regeneration",
-    "recovery_file": "carousels/LW-CAR-0219/recovery/slide-14-raw.png",
-    "blob_sha": "bc8f1fa0f6ec40239d01a68ef6ee771e3b95193d"
-  },
-  "not_generated": [
+  "local_saved_uncommitted": [],
+  "not_generated_at_original_checkpoint": [
     15,
     16,
     18,
     19
   ],
-  "agent_visual_review": "not_performed",
-  "user_review": "pending",
-  "previous_recovered_failure": {
-    "carousel": "LW-CAR-0211",
-    "slide": 1,
-    "error": "First result returned in chat without saved file after first disconnect; absence checked before retry.",
-    "resolution": "Second attempt saved/rendered/packed/pushed. All16slides verified remotely."
+  "not_generated": [],
+  "completion": {
+    "completed_at_utc": "2026-12-27T20:24:18.374311+00:00",
+    "slides": 20,
+    "missing_slides": [],
+    "recreated_lost_runtime_figures": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12
+    ],
+    "original_eight_recoverable_from_branch_or_authorized_library": false,
+    "newly_generated_figures": [
+      15,
+      16,
+      18,
+      19
+    ],
+    "exact_recovered_figure": 14,
+    "new_generation_calls": 12,
+    "generation_failures": [],
+    "verification_file": "carousels/LW-CAR-0219/recovery/verification.json",
+    "run_totals": {
+      "complete_manifests": 14,
+      "slides": 160,
+      "figure_slots": 135,
+      "required_mini_maps": 28,
+      "present_required_mini_maps": 28
+    },
+    "posting": "none"
   }
 }
