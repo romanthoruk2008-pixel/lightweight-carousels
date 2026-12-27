@@ -1,0 +1,189 @@
+{
+  "source_commit": "4f4b59b6350415e59131dc841b1d128ffa3272f9",
+  "carousel_id": "LW-CAR-0216",
+  "run": "carousels/RUN-NEW-FORMATS.md",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "figures": [
+    {
+      "slide": 1,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-01.txt",
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-64cb2d6b-097d-413f-8b9d-47b1cbaedeaf.png",
+      "status": "saved"
+    },
+    {
+      "slide": 2,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-02-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-c0126cba-f59b-42d5-8216-10e655177821.png",
+      "status": "saved"
+    },
+    {
+      "slide": 2,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-02-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-6f3750b8-7b3d-4e6c-957e-2c7e8faaea80.png",
+      "status": "saved"
+    },
+    {
+      "slide": 3,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-03-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-87c0ba56-d4c3-4202-910f-11e15d4efbaf.png",
+      "status": "saved"
+    },
+    {
+      "slide": 3,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-03-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-5270a97f-91aa-4134-a8a1-0d16738dd150.png",
+      "status": "saved"
+    },
+    {
+      "slide": 4,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-04-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-e5af8821-000b-4e98-9f4f-e2d9502c9e13.png",
+      "status": "saved"
+    },
+    {
+      "slide": 4,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-04-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-b58926bd-8aad-4f31-a1f9-3b17490a8db6.png",
+      "status": "saved"
+    },
+    {
+      "slide": 5,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-05-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-1b46b68a-dd14-417c-a2e0-d1599d705fb7.png",
+      "status": "saved"
+    },
+    {
+      "slide": 5,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-05-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-ecb34bf4-8dfc-4e6f-82e4-025d3d13c96e.png",
+      "status": "saved"
+    },
+    {
+      "slide": 7,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-07-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-1151480b-d62b-49a7-ab92-e104f673e4f4.png",
+      "status": "saved"
+    },
+    {
+      "slide": 7,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-07-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-bb43b191-38de-4be0-9520-3a469c0bfcf1.png",
+      "status": "saved"
+    },
+    {
+      "slide": 8,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-08-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-6bce9090-ea2f-4a82-a458-e3b8dae69dbd.png",
+      "status": "saved"
+    },
+    {
+      "slide": 8,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-08-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-7e0a1682-9bd3-4977-836f-071b10cbaf8c.png",
+      "status": "saved"
+    },
+    {
+      "slide": 9,
+      "part": "a",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-09-a.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-bffcc202-7901-4ff4-a3fb-96dbe26bba8e.png",
+      "status": "saved"
+    },
+    {
+      "slide": 9,
+      "part": "b",
+      "prompt_file": "carousels/LW-CAR-0216/prompts/slide-09-b.txt",
+      "reference_images": [
+        "assets/s2-refs/male-highlight.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-38199901-7984-40d3-be72-126e6c824da6.png",
+      "status": "saved"
+    }
+  ]
+}
