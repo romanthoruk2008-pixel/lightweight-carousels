@@ -249,6 +249,23 @@
       "user_review": "pending"
     },
     {
+      "slide": 18,
+      "file": "outputs/slide-18.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-18.txt",
+      "raw_result_file": "carousels/LW-CAR-0219/recovery/raw/slide-18-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "recovery_origin": "new_generation",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "prompt_sent_in_full": true
+    },
+    {
       "slide": 20,
       "file": "outputs/slide-20.png",
       "attempts": 1,
@@ -259,7 +276,6 @@
     }
   ],
   "missing_slides": [
-    18,
     19
   ]
 }
