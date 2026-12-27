@@ -1,0 +1,346 @@
+{
+  "source_commit": "f7001e0275c3e84493d4682450e16643ed305d72",
+  "run": "carousels/RUN-NEW-FORMATS.md",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "maps": [
+    {
+      "name": "abs",
+      "prompt_file": "assets/mini/prompts/abs.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-dcc37729-ea3b-48e4-aaf3-bfcad8e2917c.png",
+      "output": "assets/mini/abs.png",
+      "status": "saved"
+    },
+    {
+      "name": "adductors",
+      "prompt_file": "assets/mini/prompts/adductors.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-c5b6046a-6eca-4703-833b-4c665fc9936c.png",
+      "output": "assets/mini/adductors.png",
+      "status": "saved"
+    },
+    {
+      "name": "arms",
+      "prompt_file": "assets/mini/prompts/arms.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-314e04e5-5a12-40ec-a68d-542a116a5329.png",
+      "output": "assets/mini/arms.png",
+      "status": "saved"
+    },
+    {
+      "name": "back",
+      "prompt_file": "assets/mini/prompts/back.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-ee43577a-8a43-4f2c-bd1f-5e73c5a43198.png",
+      "output": "assets/mini/back.png",
+      "status": "saved"
+    },
+    {
+      "name": "biceps",
+      "prompt_file": "assets/mini/prompts/biceps.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-e8525744-35b9-4f2f-bb61-e9503b778167.png",
+      "output": "assets/mini/biceps.png",
+      "status": "saved"
+    },
+    {
+      "name": "calves",
+      "prompt_file": "assets/mini/prompts/calves.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-5ffa145d-f66f-4dfe-baa3-dac7dd680bd3.png",
+      "output": "assets/mini/calves.png",
+      "status": "saved"
+    },
+    {
+      "name": "chest",
+      "prompt_file": "assets/mini/prompts/chest.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-63ee8a00-4e28-4f4a-a1cb-3845b110452a.png",
+      "output": "assets/mini/chest.png",
+      "status": "saved"
+    },
+    {
+      "name": "forearms",
+      "prompt_file": "assets/mini/prompts/forearms.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-2c8aa7fa-65be-43c1-83d4-2cb4865f967e.png",
+      "output": "assets/mini/forearms.png",
+      "status": "saved"
+    },
+    {
+      "name": "front-delts",
+      "prompt_file": "assets/mini/prompts/front-delts.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-1abd12a4-1466-439f-b3c8-f77028e86b26.png",
+      "output": "assets/mini/front-delts.png",
+      "status": "saved"
+    },
+    {
+      "name": "full",
+      "prompt_file": "assets/mini/prompts/full.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-f4fe5786-a3ed-405c-a83e-7702e11bb01e.png",
+      "output": "assets/mini/full.png",
+      "status": "saved"
+    },
+    {
+      "name": "glutes",
+      "prompt_file": "assets/mini/prompts/glutes.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-52aa32b2-9a22-4ab3-9c48-4dc90f5029c1.png",
+      "output": "assets/mini/glutes.png",
+      "status": "saved"
+    },
+    {
+      "name": "hamstrings",
+      "prompt_file": "assets/mini/prompts/hamstrings.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-d8344a0a-23e1-4ee2-a2ba-bfe62e5a74e1.png",
+      "output": "assets/mini/hamstrings.png",
+      "status": "saved"
+    },
+    {
+      "name": "lats",
+      "prompt_file": "assets/mini/prompts/lats.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-abdfaab1-f0a1-454e-a72e-c3664494c418.png",
+      "output": "assets/mini/lats.png",
+      "status": "saved"
+    },
+    {
+      "name": "limbs",
+      "prompt_file": "assets/mini/prompts/limbs.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-3b7746ee-5b1b-4eb7-b11f-b7af1f4361a8.png",
+      "output": "assets/mini/limbs.png",
+      "status": "saved"
+    },
+    {
+      "name": "pull-hams",
+      "prompt_file": "assets/mini/prompts/pull-hams.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-65f0ad96-7d86-417d-8c9f-be5c765ddccf.png",
+      "output": "assets/mini/pull-hams.png",
+      "status": "saved"
+    },
+    {
+      "name": "pull",
+      "prompt_file": "assets/mini/prompts/pull.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-061b80dd-e119-4a8b-9f88-99b112eeb59f.png",
+      "output": "assets/mini/pull.png",
+      "status": "saved"
+    },
+    {
+      "name": "push-quads",
+      "prompt_file": "assets/mini/prompts/push-quads.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-78a64634-3d03-4e10-bcf6-44496d2552e8.png",
+      "output": "assets/mini/push-quads.png",
+      "status": "saved"
+    },
+    {
+      "name": "push",
+      "prompt_file": "assets/mini/prompts/push.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-fefa4ad9-7cdd-4681-9257-6eaa83016e4e.png",
+      "output": "assets/mini/push.png",
+      "status": "saved"
+    },
+    {
+      "name": "quads",
+      "prompt_file": "assets/mini/prompts/quads.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-9fee3da9-a09c-4f7a-936d-5795f052b6df.png",
+      "output": "assets/mini/quads.png",
+      "status": "saved"
+    },
+    {
+      "name": "rear-delts",
+      "prompt_file": "assets/mini/prompts/rear-delts.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-af8a7fbd-939f-4ab5-a1cc-70a3b95f2b59.png",
+      "output": "assets/mini/rear-delts.png",
+      "status": "saved"
+    },
+    {
+      "name": "shoulders",
+      "prompt_file": "assets/mini/prompts/shoulders.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-f0dd2af0-86af-42d7-93cd-b9ab4cef6368.png",
+      "output": "assets/mini/shoulders.png",
+      "status": "saved"
+    },
+    {
+      "name": "side-delts",
+      "prompt_file": "assets/mini/prompts/side-delts.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-f8941e47-1cd6-402c-b0bd-327443706316.png",
+      "output": "assets/mini/side-delts.png",
+      "status": "saved"
+    },
+    {
+      "name": "torso",
+      "prompt_file": "assets/mini/prompts/torso.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-b36a021d-e5c1-4511-bc60-ad9735633fb4.png",
+      "output": "assets/mini/torso.png",
+      "status": "saved"
+    },
+    {
+      "name": "traps",
+      "prompt_file": "assets/mini/prompts/traps.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-9ae0eab8-8680-43d2-9570-9e024415c4a8.png",
+      "output": "assets/mini/traps.png",
+      "status": "saved"
+    },
+    {
+      "name": "triceps",
+      "prompt_file": "assets/mini/prompts/triceps.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-885f338b-7767-49e7-861a-8b611d082d75.png",
+      "output": "assets/mini/triceps.png",
+      "status": "saved"
+    },
+    {
+      "name": "upper-back",
+      "prompt_file": "assets/mini/prompts/upper-back.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-8445ade7-020f-449c-826e-e23326786422.png",
+      "output": "assets/mini/upper-back.png",
+      "status": "saved"
+    },
+    {
+      "name": "upper-chest",
+      "prompt_file": "assets/mini/prompts/upper-chest.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-0fd41d6c-8227-41c2-b1d1-a8dd00cb0931.png",
+      "output": "assets/mini/upper-chest.png",
+      "status": "saved"
+    },
+    {
+      "name": "upper",
+      "prompt_file": "assets/mini/prompts/upper.txt",
+      "reference_images": [
+        "assets/mini/lower.png",
+        "assets/s2-refs/male-highlight.png"
+      ],
+      "attempts": 1,
+      "raw_result_file": "/workspace/generated_images/exec-4f068f35-c601-4ad4-b227-d139a41dae4d.png",
+      "output": "assets/mini/upper.png",
+      "status": "saved"
+    }
+  ],
+  "missing_maps": [],
+  "status": "complete_pending_owner_review"
+}
