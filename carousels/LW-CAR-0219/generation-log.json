@@ -1,0 +1,82 @@
+{
+  "source_commit": "8ec80da421fd26a34fa4a455a27f87bc1abbebee",
+  "carousel_id": "LW-CAR-0219",
+  "run": "carousels/RUN-NEW-FORMATS.md",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "recovery": {
+    "reason": "Original runtime and second recovery runtime unavailable; eight saved outputs inaccessible. Authorized replacement only after branch and Library recovery checks.",
+    "library_checks": "No matching recovery figures in search; no images in complete recent Library listing for 2026-12-27.",
+    "lost_original_outputs": [
+      {
+        "slide": 1,
+        "output": "carousels/LW-CAR-0219/outputs/slide-01.png",
+        "raw_result_file": "/workspace/generated_images/exec-09c8d13d-6506-4ebf-8e86-0e3c08e7b5a8.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 3,
+        "output": "carousels/LW-CAR-0219/outputs/slide-03.png",
+        "raw_result_file": "/workspace/generated_images/exec-e891bcf3-361c-4b32-8084-92bb824865bb.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 4,
+        "output": "carousels/LW-CAR-0219/outputs/slide-04.png",
+        "raw_result_file": "/workspace/generated_images/exec-5d697c57-24a9-4758-b5da-8ca43976913e.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 6,
+        "output": "carousels/LW-CAR-0219/outputs/slide-06.png",
+        "raw_result_file": "/workspace/generated_images/exec-10d67b73-0cbc-4be9-8250-6aab05318528.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 7,
+        "output": "carousels/LW-CAR-0219/outputs/slide-07.png",
+        "raw_result_file": "/workspace/generated_images/exec-0daf6e4f-f0a3-4fa5-9921-3de676a5d326.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 10,
+        "output": "carousels/LW-CAR-0219/outputs/slide-10.png",
+        "raw_result_file": "/workspace/generated_images/exec-1ef37a8e-d70a-4b72-93e7-247c9ac71772.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 11,
+        "output": "carousels/LW-CAR-0219/outputs/slide-11.png",
+        "raw_result_file": "/workspace/generated_images/exec-224a8b07-1171-483c-832d-8f3d91ceab82.png",
+        "status": "saved_and_rendered_before_disconnect"
+      },
+      {
+        "slide": 12,
+        "output": "carousels/LW-CAR-0219/outputs/slide-12.png",
+        "raw_result_file": "/workspace/generated_images/exec-872739bc-80aa-43eb-939c-9100fbfbd60c.png",
+        "status": "saved_and_rendered_before_disconnect"
+      }
+    ],
+    "exact_slide_14_blob": "bc8f1fa0f6ec40239d01a68ef6ee771e3b95193d"
+  },
+  "figures": [
+    {
+      "slide": 1,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0219/prompts/slide-01.txt",
+      "prompt_sent_in_full": true,
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "phase": "recovery",
+      "origin": "recreated_lost_runtime_output",
+      "raw_result_file": "carousels/LW-CAR-0219/recovery/raw/slide-01-raw.png",
+      "tool_result_file": "../slide-01-tool-result.png",
+      "raw_blob_sha": "66faab3578a62d5d8c0bd67e8c614ac383438675",
+      "status": "saved",
+      "saved_at_utc": "2026-12-27T19:57:36.814677+00:00"
+    }
+  ]
+}

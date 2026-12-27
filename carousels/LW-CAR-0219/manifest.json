@@ -8,6 +8,23 @@
   "user_review": "pending",
   "slides": [
     {
+      "slide": 1,
+      "file": "outputs/slide-01.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-01.txt",
+      "raw_result_file": "carousels/LW-CAR-0219/recovery/raw/slide-01-raw.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "recovery_origin": "recreated_lost_runtime_output",
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "prompt_sent_in_full": true
+    },
+    {
       "slide": 2,
       "file": "outputs/slide-02.png",
       "attempts": 1,
@@ -72,7 +89,6 @@
     }
   ],
   "missing_slides": [
-    1,
     3,
     4,
     6,
