@@ -1,0 +1,317 @@
+{
+  "carousel_id": "LW-CAR-0167",
+  "content_version": "1.0",
+  "design_style": "S2",
+  "status": "complete_pending_owner_review",
+  "built_with": "tools/s2_slides.py",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "outputs/slide-01.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-01.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-a2b9f507-e2a8-4a8b-86f5-ea40551e9da7.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-a2b9f507-e2a8-4a8b-86f5-ea40551e9da7.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-cable.png",
+        "assets/s2-refs/female-exercise.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "file": "outputs/slide-02.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 3,
+      "file": "outputs/slide-03.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-03.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-74625960-205c-417d-8053-efdeef425be7.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-74625960-205c-417d-8053-efdeef425be7.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "file": "outputs/slide-04.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-04.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-322b662b-c07a-4c83-8e23-246c230051a6.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-322b662b-c07a-4c83-8e23-246c230051a6.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "file": "outputs/slide-05.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 6,
+      "file": "outputs/slide-06.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-06.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-301356d1-0fdc-4d1a-8228-4edd2124a987.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-301356d1-0fdc-4d1a-8228-4edd2124a987.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "file": "outputs/slide-07.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-07.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-2cd396a2-0bef-4477-b237-7d7071e26a53.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-2cd396a2-0bef-4477-b237-7d7071e26a53.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 8,
+      "file": "outputs/slide-08.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 9,
+      "file": "outputs/slide-09.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 10,
+      "file": "outputs/slide-10.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-10.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-809bfe2c-1412-4e62-9cd6-ddbe238ae976.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-809bfe2c-1412-4e62-9cd6-ddbe238ae976.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 11,
+      "file": "outputs/slide-11.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-11.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-f03beed6-225e-4705-8b3d-4637c24545de.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-f03beed6-225e-4705-8b3d-4637c24545de.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 12,
+      "file": "outputs/slide-12.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 13,
+      "file": "outputs/slide-13.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-13.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-140b88a1-c0e7-4fed-9b0a-955eba00e6db.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-140b88a1-c0e7-4fed-9b0a-955eba00e6db.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 14,
+      "file": "outputs/slide-14.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-14.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-045a9d47-1816-4ba6-86d0-8117685da61e.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-045a9d47-1816-4ba6-86d0-8117685da61e.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 15,
+      "file": "outputs/slide-15.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 16,
+      "file": "outputs/slide-16.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-16.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-0cbc9c69-67c9-409c-ad5e-9f06ff852dae.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-0cbc9c69-67c9-409c-ad5e-9f06ff852dae.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 17,
+      "file": "outputs/slide-17.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-17.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-87ec4635-1116-466c-8109-55b0c4440507.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending",
+      "generation_attempt_log": [
+        {
+          "attempt": 1,
+          "status": "generated",
+          "file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-87ec4635-1116-466c-8109-55b0c4440507.png"
+        }
+      ],
+      "reference_images": [
+        "assets/s2-refs/female-exercise.png",
+        "assets/s2-refs/female-cable.png"
+      ]
+    },
+    {
+      "slide": 18,
+      "file": "outputs/slide-18.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    }
+  ],
+  "missing_slides": []
+}
