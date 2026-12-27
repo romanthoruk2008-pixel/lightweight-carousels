@@ -1,0 +1,251 @@
+{
+  "carousel_id": "LW-CAR-0189",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "winter arc vs summer body",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch Y). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Winter arc vs summer body ☀️ What are you building right now? 👇 #winterarc #summerbody #gymtips #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "winter arc vs",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "summer body",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(what you do now shows in june)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front view from the thighs up, relaxed standing pose, arms slightly away from the body; shoulders, chest, abs and arms filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "lateral raises",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: every t-shirt fits better.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing, both arms out to the sides with dumbbells, front view; side delts filled #F26445"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "heavy rows",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: a back you can see from the front.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "lying chest-down on an incline bench, rowing two dumbbells, rear three-quarter view; back filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "incline press",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: the top shirt button gives up.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "lying on a low incline bench, pressing two dumbbells, front three-quarter view; chest filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "leg day in long pants",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: shorts, on purpose.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom, side view; quads filled #F26445"
+    },
+    {
+      "n": 6,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "june is coming",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "which muscle",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "is behind?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda shows you while there’s still time.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 7,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "protein in every meal",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: the jacket goes, the muscle stays.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with chicken and eggs in natural colours, front view, from the waist up"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "curls nobody sees",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: sleeves? what sleeves?",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing barbell curl, front view; biceps filled #F26445"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "calves. yes, calves.",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: ankle socks, no fear.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing calf raise machine, up on the toes, rear three-quarter view; calves filled #F26445"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "now:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "writing down every set",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "june: proof, not luck.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing next to a loaded barbell on a rack, typing on a plain phone (screen not visible), front three-quarter view"
+    },
+    {
+      "n": 11,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "june is built in january. start the log.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "harda tracks every set and shows your muscle balance.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "start the log."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

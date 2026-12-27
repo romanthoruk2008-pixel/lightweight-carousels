@@ -1,0 +1,270 @@
+{
+  "carousel_id": "LW-CAR-0186",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "how your winter arc really went",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch Y). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 How your winter arc really went ❄️ Which date did you quit? 👇 #winterarc #gymhumor #gymtok #relatable",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "how your winter arc",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "really went",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(be honest)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, front view, lying face down in ankle-deep snow with one arm raised giving a thumbs up; no coloured muscles"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "october 1",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "locked in",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "5am alarm, huge bottle, nobody can reach you.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing in ankle-deep snow with clenched fists, intense posture, front view"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "october 4",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "told everyone",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "at work, in stories, in the family chat.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "talking to a second figure with open arms while the second figure looks away, front view"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "october 12",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "first missed day",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "it rained. your gym has a roof.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "lying on a plain sofa under a blanket, side view"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "november 3",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "still going",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "less talking, more lifting. funny how that works.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "barbell row, bent over, side view; back filled #F26445"
+    },
+    {
+      "n": 6,
+      "role": "item step",
+      "text": [
+        {
+          "string": "november 26",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "one big dinner",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "not a cheat meal. a cheat week.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "seated at a small table behind a big roast turkey in natural colours, fork in hand, front view"
+    },
+    {
+      "n": 7,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "be honest",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "how many workouts",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "was it?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda knows the real number.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "december 10",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "the quiet comeback",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "no post, no speech. you just went.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking through ankle-deep snow at night with a gym bag on the shoulder, side view"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "december 25",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "official rest day",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "two plates, zero guilt.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "sitting back in a plain armchair with both hands on the stomach, front view"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "december 31",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "the photo",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "not a movie transformation. but look at those shoulders.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "front double biceps pose, from the thighs up; shoulders and biceps filled #F26445"
+    },
+    {
+      "n": 11,
+      "role": "item step",
+      "text": [
+        {
+          "string": "january 1",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "locked in. again.",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "this time you know how.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "stepping forward into ankle-deep snow with a gym bag, looking straight ahead, front view"
+    },
+    {
+      "n": 12,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "next winter, bring proof. start the log today.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "harda tracks every set and every workout.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "start the log today."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

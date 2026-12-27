@@ -16,7 +16,15 @@
       "raw_result_file": "/tmp/LW-CAR-0142-01-raw.png",
       "status": "saved",
       "agent_visual_review": "not_performed",
-      "user_review": "pending"
+      "user_review": "pending",
+      "edits": [
+        {
+          "date": "2026-12-27",
+          "by": "Claude",
+          "what": "removed the red tint inside the black shorts",
+          "regenerated": false
+        }
+      ]
     },
     {
       "slide": 2,

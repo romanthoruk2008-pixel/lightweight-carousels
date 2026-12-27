@@ -1,0 +1,251 @@
+{
+  "carousel_id": "LW-CAR-0193",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "one year from now you’ll be glad",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch Y). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 One year from now you’ll be glad you started today ❤️ Send it to someone who’s thinking about it 👇 #gymmotivation #newyear #discipline #gymprogress",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "one year from now",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "you’ll be glad",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(you started today)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "front double biceps pose from the thighs up, chin up; biceps, shoulders, chest and abs filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "january",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "you show up",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "that’s the whole job.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking through ankle-deep snow with a gym bag on the shoulder, side view"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "february",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "the crowd is gone",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you’re not.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom, front three-quarter view; quads filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "march",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "the bar feels lighter",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "it isn’t. you’re stronger.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "flat bench press, bar locked out, front three-quarter view; chest filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "april",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "the first compliment",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you say it’s nothing. it’s not nothing.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "one figure points at the arm of a second figure who scratches the back of the head, front view"
+    },
+    {
+      "n": 6,
+      "role": "item step",
+      "text": [
+        {
+          "string": "june",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "t-shirts fit better",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "shoulders: loading.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing dumbbell lateral raise, front view; side delts filled #F26445"
+    },
+    {
+      "n": 7,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "halfway there",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "remember",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "january?",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda does. every workout is still there.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "august",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "you miss a week",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "then you come back. that’s the skill.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "seated on a bench, tying a training shoe, front view"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "october",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "a new personal best",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you tell everyone. as you should.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "barbell deadlift at the top with big plates, front view; traps and quads filled #F26445"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "december",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "same you, new photo",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "a year passed anyway. you used it.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "relaxed standing pose, hands on the hips, very muscular, front view; shoulders, chest and abs filled #F26445"
+    },
+    {
+      "n": 11,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "the year will pass anyway. make it count.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "log your workouts in harda and look back in december.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "make it count."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

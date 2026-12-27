@@ -1,0 +1,251 @@
+{
+  "carousel_id": "LW-CAR-0195",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "leave this in 2026",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch Y). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Leave this in 2026 👋 What are you leaving behind? 👇 #newyear #gymmotivation #newyearnewme #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "leave this",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "in 2026",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(start the year lighter)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, rear three-quarter view, dropping a heavy plain backpack on the ground and walking forward, ankle-deep snow; back filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "“i’ll start monday”",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "start on a thursday. nothing bad happens.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "tearing a blank page off a plain wall calendar without text, front view"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "ego lifting",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "the floor heard it. your muscles didn’t.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "struggling with a far too heavy barbell curl, leaning back, side view"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "random workouts",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "a new one every day is not a plan.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "scratching the head, surrounded by a kettlebell, a band, a ball and a dumbbell on the ground, front view"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "skipping legs",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "long pants won’t hide it forever.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "barbell back squat at the bottom, side view; quads and glutes filled #F26445 (glutes as an overlay on the shorts)"
+    },
+    {
+      "n": 6,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "all or nothing",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "twenty minutes counts.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "push-up at the bottom, side view; chest and triceps filled #F26445"
+    },
+    {
+      "n": 7,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "and this one",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "leave: guessing",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "your weights.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda remembers them for you.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "workouts as punishment",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you don’t have to earn dinner.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "seated at a small table with a plate of pasta in natural colours, relaxed, front view"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "comparing bodies",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "yours is the only one you train.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing in front of a plain standing mirror with hands on the hips, rear three-quarter view"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "leave:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "“it’s too late for me”",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "last year was a good time. today is good too.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "stepping forward onto a plain wooden box with one foot, looking up, side view"
+    },
+    {
+      "n": 11,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "new year, lighter bag. start logging.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "harda tracks every set you lift.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "start logging."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

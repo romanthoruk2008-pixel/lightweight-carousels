@@ -26,7 +26,7 @@ First read `carousels/RUN-RU.md` (how this run works). Exact copy: `carousels/LW
 | 5 | item | `#14` `protein chips` / `you came for chips. be honest.` / stars 1.5 | hand inside a plain unlabelled chip bag, front view, from the waist up |
 | 6 | tier | tile `C` + `tier` / `it’s complicated` | — (script) |
 | 7 | item | `#13` `bacon` / `more flavor than protein.` / stars 2 | holding a plate with crispy bacon strips, front view, from the waist up |
-| 8 | item | `#12` `protein bar` / `fine in a rush. not dinner.` / stars 2 | biting distance from a plain unwrapped bar, side view, from the waist up |
+| 8 | item | `#12` `protein bar` / `fine in a rush. not dinner.` / stars 2 | from the waist up, side view, holding a small chocolate protein snack bar (candy-bar size, FOOD, one bite missing, plain wrapper peeled down) in one hand close to the face, about to bite it; no gym equipment, no barbell, no dumbbell |
 | 9 | item | `#11` `beans` / `cheap and filling. tell your friends first.` / stars 2.5 | holding a bowl of beans, front view, from the waist up |
 | 10 | **harda slide** | `the top 10 are next` 👀 / `food is step one.` / `training is step two.` (marker) / `you cook. harda logs the sets.` | — (script, phone strip) |
 | 11 | tier | tile `B` + `tier` / `solid` | — (script) |

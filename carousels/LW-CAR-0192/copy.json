@@ -1,0 +1,251 @@
+{
+  "carousel_id": "LW-CAR-0192",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "your first month in the gym",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch Y). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 Your first month in the gym, day by day 💪 Which day are you on? 👇 #gymbeginner #newyear #gymmotivation #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "your first month",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "in the gym",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(what really happens)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "rear view, full body, standing with a plain gym bag in one hand in front of a big barbell rack; back filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 1",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "everything is new",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you’ll feel lost. everyone did.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing between a cable tower and a bench, scratching the back of the head, front view"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 2",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "stairs hurt",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "congratulations, your legs exist.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking down a short staircase stiffly, holding the rail, front view; quads filled #F26445"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 5",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "nobody’s watching",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "they’re counting their own reps.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "dumbbell shoulder press on a bench while a second figure behind trains with the back turned, front view"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 9",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "you know 3 machines",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "that’s already a workout.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "seated at a lat pulldown machine, bar at the upper chest, front three-quarter view"
+    },
+    {
+      "n": 6,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 14",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "you almost skipped",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you went anyway. that’s the big day.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking through ankle-deep snow with a gym bag, head down, side view"
+    },
+    {
+      "n": 7,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "it’s working",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "you just can’t",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "see it yet.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda can: more reps, more weight.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 18",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "it feels light",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "add a little. that’s the whole game.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "sliding a small plate onto a barbell in a rack, side view"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 23",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "somebody nods at you",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "you’re one of them now.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "two figures nodding to each other, one holding a dumbbell, front view"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "day 30",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "it’s just what you do",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "bag, shoes, go. no speech needed.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking confidently toward the viewer with a gym bag on the shoulder, front view"
+    },
+    {
+      "n": 11,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "day 1 is the heaviest. go lift it.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "harda tracks every workout from day 1.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "go lift it."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

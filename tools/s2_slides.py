@@ -308,7 +308,9 @@ def place_dark(base_im, floor, raw):
         edge = np.r_[a[0], a[:int(h * .8), 0], a[:int(h * .8), -1]]
         bg = np.median(edge, 0)
         if bg.max() > 70: raise SystemExit('Background must be transparent or flat near-black #0D0E12')
-        near = Image.fromarray(((np.abs(a - bg).max(2) < 13) * 255).astype('uint8')).filter(ImageFilter.MedianFilter(3))
+        # close to the edge colour, or any nearly black neutral tone (uneven backgrounds)
+        flat = (np.abs(a - bg).max(2) < 13) | ((a.max(2) < max(38, bg.max() + 16)) & (a.max(2) - a.min(2) < 14))
+        near = Image.fromarray((flat * 255).astype('uint8')).filter(ImageFilter.MedianFilter(3))
         for x in range(0, w, max(1, w // 40)):
             for y in (0, h - 1):
                 if near.getpixel((x, y)) == 255: ImageDraw.floodfill(near, (x, y), 128)

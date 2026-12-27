@@ -1,0 +1,251 @@
+{
+  "carousel_id": "LW-CAR-0191",
+  "content_version": "1.0",
+  "status": "frozen",
+  "type": "original",
+  "title": "start these in the new year",
+  "design_style": "S3",
+  "language": "en",
+  "background": "WINTER",
+  "theme": "winter",
+  "size_class": "short",
+  "colors": {
+    "accent": "#F26445",
+    "background": "#0D0E12",
+    "text_dark": "#FFFFFF",
+    "text_body_grey": "#B9BEC6",
+    "tier_S": "#F26445",
+    "tier_A": "#FF9A52",
+    "tier_B": "#FFD95A",
+    "tier_C": "#3FCF5E",
+    "tier_F": "#5BDCE3",
+    "star_empty": "#43474F"
+  },
+  "source": {
+    "ref_id": null,
+    "note": "Our own list, winter in S3 (owner request 2026-12-26, batch Y). Opinions only.",
+    "layout_from": "carousels/LW-CAR-0022/outputs, LW-CAR-0027/outputs (layout only), black snowy theme set by tools/s2_slides.py"
+  },
+  "caption": {
+    "text": "Track your workouts with Harda (App Store) 🦖 What to start in the new year ✨ Save it for january 1st. Which one is first? 👇 #newyear #gymmotivation #gymhabits #gymtok",
+    "notes": "comment prompt + Harda mention"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "role": "hook",
+      "text": [
+        {
+          "string": "start these",
+          "style": "cover line 1, heaviest weight, white"
+        },
+        {
+          "string": "in the new year",
+          "style": "cover line 2, heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "(small things, big year)",
+          "style": "italic, grey"
+        }
+      ],
+      "illustration": "full body, side view, one foot forward in a strong starting-line stance, fists closed, ankle-deep snow; quads and calves filled #F26445"
+    },
+    {
+      "n": 2,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "3 days a week",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "pick the days now. put them in your phone.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing, typing on a plain phone (screen not visible), front view"
+    },
+    {
+      "n": 3,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "one simple plan",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "one page. stop looking for the perfect one.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "holding a plain clipboard and pen, standing next to a barbell rack, front view"
+    },
+    {
+      "n": 4,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "lighter than you want",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "good form now, heavy later.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "standing dumbbell curl with small dumbbells, upright and controlled, front view; biceps filled #F26445"
+    },
+    {
+      "n": 5,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "real meals",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "your evening workout will notice.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "holding a plate with chicken, rice and vegetables in natural colours, front view, from the waist up"
+    },
+    {
+      "n": 6,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "a walk a day",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "bad day? walk. good day? walk.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "walking through ankle-deep snow, side view"
+    },
+    {
+      "n": 7,
+      "role": "harda mid slide",
+      "text": [
+        {
+          "string": "the big one",
+          "style": "heaviest weight, followed by the eyes emoji"
+        },
+        {
+          "string": "start keeping",
+          "style": "heaviest weight"
+        },
+        {
+          "string": "score.",
+          "style": "heaviest weight, accent marker strip"
+        },
+        {
+          "string": "harda logs every set and every workout.",
+          "style": "regular"
+        }
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-map.png"
+    },
+    {
+      "n": 8,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "going to bed",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "the next episode isn’t going anywhere.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "sleeping on the side in a simple bed under a plain blanket, side view"
+    },
+    {
+      "n": 9,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "with a friend",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "harder to skip when someone’s waiting.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "two figures fist bumping, front view"
+    },
+    {
+      "n": 10,
+      "role": "item step",
+      "text": [
+        {
+          "string": "start:",
+          "style": "heaviest weight, white"
+        },
+        {
+          "string": "before you’re ready",
+          "style": "heaviest weight, white, accent marker strip"
+        },
+        {
+          "string": "nobody feels ready. go anyway.",
+          "style": "regular, white, up to two lines"
+        }
+      ],
+      "illustration": "stepping forward with a plain gym bag in one hand, looking straight ahead, front view"
+    },
+    {
+      "n": 11,
+      "role": "product ending",
+      "text": [
+        {
+          "string": "start small. start now. write it down.",
+          "style": "large, heaviest weight, white"
+        },
+        {
+          "string": "log your first workout in harda today.",
+          "style": "regular"
+        }
+      ],
+      "marks": [
+        "write it down."
+      ],
+      "phone_strip": "assets/phone/harda-phone-hand-muscle-balance.png"
+    }
+  ],
+  "claims_to_verify": [
+    "Opinions only, no studies or citations.",
+    "Harda and ending slides: workout logging, muscle map and Muscle balance only (real screens)."
+  ]
+}

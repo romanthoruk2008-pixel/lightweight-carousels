@@ -3,7 +3,7 @@ They define the drawing style only. Do not copy their pose or equipment.
 
 Draw ONE illustration for a fitness carousel, figure only.
 
-SCENE: biting distance from a plain unwrapped bar, side view, from the waist up.
+SCENE: from the waist up, side view, holding a small chocolate protein snack bar (candy-bar size, FOOD, one bite missing, plain wrapper peeled down) in one hand close to the face, about to bite it; no gym equipment, no barbell, no dumbbell.
 
 FIGURE: male athletic mannequin, shirtless, opaque loose dark #2A2A2A gym shorts that fully cover the hips, bare feet or plain white training shoes.
 
