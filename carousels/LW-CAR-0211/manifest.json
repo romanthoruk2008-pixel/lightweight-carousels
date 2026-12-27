@@ -2,11 +2,22 @@
   "carousel_id": "LW-CAR-0211",
   "content_version": "1.0",
   "design_style": "S2",
-  "status": "in_progress",
+  "status": "complete_pending_owner_review",
   "built_with": "tools/s2_slides.py",
   "agent_visual_review": "not_performed",
   "user_review": "pending",
   "slides": [
+    {
+      "slide": 1,
+      "file": "outputs/slide-01.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-01.txt",
+      "raw_result_file": "/workspace/generated_images/exec-30dd2db6-1627-41e9-809e-50b10fd1a03e.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
     {
       "slide": 2,
       "file": "outputs/slide-02.png",
@@ -143,7 +154,5 @@
       "user_review": "pending"
     }
   ],
-  "missing_slides": [
-    1
-  ]
+  "missing_slides": []
 }

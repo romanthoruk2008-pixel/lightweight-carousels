@@ -1,0 +1,34 @@
+{
+  "carousel_id": "LW-CAR-0211",
+  "source_commit": "2579c39",
+  "run": "carousels/RUN-NEW-FORMATS.md",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "figures": [
+    {
+      "slide": 1,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0211/prompts/slide-01.txt",
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 2,
+      "raw_result_file": "/workspace/generated_images/exec-30dd2db6-1627-41e9-809e-50b10fd1a03e.png",
+      "status": "saved"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "slide": 1,
+      "attempt": 1,
+      "prompt_file": "carousels/LW-CAR-0211/prompts/slide-01.txt",
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "status": "generated_in_chat_save_failed",
+      "error": "Image returned in chat but no output_hint or workspace file after cloud computer disconnection. Checked generated_images before retry; no saved result found."
+    }
+  ]
+}
