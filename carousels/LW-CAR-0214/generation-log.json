@@ -1,0 +1,93 @@
+{
+  "source_commit": "9a703ec3436deff80463c5010f3c88002a9ba84f",
+  "carousel_id": "LW-CAR-0214",
+  "run": "carousels/RUN-NEW-FORMATS.md",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "figures": [
+    {
+      "slide": 1,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-01.txt",
+      "reference_images": [
+        "assets/s2-refs/cover-upper-body.png",
+        "assets/s2-refs/male-exercise.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-7e764bb7-58f8-4db6-b456-214bbb63687e.png",
+      "status": "saved"
+    },
+    {
+      "slide": 3,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-03.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-7538306e-5cef-451d-9f3a-cd21d9803100.png",
+      "status": "saved"
+    },
+    {
+      "slide": 4,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-04.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-1edf5574-7be8-4e52-949a-5817b0135f78.png",
+      "status": "saved"
+    },
+    {
+      "slide": 5,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-05.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-6104f532-740c-45bc-871d-7b86b9d21b77.png",
+      "status": "saved"
+    },
+    {
+      "slide": 7,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-07.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-d1bc2a10-4ec6-4e0c-a8cf-71ac3e00c8e3.png",
+      "status": "saved"
+    },
+    {
+      "slide": 8,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-08.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-b1ad3600-f52e-47bd-84c6-7ca9efe864e1.png",
+      "status": "saved"
+    },
+    {
+      "slide": 9,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0214/prompts/slide-09.txt",
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "raw_result_file": "/workspace/generated_images/exec-0663c9ec-d3b9-4c32-a05b-9c5222140d86.png",
+      "status": "saved"
+    }
+  ]
+}
