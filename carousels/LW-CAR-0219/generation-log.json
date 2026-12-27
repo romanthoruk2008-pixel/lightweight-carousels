@@ -239,6 +239,24 @@
       "raw_blob_sha": "6acff50dc501e5b66ae5e37af62b8209d567e394",
       "status": "saved",
       "saved_at_utc": "2026-12-27T20:16:41.809101+00:00"
+    },
+    {
+      "slide": 16,
+      "part": null,
+      "prompt_file": "carousels/LW-CAR-0219/prompts/slide-16.txt",
+      "prompt_sent_in_full": true,
+      "reference_images": [
+        "assets/s2-refs/male-exercise.png",
+        "assets/s2-refs/male-machine.png"
+      ],
+      "attempt": 1,
+      "phase": "recovery",
+      "origin": "new_generation",
+      "raw_result_file": "carousels/LW-CAR-0219/recovery/raw/slide-16-raw.png",
+      "tool_result_file": "../slide-16-tool-result.png",
+      "raw_blob_sha": "bd355a887fddcf6b434e9c09b89f4d1b7ed12caf",
+      "status": "saved",
+      "saved_at_utc": "2026-12-27T20:18:20.304071+00:00"
     }
   ]
 }
