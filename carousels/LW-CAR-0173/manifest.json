@@ -1,0 +1,118 @@
+{
+  "carousel_id": "LW-CAR-0173",
+  "content_version": "1.0",
+  "design_style": "S2",
+  "status": "complete_pending_owner_review",
+  "built_with": "tools/s2_slides.py",
+  "agent_visual_review": "not_performed",
+  "user_review": "pending",
+  "slides": [
+    {
+      "slide": 1,
+      "file": "outputs/slide-01.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-01.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-2a0d63a6-3e38-409f-af5f-74c1a7c5b795.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 2,
+      "file": "outputs/slide-02.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-02.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-be3aa8a8-af65-44ff-ac84-d89d46731399.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 3,
+      "file": "outputs/slide-03.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-03.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-a7dc0c79-2f50-433f-b9af-f5d908fbe615.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 4,
+      "file": "outputs/slide-04.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-04.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-3cbb9646-53ab-470c-9179-a5f481ccffe2.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 5,
+      "file": "outputs/slide-05.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-05.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-42f637b8-3674-4d03-8de8-542233ffec07.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 6,
+      "file": "outputs/slide-06.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 7,
+      "file": "outputs/slide-07.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-07.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-a3df4b93-fc55-46b9-89bd-f2d62701fc01.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 8,
+      "file": "outputs/slide-08.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-08.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-dc2de0d3-778e-4de4-955f-9a3212b054f1.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 9,
+      "file": "outputs/slide-09.png",
+      "attempts": 1,
+      "source": "image_gen",
+      "prompt_file": "prompts/slide-09.txt",
+      "raw_result_file": "/workspace/scratch/f2d3e3d3f7b3/generated_images/exec-2b1ab083-05af-452b-b5ee-f8cdfecc013a.png",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    },
+    {
+      "slide": 10,
+      "file": "outputs/slide-10.png",
+      "attempts": 1,
+      "source": "script",
+      "status": "saved",
+      "agent_visual_review": "not_performed",
+      "user_review": "pending"
+    }
+  ],
+  "missing_slides": []
+}
